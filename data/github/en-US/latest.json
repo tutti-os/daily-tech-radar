@@ -1,9 +1,9 @@
 {
   "schemaVersion": "trendreader.daily.v1",
-  "packageId": "github-daily-All-2026-11-29",
+  "packageId": "github-daily-All-2026-11-30",
   "locale": "en-US",
-  "generatedAt": "2026-11-29T20:17:09.849Z",
-  "expiresAt": "2026-11-30T20:17:09.849Z",
+  "generatedAt": "2026-11-30T20:17:48.952Z",
+  "expiresAt": "2026-12-01T20:17:48.952Z",
   "sourceWindow": {
     "since": "daily",
     "language": "All",
@@ -18,8 +18,8 @@
     }
   ],
   "taxonomy": {
-    "version": "2026-11-29",
-    "generatedAt": "2026-11-29T20:17:09.849Z",
+    "version": "2026-11-30",
+    "generatedAt": "2026-11-30T20:17:48.952Z",
     "categories": [
       {
         "id": "ai",
@@ -69,14 +69,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 1,
-        "starsGained": 1219
+        "starsGained": 1514
       },
       "metadata": {
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
         "topics": [],
-        "stars": 28369,
-        "forks": 2936,
+        "stars": 29951,
+        "forks": 3042,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -92,7 +92,7 @@
       },
       "readmeSignals": {
         "title": "claude-bughunter",
-        "summary": "A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns 433 now individually cited & auditable across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com. Built by https://www.linkedin.com/in/sachinsharma8080/ — Bug Hunting & GenAI Security Research.",
+        "summary": "A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns 608 now individually cited & auditable across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com. Built by https://www.linkedin.com/in/sachinsharma8080/ — Bug Hunting & GenAI Security Research.",
         "headings": [
           "claude-bughunter",
           "What is this?",
@@ -146,14 +146,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 2,
-        "starsGained": 825
+        "starsGained": 910
       },
       "metadata": {
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
         "topics": [],
-        "stars": 329769,
-        "forks": 29373,
+        "stars": 330647,
+        "forks": 29471,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -226,14 +226,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 3,
-        "starsGained": 617
+        "starsGained": 724
       },
       "metadata": {
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
         "language": "Python",
         "topics": [],
-        "stars": 68090,
-        "forks": 6314,
+        "stars": 68732,
+        "forks": 6414,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -313,14 +313,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 4,
-        "starsGained": 355
+        "starsGained": 683
       },
       "metadata": {
         "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "language": "Python",
         "topics": [],
-        "stars": 72923,
-        "forks": 9611,
+        "stars": 73615,
+        "forks": 9732,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -400,14 +400,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 5,
-        "starsGained": 177
+        "starsGained": 249
       },
       "metadata": {
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "topics": [],
-        "stars": 20343,
-        "forks": 2365,
+        "stars": 20588,
+        "forks": 2423,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -416,28 +416,18 @@
         ]
       },
       "readmeRef": {
-        "status": "available",
+        "status": "rate_limited",
         "path": "README.md",
         "sha": null,
         "rawUrl": "https://raw.githubusercontent.com/cursor/plugins/main/README.md"
       },
       "readmeSignals": {
-        "title": "Cursor plugins",
-        "summary": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. | name | Plugin | Author | Category | description from marketplace | | teaching | teaching/ | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. | | continual-learning | continual-learning/ | Eric Zakariasson | Developer Tools | Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. | | cursor-team-kit | cursor-team-kit/ | Eric Zakariasson | Developer Tools | Internal team workflows for CI, code review, shipping, local automation",
-        "headings": [
-          "Cursor plugins",
-          "Plugins",
-          "Repository structure",
-          "License"
-        ],
+        "title": "plugins",
+        "summary": "Cursor plugin specification and official plugins",
+        "headings": [],
         "commands": [],
-        "keywords": [
-          "cursor plugins",
-          "plugins",
-          "repository structure",
-          "license"
-        ],
-        "score": 80
+        "keywords": [],
+        "score": 40
       },
       "visual": {
         "kind": "repository_open_graph",
@@ -460,7 +450,7 @@
       "rank": {
         "globalRank": 5,
         "categoryRank": 5,
-        "score": 107.7
+        "score": 110
       }
     },
     {
@@ -473,14 +463,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 6,
-        "starsGained": 657
+        "starsGained": 796
       },
       "metadata": {
         "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
         "language": "TypeScript",
         "topics": [],
-        "stars": 212860,
-        "forks": 11294,
+        "stars": 213648,
+        "forks": 11358,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -557,14 +547,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 7,
-        "starsGained": 96
+        "starsGained": 145
       },
       "metadata": {
         "description": "The official NGINX Open Source repository.",
         "language": "C",
         "topics": [],
-        "stars": 33848,
-        "forks": 8578,
+        "stars": 33995,
+        "forks": 8631,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -621,7 +611,7 @@
       "rank": {
         "globalRank": 7,
         "categoryRank": 7,
-        "score": 95.6
+        "score": 100.5
       }
     },
     {
@@ -634,14 +624,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 8,
-        "starsGained": 100
+        "starsGained": 144
       },
       "metadata": {
         "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
         "language": "C++",
         "topics": [],
-        "stars": 13140,
-        "forks": 3910,
+        "stars": 13276,
+        "forks": 3962,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -703,7 +693,7 @@
       "rank": {
         "globalRank": 8,
         "categoryRank": 8,
-        "score": 94
+        "score": 98.4
       }
     },
     {
@@ -716,14 +706,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 9,
-        "starsGained": 532
+        "starsGained": 685
       },
       "metadata": {
         "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
         "language": "HTML",
         "topics": [],
-        "stars": 75392,
-        "forks": 5168,
+        "stars": 76113,
+        "forks": 5258,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -798,14 +788,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 10,
-        "starsGained": 556
+        "starsGained": 768
       },
       "metadata": {
         "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
         "language": "Python",
         "topics": [],
-        "stars": 77373,
-        "forks": 6949,
+        "stars": 78113,
+        "forks": 7023,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -881,14 +871,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 11,
-        "starsGained": 329
+        "starsGained": 571
       },
       "metadata": {
         "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "language": "TypeScript",
         "topics": [],
-        "stars": 14223,
-        "forks": 1748,
+        "stars": 14800,
+        "forks": 1771,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -964,14 +954,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 12,
-        "starsGained": 717
+        "starsGained": 539
       },
       "metadata": {
         "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
         "language": "Shell",
         "topics": [],
-        "stars": 9103,
-        "forks": 745,
+        "stars": 9685,
+        "forks": 803,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1047,14 +1037,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 13,
-        "starsGained": 308
+        "starsGained": 319
       },
       "metadata": {
         "description": "The open-source agent for CI/CD reliability.",
         "language": "Python",
         "topics": [],
-        "stars": 16655,
-        "forks": 2262,
+        "stars": 16972,
+        "forks": 2304,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1127,14 +1117,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 14,
-        "starsGained": 461
+        "starsGained": 535
       },
       "metadata": {
         "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
         "language": "TypeScript",
         "topics": [],
-        "stars": 80273,
-        "forks": 5983,
+        "stars": 80776,
+        "forks": 6032,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1207,14 +1197,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 15,
-        "starsGained": 609
+        "starsGained": 815
       },
       "metadata": {
         "description": "The only downloader you need. 下载器的集大成者。",
         "language": "Python",
         "topics": [],
-        "stars": 21041,
-        "forks": 1408,
+        "stars": 21887,
+        "forks": 1511,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1284,14 +1274,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 16,
-        "starsGained": 559
+        "starsGained": 737
       },
       "metadata": {
         "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
         "language": "Python",
         "topics": [],
-        "stars": 18580,
-        "forks": 2662,
+        "stars": 19354,
+        "forks": 2759,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1307,7 +1297,7 @@
       },
       "readmeSignals": {
         "title": "AutoClip",
-        "summary": "Turn any video, link, or live stream into ready-to-post clips. The open-source OpusClip alternative — local-first AI clipping for podcasts, interviews, and gaming streams with smart reframing, captions, covers, titles, and built-in MCP for AI agents. Zero subscriptions, no paywall. Website &nbsp;&middot;&nbsp; AI Style Cloner New &nbsp;&middot;&nbsp; Template Gallery 36 &nbsp;&middot;&nbsp; Download &nbsp;&middot;&nbsp; Live Replays v1.6 &nbsp;&middot;&nbsp; Showcase &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Docs &nbsp;&middot;&nbsp; Issues English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Português · Русский · Français · Bahasa Indonesia · Türkçe · Tiếng Việt · Deutsch · Italiano · ",
+        "summary": "Turn any video, link, or live stream into ready-to-post clips. The open-source OpusClip alternative — local-first AI clipping for podcasts, interviews, and gaming streams with smart reframing, captions, covers, titles, and built-in MCP for AI agents. Zero subscriptions, no paywall. Website &nbsp;&middot;&nbsp; Docs &nbsp;&middot;&nbsp; AI Style Cloner New &nbsp;&middot;&nbsp; Template Gallery 36 &nbsp;&middot;&nbsp; Download &nbsp;&middot;&nbsp; Live Replays v1.6 &nbsp;&middot;&nbsp; Showcase &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Docs &nbsp;&middot;&nbsp; Issues",
         "headings": [
           "AutoClip",
           "Turn any video, link, or live stream into ready-to-post clips.",
@@ -1376,9 +1366,9 @@
         "firecrawl-firecrawl",
         "cathrynlavery-diagram-design",
         "mvanhorn-last30days-skill",
+        "openvinotoolkit-openvino",
         "google-labs-code-stitch-skills",
         "mjmirza-app-store-compliance",
-        "openvinotoolkit-openvino",
         "tracer-cloud-opensre",
         "toeverything-affine",
         "zhouxiaoka-autoclip"
@@ -1402,7 +1392,7 @@
   "health": {
     "status": "ok",
     "candidateCount": 16,
-    "enrichedRepoCount": 16,
+    "enrichedRepoCount": 15,
     "unclassifiedRepoCount": 4,
     "warnings": [
       "11 repos used README images, 0 used Agnes images, 5 fell back to repository Open Graph covers"
