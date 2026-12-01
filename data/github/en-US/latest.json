@@ -1,9 +1,9 @@
 {
   "schemaVersion": "trendreader.daily.v1",
-  "packageId": "github-daily-All-2026-11-30",
+  "packageId": "github-daily-All-2026-12-01",
   "locale": "en-US",
-  "generatedAt": "2026-11-30T20:17:48.952Z",
-  "expiresAt": "2026-12-01T20:17:48.952Z",
+  "generatedAt": "2026-12-01T20:23:28.330Z",
+  "expiresAt": "2026-12-02T20:23:28.330Z",
   "sourceWindow": {
     "since": "daily",
     "language": "All",
@@ -18,8 +18,8 @@
     }
   ],
   "taxonomy": {
-    "version": "2026-11-30",
-    "generatedAt": "2026-11-30T20:17:48.952Z",
+    "version": "2026-12-01",
+    "generatedAt": "2026-12-01T20:23:28.330Z",
     "categories": [
       {
         "id": "ai",
@@ -69,14 +69,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 1,
-        "starsGained": 1514
+        "starsGained": 1590
       },
       "metadata": {
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
         "topics": [],
-        "stars": 29951,
-        "forks": 3042,
+        "stars": 31512,
+        "forks": 3187,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -146,14 +146,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 2,
-        "starsGained": 910
+        "starsGained": 1020
       },
       "metadata": {
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
         "topics": [],
-        "stars": 330647,
-        "forks": 29471,
+        "stars": 330451,
+        "forks": 29578,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -226,14 +226,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 3,
-        "starsGained": 724
+        "starsGained": 617
       },
       "metadata": {
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
         "language": "Python",
         "topics": [],
-        "stars": 68732,
-        "forks": 6414,
+        "stars": 69344,
+        "forks": 6504,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -313,14 +313,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 4,
-        "starsGained": 683
+        "starsGained": 696
       },
       "metadata": {
         "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "language": "Python",
         "topics": [],
-        "stars": 73615,
-        "forks": 9732,
+        "stars": 74230,
+        "forks": 9843,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -400,14 +400,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 5,
-        "starsGained": 249
+        "starsGained": 231
       },
       "metadata": {
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "topics": [],
-        "stars": 20588,
-        "forks": 2423,
+        "stars": 20816,
+        "forks": 2466,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -463,14 +463,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 6,
-        "starsGained": 796
+        "starsGained": 814
       },
       "metadata": {
-        "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "language": "TypeScript",
         "topics": [],
-        "stars": 213648,
-        "forks": 11358,
+        "stars": 214391,
+        "forks": 11408,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -486,28 +486,28 @@
       },
       "readmeSignals": {
         "title": "**🔥 Firecrawl**",
-        "summary": "Knowledge infrastructure to make your agents smarter. 🔥 You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. firecrawl-local. Run Firecrawl on your own machine as one binary that turns websites into clean markdown, plugs into your AI agent as an MCP server and serves the Firecrawl API on localhost. firecrawl-cloud. Use the hosted service at https://firecrawl.dev/?ref=github for everything Local does at scale with nothing to run, plus search and the 550+ data providers in https://alexandria.firecrawl.dev for far more knowledge than scraping alone. self-hosting. Deploy the full Firecrawl server fro",
+        "summary": "Knowledge infrastructure to make your agents smarter. Firecrawl connects your agents to the web, and to alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three.",
         "headings": [
           "**🔥 Firecrawl**",
-          "Firecrawl Local",
-          "Add it to your AI agent",
-          "Run the Firecrawl API on localhost",
-          "What runs where",
           "Firecrawl Cloud",
           "Search",
-          "Scrape"
+          "Scrape",
+          "Firecrawl",
+          "Features",
+          "Interact",
+          "1. Scrape the page"
         ],
         "commands": [
-          "cargo install firecrawl-local",
           "pip install firecrawl",
-          "npm install firecrawl"
+          "npm install firecrawl",
+          "cargo install firecrawl-local"
         ],
         "keywords": [
           "agent",
           "**🔥 firecrawl**",
-          "firecrawl local",
-          "add it to your ai agent",
-          "run the firecrawl api on localhost"
+          "firecrawl cloud",
+          "search",
+          "scrape"
         ],
         "score": 100
       },
@@ -553,8 +553,8 @@
         "description": "The official NGINX Open Source repository.",
         "language": "C",
         "topics": [],
-        "stars": 33995,
-        "forks": 8631,
+        "stars": 34128,
+        "forks": 8678,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -624,14 +624,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 8,
-        "starsGained": 144
+        "starsGained": 165
       },
       "metadata": {
         "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
         "language": "C++",
         "topics": [],
-        "stars": 13276,
-        "forks": 3962,
+        "stars": 13447,
+        "forks": 4012,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -693,7 +693,7 @@
       "rank": {
         "globalRank": 8,
         "categoryRank": 8,
-        "score": 98.4
+        "score": 100.5
       }
     },
     {
@@ -706,14 +706,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 9,
-        "starsGained": 685
+        "starsGained": 893
       },
       "metadata": {
         "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
         "language": "HTML",
         "topics": [],
-        "stars": 76113,
-        "forks": 5258,
+        "stars": 77075,
+        "forks": 5368,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -729,7 +729,7 @@
       },
       "readmeSignals": {
         "title": "Pi: register the checkout as a local package",
-        "summary": "An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand. 52 diagram types. No shadows. No Mermaid slop. install · what-it-makes · quickstart · onboarding-make-it-look-like-your-brand · import-from-drawio-mermaid-excalidraw-or-plantuml · export-to-png--svg · contributing npx skills add cathrynlavery/diagram-design \"Make me an architecture diagram of my app: frontend, backend, database, Redis cache.\" \"I need a quadrant showing Q2 projects by impact vs effort.\" \"Give me a sequence of a bearer call with token refresh on 401.\" \"Onboard diagram-design to https://yoursite.com\" pulls your palette and fonts so every diagram after this one matches your site",
+        "summary": "An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand. 53 diagram types. No shadows. No Mermaid slop. install · what-it-makes · quickstart · onboarding-make-it-look-like-your-brand · import-from-drawio-mermaid-excalidraw-or-plantuml · export-to-png--svg · contributing npx skills add cathrynlavery/diagram-design \"Make me an architecture diagram of my app: frontend, backend, database, Redis cache.\" \"I need a quadrant showing Q2 projects by impact vs effort.\" \"Give me a sequence of a bearer call with token refresh on 401.\" \"Onboard diagram-design to https://yoursite.com\" pulls your palette and fonts so every diagram after this one matches your site",
         "headings": [
           "Install",
           "Pi: register the checkout as a local package",
@@ -741,6 +741,7 @@
           "Onboarding: make it look like *your* brand"
         ],
         "commands": [
+          "pip install playwright && playwright install chromium",
           "pip install playwright && playwright install chromium"
         ],
         "keywords": [
@@ -788,14 +789,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 10,
-        "starsGained": 768
+        "starsGained": 754
       },
       "metadata": {
         "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
         "language": "Python",
         "topics": [],
-        "stars": 78113,
-        "forks": 7023,
+        "stars": 78842,
+        "forks": 7127,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -811,7 +812,7 @@
       },
       "readmeSignals": {
         "title": "/last30days",
-        "summary": "English | README.fr.md | README.de.md | README.es.md | README.pt-BR.md | README.ja.md | README.zh-CN.md | README.ar.md | README.fa.md | README.tr.md | README.vi.md | README.ru.md An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill spec lives in skills/last30days/SKILL.md, which is the source of truth for the latest command and setup behavior. Claude Code recommended — auto-updates via marketplace: Codex, Cursor, Copilot, Gemini CLI, or any of 50+ https://agentskills.io hosts:",
+        "summary": "English | README.fr.md | README.de.md | README.es.md | README.pt-BR.md | README.ja.md | README.zh-CN.md | README.ar.md | README.fa.md | README.tr.md | README.vi.md | README.ru.md | README.uk.md An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill spec lives in skills/last30days/SKILL.md, which is the source of truth for the latest command and setup behavior. Claude Code recommended — auto-updates via marketplace: Codex, Cursor, Copilot, Gemini CLI, or any of 50+ https://agentskills.io hosts:",
         "headings": [
           "/last30days",
           "Why this exists",
@@ -871,14 +872,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 11,
-        "starsGained": 571
+        "starsGained": 468
       },
       "metadata": {
         "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "language": "TypeScript",
         "topics": [],
-        "stars": 14800,
-        "forks": 1771,
+        "stars": 15226,
+        "forks": 1821,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -894,25 +895,25 @@
       },
       "readmeSignals": {
         "title": "Stitch Design Skills",
-        "summary": "A collection of agent skills and plugins for https://stitch.withgoogle.com, following the https://agentskills.io open standard. Compatible with coding agents such as Codex, Antigravity, Gemini CLI, Claude Code, Cursor, and OpenCode manual install. 1. Install Plugins Recommended The fastest way to set up the full Stitch plugin suite globally. Add the Stitch Skills marketplace, then install the plugins you need. Navigate to Settings → Plugin Marketplaces → Add and fill in: | Field | Value | | Source | https://github.com/google-labs-code/stitch-skills | | Git ref | main | | Sparse paths | optional .agents/plugins, plugins/stitch-design, plugins/stitch-build, plugins/stitch-utilities |",
+        "summary": "A collection of agent skills and plugins for https://stitch.withgoogle.com, following the https://agentskills.io open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode. These skills require the Stitch MCP server https://stitch.googleapis.com/mcp. 1. Create a Stitch API key at https://stitch.withgoogle.com Settings → API Keys, or see the https://stitch.withgoogle.com/docs/mcp/setup/ for OAuth / Google Cloud authentication. 2. Add the stitch MCP server for your agent below store API keys in your global/user config or environment variables — never commit keys to git:",
         "headings": [
           "Stitch Design Skills",
+          "Prerequisites",
           "Quick Start",
-          "1. Install Plugins (Recommended)",
-          "Claude Code — installs into the current project",
-          "Cursor — installs into the current workspace",
-          "Project-local (recommended)",
-          "repeat for other skills under plugins/*/skills/",
-          "2. Install Skills Selectively"
+          "1. Ask Your Agent to Install (Easiest)",
+          "2. Install via CLI",
+          "Install all 16 Stitch skills (auto-detects your installed agents)",
+          "Target a specific agent globally (-g) or for the current workspace (omit -g)",
+          "Or install skills selectively via an interactive prompt"
         ],
         "commands": [],
         "keywords": [
           "agent",
           "mcp",
           "stitch design skills",
+          "prerequisites",
           "quick start",
-          "1. install plugins (recommended)",
-          "claude code — installs into the current project"
+          "1. ask your agent to install (easiest)"
         ],
         "score": 100
       },
@@ -954,14 +955,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 12,
-        "starsGained": 539
+        "starsGained": 569
       },
       "metadata": {
         "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
         "language": "Shell",
         "topics": [],
-        "stars": 9685,
-        "forks": 803,
+        "stars": 10141,
+        "forks": 850,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1037,14 +1038,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 13,
-        "starsGained": 319
+        "starsGained": 316
       },
       "metadata": {
         "description": "The open-source agent for CI/CD reliability.",
         "language": "Python",
         "topics": [],
-        "stars": 16972,
-        "forks": 2304,
+        "stars": 17272,
+        "forks": 2368,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1117,14 +1118,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 14,
-        "starsGained": 535
+        "starsGained": 489
       },
       "metadata": {
         "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
         "language": "TypeScript",
         "topics": [],
-        "stars": 80776,
-        "forks": 6032,
+        "stars": 81228,
+        "forks": 6098,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1197,14 +1198,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 15,
-        "starsGained": 815
+        "starsGained": 826
       },
       "metadata": {
         "description": "The only downloader you need. 下载器的集大成者。",
         "language": "Python",
         "topics": [],
-        "stars": 21887,
-        "forks": 1511,
+        "stars": 22634,
+        "forks": 1586,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1274,14 +1275,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 16,
-        "starsGained": 737
+        "starsGained": 796
       },
       "metadata": {
         "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
         "language": "Python",
         "topics": [],
-        "stars": 19354,
-        "forks": 2759,
+        "stars": 20115,
+        "forks": 2862,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1365,8 +1366,8 @@
         "jingyaogong-minimind",
         "firecrawl-firecrawl",
         "cathrynlavery-diagram-design",
-        "mvanhorn-last30days-skill",
         "openvinotoolkit-openvino",
+        "mvanhorn-last30days-skill",
         "google-labs-code-stitch-skills",
         "mjmirza-app-store-compliance",
         "tracer-cloud-opensre",
