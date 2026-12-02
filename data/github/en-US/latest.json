@@ -1,9 +1,9 @@
 {
   "schemaVersion": "trendreader.daily.v1",
-  "packageId": "github-daily-All-2026-12-01",
+  "packageId": "github-daily-All-2026-12-02",
   "locale": "en-US",
-  "generatedAt": "2026-12-01T20:23:28.330Z",
-  "expiresAt": "2026-12-02T20:23:28.330Z",
+  "generatedAt": "2026-12-02T20:23:50.422Z",
+  "expiresAt": "2026-12-03T20:23:50.422Z",
   "sourceWindow": {
     "since": "daily",
     "language": "All",
@@ -18,8 +18,8 @@
     }
   ],
   "taxonomy": {
-    "version": "2026-12-01",
-    "generatedAt": "2026-12-01T20:23:28.330Z",
+    "version": "2026-12-02",
+    "generatedAt": "2026-12-02T20:23:50.422Z",
     "categories": [
       {
         "id": "ai",
@@ -69,14 +69,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 1,
-        "starsGained": 1590
+        "starsGained": 1593
       },
       "metadata": {
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
         "topics": [],
-        "stars": 31512,
-        "forks": 3187,
+        "stars": 32966,
+        "forks": 3299,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -92,7 +92,7 @@
       },
       "readmeSignals": {
         "title": "claude-bughunter",
-        "summary": "A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns 608 now individually cited & auditable across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com. Built by https://www.linkedin.com/in/sachinsharma8080/ — Bug Hunting & GenAI Security Research.",
+        "summary": "A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns 633 now individually cited & auditable across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com. Built by https://www.linkedin.com/in/sachinsharma8080/ — Bug Hunting & GenAI Security Research.",
         "headings": [
           "claude-bughunter",
           "What is this?",
@@ -146,14 +146,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 2,
-        "starsGained": 1020
+        "starsGained": 975
       },
       "metadata": {
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
         "topics": [],
-        "stars": 330451,
-        "forks": 29578,
+        "stars": 331323,
+        "forks": 29650,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -226,14 +226,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 3,
-        "starsGained": 617
+        "starsGained": 578
       },
       "metadata": {
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
         "language": "Python",
         "topics": [],
-        "stars": 69344,
-        "forks": 6504,
+        "stars": 69886,
+        "forks": 6557,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -313,14 +313,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 4,
-        "starsGained": 696
+        "starsGained": 557
       },
       "metadata": {
         "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "language": "Python",
         "topics": [],
-        "stars": 74230,
-        "forks": 9843,
+        "stars": 74753,
+        "forks": 9910,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -400,14 +400,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 5,
-        "starsGained": 231
+        "starsGained": 232
       },
       "metadata": {
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "topics": [],
-        "stars": 20816,
-        "forks": 2466,
+        "stars": 21043,
+        "forks": 2505,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -416,18 +416,28 @@
         ]
       },
       "readmeRef": {
-        "status": "rate_limited",
+        "status": "available",
         "path": "README.md",
         "sha": null,
         "rawUrl": "https://raw.githubusercontent.com/cursor/plugins/main/README.md"
       },
       "readmeSignals": {
-        "title": "plugins",
-        "summary": "Cursor plugin specification and official plugins",
-        "headings": [],
+        "title": "Cursor plugins",
+        "summary": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. | name | Plugin | Author | Category | description from marketplace | | teaching | teaching/ | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. | | continual-learning | continual-learning/ | Eric Zakariasson | Developer Tools | Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. | | cursor-team-kit | cursor-team-kit/ | Eric Zakariasson | Developer Tools | Internal team workflows for CI, code review, shipping, local automation",
+        "headings": [
+          "Cursor plugins",
+          "Plugins",
+          "Repository structure",
+          "License"
+        ],
         "commands": [],
-        "keywords": [],
-        "score": 40
+        "keywords": [
+          "cursor plugins",
+          "plugins",
+          "repository structure",
+          "license"
+        ],
+        "score": 80
       },
       "visual": {
         "kind": "repository_open_graph",
@@ -463,14 +473,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 6,
-        "starsGained": 814
+        "starsGained": 842
       },
       "metadata": {
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "language": "TypeScript",
         "topics": [],
-        "stars": 214391,
-        "forks": 11408,
+        "stars": 215252,
+        "forks": 11477,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -547,14 +557,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 7,
-        "starsGained": 145
+        "starsGained": 130
       },
       "metadata": {
         "description": "The official NGINX Open Source repository.",
         "language": "C",
         "topics": [],
-        "stars": 34128,
-        "forks": 8678,
+        "stars": 34249,
+        "forks": 8691,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -611,7 +621,7 @@
       "rank": {
         "globalRank": 7,
         "categoryRank": 7,
-        "score": 100.5
+        "score": 99
       }
     },
     {
@@ -624,14 +634,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 8,
-        "starsGained": 165
+        "starsGained": 157
       },
       "metadata": {
         "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
         "language": "C++",
         "topics": [],
-        "stars": 13447,
-        "forks": 4012,
+        "stars": 13591,
+        "forks": 4039,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -693,7 +703,7 @@
       "rank": {
         "globalRank": 8,
         "categoryRank": 8,
-        "score": 100.5
+        "score": 99.7
       }
     },
     {
@@ -706,14 +716,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 9,
-        "starsGained": 893
+        "starsGained": 807
       },
       "metadata": {
-        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
         "language": "HTML",
         "topics": [],
-        "stars": 77075,
-        "forks": 5368,
+        "stars": 77796,
+        "forks": 5422,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -729,7 +739,7 @@
       },
       "readmeSignals": {
         "title": "Pi: register the checkout as a local package",
-        "summary": "An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand. 53 diagram types. No shadows. No Mermaid slop. install · what-it-makes · quickstart · onboarding-make-it-look-like-your-brand · import-from-drawio-mermaid-excalidraw-or-plantuml · export-to-png--svg · contributing npx skills add cathrynlavery/diagram-design \"Make me an architecture diagram of my app: frontend, backend, database, Redis cache.\" \"I need a quadrant showing Q2 projects by impact vs effort.\" \"Give me a sequence of a bearer call with token refresh on 401.\" \"Onboard diagram-design to https://yoursite.com\" pulls your palette and fonts so every diagram after this one matches your site",
+        "summary": "An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand. 54 diagram types. No shadows. No Mermaid slop. install · what-it-makes · quickstart · onboarding-make-it-look-like-your-brand · import-from-drawio-mermaid-excalidraw-or-plantuml · export-to-png--svg · contributing npx skills add cathrynlavery/diagram-design \"Make me an architecture diagram of my app: frontend, backend, database, Redis cache.\" \"I need a quadrant showing Q2 projects by impact vs effort.\" \"Give me a sequence of a bearer call with token refresh on 401.\" \"Onboard diagram-design to https://yoursite.com\" pulls your palette and fonts so every diagram after this one matches your site",
         "headings": [
           "Install",
           "Pi: register the checkout as a local package",
@@ -789,14 +799,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 10,
-        "starsGained": 754
+        "starsGained": 691
       },
       "metadata": {
         "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
         "language": "Python",
         "topics": [],
-        "stars": 78842,
-        "forks": 7127,
+        "stars": 79485,
+        "forks": 7243,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -872,14 +882,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 11,
-        "starsGained": 468
+        "starsGained": 399
       },
       "metadata": {
         "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "language": "TypeScript",
         "topics": [],
-        "stars": 15226,
-        "forks": 1821,
+        "stars": 15648,
+        "forks": 1855,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -955,14 +965,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 12,
-        "starsGained": 569
+        "starsGained": 395
       },
       "metadata": {
         "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
         "language": "Shell",
         "topics": [],
-        "stars": 10141,
-        "forks": 850,
+        "stars": 10541,
+        "forks": 876,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1038,14 +1048,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 13,
-        "starsGained": 316
+        "starsGained": 303
       },
       "metadata": {
         "description": "The open-source agent for CI/CD reliability.",
         "language": "Python",
         "topics": [],
-        "stars": 17272,
-        "forks": 2368,
+        "stars": 17554,
+        "forks": 2391,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1118,14 +1128,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 14,
-        "starsGained": 489
+        "starsGained": 466
       },
       "metadata": {
         "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
         "language": "TypeScript",
         "topics": [],
-        "stars": 81228,
-        "forks": 6098,
+        "stars": 81683,
+        "forks": 6128,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1198,14 +1208,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 15,
-        "starsGained": 826
+        "starsGained": 771
       },
       "metadata": {
         "description": "The only downloader you need. 下载器的集大成者。",
         "language": "Python",
         "topics": [],
-        "stars": 22634,
-        "forks": 1586,
+        "stars": 23439,
+        "forks": 1650,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1275,14 +1285,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 16,
-        "starsGained": 796
+        "starsGained": 793
       },
       "metadata": {
         "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
         "language": "Python",
         "topics": [],
-        "stars": 20115,
-        "forks": 2862,
+        "stars": 20908,
+        "forks": 2928,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1366,8 +1376,8 @@
         "jingyaogong-minimind",
         "firecrawl-firecrawl",
         "cathrynlavery-diagram-design",
-        "openvinotoolkit-openvino",
         "mvanhorn-last30days-skill",
+        "openvinotoolkit-openvino",
         "google-labs-code-stitch-skills",
         "mjmirza-app-store-compliance",
         "tracer-cloud-opensre",
@@ -1393,7 +1403,7 @@
   "health": {
     "status": "ok",
     "candidateCount": 16,
-    "enrichedRepoCount": 15,
+    "enrichedRepoCount": 16,
     "unclassifiedRepoCount": 4,
     "warnings": [
       "11 repos used README images, 0 used Agnes images, 5 fell back to repository Open Graph covers"
