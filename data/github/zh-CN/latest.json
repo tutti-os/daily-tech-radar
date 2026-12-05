@@ -1,9 +1,9 @@
 {
   "schemaVersion": "trendreader.daily.v1",
-  "packageId": "github-daily-All-2026-12-04",
+  "packageId": "github-daily-All-2026-12-05",
   "locale": "zh-CN",
-  "generatedAt": "2026-12-04T20:17:38.950Z",
-  "expiresAt": "2026-12-05T20:17:38.950Z",
+  "generatedAt": "2026-12-05T20:16:15.398Z",
+  "expiresAt": "2026-12-06T20:16:15.398Z",
   "sourceWindow": {
     "since": "daily",
     "language": "All",
@@ -14,12 +14,12 @@
       "id": "github_trending_html",
       "role": "candidate",
       "status": "ok",
-      "itemCount": 10
+      "itemCount": 14
     }
   ],
   "taxonomy": {
-    "version": "2026-12-04",
-    "generatedAt": "2026-12-04T20:17:38.950Z",
+    "version": "2026-12-05",
+    "generatedAt": "2026-12-05T20:16:15.398Z",
     "categories": [
       {
         "id": "ai",
@@ -60,6 +60,262 @@
   },
   "repos": [
     {
+      "id": "infisical-infisical",
+      "owner": "Infisical",
+      "name": "infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "avatarUrl": "https://github.com/Infisical.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 1,
+        "starsGained": 513
+      },
+      "metadata": {
+        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 31848,
+        "forks": 2696,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/Infisical/infisical/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. Community | Infisical Cloud | Self-Hosting | Docs | Website | X | Hiring Remote/SF We're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Centralize your application secrets and configuration across every environment, with versioning, rotation, and leak prevention built in. Find secrets that were committed to your code, and block commits that add new ones.",
+        "headings": [
+          "Introduction",
+          "Features",
+          "Secrets Management",
+          "Secret Scanning",
+          "Certificate Management",
+          "Infisical Key Management System (KMS)",
+          "Privileged Access Management (PAM)",
+          "Agent Vault"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "agent",
+          "introduction",
+          "features",
+          "secrets management",
+          "secret scanning"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/Infisical/infisical/main//img/logoname-black.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/Infisical/infisical/main//img/logoname-black.svg",
+        "alt": "infisical",
+        "sourceUrl": "https://raw.githubusercontent.com/Infisical/infisical/main//img/logoname-black.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 1,
+        "categoryRank": 1,
+        "score": 118
+      }
+    },
+    {
+      "id": "jundot-omlx",
+      "owner": "jundot",
+      "name": "omlx",
+      "url": "https://github.com/jundot/omlx",
+      "avatarUrl": "https://github.com/jundot.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 2,
+        "starsGained": 75
+      },
+      "metadata": {
+        "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+        "language": "Python",
+        "topics": [],
+        "stars": 24419,
+        "forks": 2342,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/jundot/omlx/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "No full Xcode? brew install jundot/omlx/omlx installs without the kernels",
+        "summary": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Benchmarks · oMLX.ai Every LLM server I tried made me choose between convenience and control. I wanted to pin everyday models in memory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context stays cached and reusable across requests, making local LLMs practical for real coding work with tools like Claud",
+        "headings": [
+          "Install",
+          "macOS App",
+          "Homebrew",
+          "No full Xcode? brew install jundot/omlx/omlx installs without the kernels",
+          "Upgrade to the latest version",
+          "Run as a background service (auto-restarts on crash)",
+          "Optional: MCP (Model Context Protocol) support, then restart to load it",
+          "From Source"
+        ],
+        "commands": [
+          "pip install mcp",
+          "pip install -e ."
+        ],
+        "keywords": [
+          "llm",
+          "install",
+          "macos app",
+          "homebrew",
+          "no full xcode? brew install jundot/omlx/omlx installs without the kernels"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/icon-rounded-light.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/icon-rounded-light.svg",
+        "alt": "oMLX",
+        "sourceUrl": "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/icon-rounded-light.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched llm"
+        ],
+        "signals": [
+          "llm"
+        ]
+      },
+      "rank": {
+        "globalRank": 2,
+        "categoryRank": 2,
+        "score": 103.5
+      }
+    },
+    {
+      "id": "unslothai-unsloth",
+      "owner": "unslothai",
+      "name": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "avatarUrl": "https://github.com/unslothai.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 3,
+        "starsGained": 175
+      },
+      "metadata": {
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "topics": [],
+        "stars": 81127,
+        "forks": 7657,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/unslothai/unsloth/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "for a public Cloudflare HTTPS link: use  -e UNSLOTH_STUDIO_SECURE=1  instead of -p 8000:8000, and  -p 127.0.0.1:8888:8888  instead of -p 8888:8888",
+        "summary": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows x64 and ARM64 Download macOS Download Linux / Ubuntu deb Download Linux / Ubuntu ARM64 deb Download Linux AppImage Download Download from https://unsloth.ai/download or https://github.com/unslothai/unsloth/releases. The https://hub.docker.com/r/unsloth/unsloth unsloth/unsloth is available on Docker. https://unsloth.ai/docs/get-started/install/docker",
+        "headings": [
+          "⚡ Get started",
+          "⭐ Features",
+          "Run & Build with AI",
+          "Train & Deploy",
+          "🚀 Unsloth Start",
+          "📥 Install",
+          "Unsloth Desktop (recommended)",
+          "Unsloth Studio (web UI)"
+        ],
+        "commands": [
+          "pip install unsloth --torch-backend=auto",
+          "pip install torchao",
+          "pip install unsloth --torch-backend=auto"
+        ],
+        "keywords": [
+          "ai",
+          "llm",
+          "model",
+          "⚡ get started",
+          "⭐ features",
+          "run & build with ai",
+          "train & deploy"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth-desktop-qwen4.png",
+        "thumbUrl": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth-desktop-qwen4.png",
+        "alt": "unsloth desktop",
+        "sourceUrl": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth-desktop-qwen4.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.9,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched llm",
+          "Matched model"
+        ],
+        "signals": [
+          "ai",
+          "llm",
+          "model"
+        ]
+      },
+      "rank": {
+        "globalRank": 3,
+        "categoryRank": 3,
+        "score": 111.5
+      }
+    },
+    {
       "id": "mattpocock-skills",
       "owner": "mattpocock",
       "name": "skills",
@@ -68,15 +324,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 1,
-        "starsGained": 743
+        "sourceRank": 4,
+        "starsGained": 1117
       },
       "metadata": {
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
         "topics": [],
-        "stars": 339396,
-        "forks": 28658,
+        "stars": 340358,
+        "forks": 28865,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -137,9 +393,9 @@
         ]
       },
       "rank": {
-        "globalRank": 1,
-        "categoryRank": 1,
-        "score": 118
+        "globalRank": 4,
+        "categoryRank": 4,
+        "score": 112
       }
     },
     {
@@ -151,15 +407,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 2,
-        "starsGained": 47
+        "sourceRank": 5,
+        "starsGained": 309
       },
       "metadata": {
         "description": "Bitcoin Core integration/staging tree",
         "language": "C++",
         "topics": [],
-        "stars": 90978,
-        "forks": 39494,
+        "stars": 91265,
+        "forks": 39636,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -206,9 +462,245 @@
         "signals": []
       },
       "rank": {
-        "globalRank": 2,
-        "categoryRank": 2,
-        "score": 100.7
+        "globalRank": 5,
+        "categoryRank": 5,
+        "score": 110
+      }
+    },
+    {
+      "id": "niko1221-strata",
+      "owner": "Niko1221",
+      "name": "Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "avatarUrl": "https://github.com/Niko1221.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 6,
+        "starsGained": 787
+      },
+      "metadata": {
+        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "language": "C++",
+        "topics": [],
+        "stars": 51857,
+        "forks": 5985,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "C++"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/Niko1221/Strata/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and yours to run. Use Strata on your desktop or with your favorite coding tools. No account needed. We recommend ISTA-DASLab first, then Unsloth and other providers, where a compatible model fits. | Pack | Size | Made for | | Strata Compact | 11.49 GB | 12 GiB graphics card | | Strata Balanced | 22.64 GB | 24 GiB graphics card | | Strata Ultra | 28.08 GB | 32 GiB graphics card |",
+        "headings": [
+          "Models",
+          "Install",
+          "Desktop app",
+          "Terminal app",
+          "Hardware",
+          "Tools",
+          "Help",
+          "Sponsors of Strata"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "model",
+          "models",
+          "install",
+          "desktop app",
+          "terminal app"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/Niko1221/Strata/main/app/host/public/brand/strata-lockup-light.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/Niko1221/Strata/main/app/host/public/brand/strata-lockup-light.svg",
+        "alt": "Strata",
+        "sourceUrl": "https://raw.githubusercontent.com/Niko1221/Strata/main/app/host/public/brand/strata-lockup-light.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched model"
+        ],
+        "signals": [
+          "ai",
+          "model"
+        ]
+      },
+      "rank": {
+        "globalRank": 6,
+        "categoryRank": 6,
+        "score": 108
+      }
+    },
+    {
+      "id": "ggml-org-llama-cpp",
+      "owner": "ggml-org",
+      "name": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "avatarUrl": "https://github.com/ggml-org.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 7,
+        "starsGained": 169
+      },
+      "metadata": {
+        "description": "LLM inference in C/C++",
+        "language": "C++",
+        "topics": [],
+        "stars": 137567,
+        "forks": 26641,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "C++"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/README.md"
+      },
+      "readmeSignals": {
+        "title": "llama.cpp",
+        "summary": "The main goal of llama.cpp is to enable LLM and MLLM inference with minimal setup and state-of-the-art performance on a wide range of hardware - locally and in the cloud. The llama.cpp project is built on top of the https://github.com/ggml-org/ggml library. A few options to get llama.cpp installed on your machine: Visit https://llama.app and follow the instructions Run with Docker - see our docs/docker.md Download pre-built binaries from the https://github.com/ggml-org/llama.cpp/releases Build from source by cloning this repository - check out docs/build.md",
+        "headings": [
+          "llama.cpp",
+          "Description",
+          "Quick start",
+          "curl",
+          "powershell",
+          "Download and run a model directly from Hugging Face",
+          "Launch OpenAI-compatible API server",
+          "Documentation"
+        ],
+        "commands": [],
+        "keywords": [
+          "llm",
+          "llama.cpp",
+          "description",
+          "quick start",
+          "curl"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://github.com/user-attachments/assets/88726b48-1713-48aa-a525-95a02e78afc4",
+        "thumbUrl": "https://github.com/user-attachments/assets/88726b48-1713-48aa-a525-95a02e78afc4",
+        "alt": "VLM session with `llama cli`",
+        "sourceUrl": "https://github.com/user-attachments/assets/88726b48-1713-48aa-a525-95a02e78afc4",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched llm"
+        ],
+        "signals": [
+          "llm"
+        ]
+      },
+      "rank": {
+        "globalRank": 7,
+        "categoryRank": 7,
+        "score": 102.9
+      }
+    },
+    {
+      "id": "cursor-plugins",
+      "owner": "cursor",
+      "name": "plugins",
+      "url": "https://github.com/cursor/plugins",
+      "avatarUrl": "https://github.com/cursor.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 8,
+        "starsGained": 276
+      },
+      "metadata": {
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 21865,
+        "forks": 2734,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/cursor/plugins/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Cursor plugins",
+        "summary": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. | name | Plugin | Author | Category | description from marketplace | | teaching | teaching/ | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. | | continual-learning | continual-learning/ | Eric Zakariasson | Developer Tools | Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. | | cursor-team-kit | cursor-team-kit/ | Eric Zakariasson | Developer Tools | Internal team workflows for CI, code review, shipping, local automation",
+        "headings": [
+          "Cursor plugins",
+          "Plugins",
+          "Repository structure",
+          "License"
+        ],
+        "commands": [],
+        "keywords": [
+          "cursor plugins",
+          "plugins",
+          "repository structure",
+          "license"
+        ],
+        "score": 80
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/cursor/plugins",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/cursor/plugins",
+        "alt": "cursor/plugins",
+        "sourceUrl": "https://github.com/cursor/plugins",
+        "promptHash": "sha256:4b8206bfeced"
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 8,
+        "categoryRank": 8,
+        "score": 104
       }
     },
     {
@@ -220,15 +712,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 3,
-        "starsGained": 222
+        "sourceRank": 9,
+        "starsGained": 969
       },
       "metadata": {
         "description": "The Open Standard for Generative UI",
         "language": "TypeScript",
         "topics": [],
-        "stars": 17052,
-        "forks": 1173,
+        "stars": 18053,
+        "forks": 1317,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -293,29 +785,29 @@
         ]
       },
       "rank": {
-        "globalRank": 3,
-        "categoryRank": 3,
-        "score": 114
+        "globalRank": 9,
+        "categoryRank": 9,
+        "score": 102
       }
     },
     {
-      "id": "andrewyng-openworker",
-      "owner": "andrewyng",
-      "name": "openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "avatarUrl": "https://github.com/andrewyng.png",
+      "id": "alishahryar1-free-claude-code",
+      "owner": "Alishahryar1",
+      "name": "free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "avatarUrl": "https://github.com/Alishahryar1.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 4,
-        "starsGained": 291
+        "sourceRank": 10,
+        "starsGained": 388
       },
       "metadata": {
-        "description": "",
+        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
         "language": "Python",
         "topics": [],
-        "stars": 20343,
-        "forks": 2932,
+        "stars": 77140,
+        "forks": 12059,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -327,191 +819,37 @@
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/andrewyng/openworker/main/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/README.md"
       },
       "readmeSignals": {
-        "title": "1. One-time bootstrap - creates the Python venv at .venv",
-        "summary": "A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the OpenWorker Harness SDK. Bring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval. This README mainly covers the OpenWorker Desktop App. For SDK setup, examples and architecture, see the harness/README.md.",
+        "title": null,
+        "summary": "quick-start · choose-a-provider · integrations · use-the-api-directly · use-from-your-phone · manage-your-installation Independent open-source project. Not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic. Route any supported harness to models from any supported provider. 12 supported harnesses: https://code.claude.com/docs/en/overview, https://github.com/openai/codex, https://github.com/earendil-works/pi, https://github.com/anomalyco/opencode, https://github.com/cline/cline, https://github.com/NousResearch/hermes-agent, https://github.com/deepseek-ai/deepseek-harness, https://github.com/xai-org/grok-build, https://research.meta.ai/blog/introducing",
         "headings": [
-          "Use the OpenWorker Desktop App",
-          "Build agentic apps using OpenWorker Harness SDK",
-          "What you can do with the Desktop App",
-          "Try your first task",
-          "Governed by design",
-          "Bring your own model",
-          "Desktop App privacy",
-          "Documentation"
+          "Features",
+          "Quick Start",
+          "1. Install",
+          "2. Start FCC",
+          "3. Configure NVIDIA NIM",
+          "4. Run Your Coding Agent",
+          "Choose A Provider",
+          "LM Studio"
         ],
-        "commands": [
-          "npm install @openworkerai/harness-sdk",
-          "npm install\nnpm run dev        # browser UI on the Vite dev port"
-        ],
+        "commands": [],
         "keywords": [
-          "use the openworker desktop app",
-          "build agentic apps using openworker harness sdk",
-          "what you can do with the desktop app",
-          "try your first task"
+          "model",
+          "features",
+          "quick start",
+          "1. install",
+          "2. start fcc"
         ],
         "score": 100
       },
       "visual": {
         "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/how-it-works.png",
-        "thumbUrl": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/how-it-works.png",
-        "alt": "How the OpenWorker Desktop App works",
-        "sourceUrl": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/how-it-works.png",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "unclassified",
-        "secondaryCategoryIds": [],
-        "confidence": 0.4,
-        "method": "rules",
-        "reasons": [
-          "No taxonomy rule matched with enough confidence"
-        ],
-        "signals": []
-      },
-      "rank": {
-        "globalRank": 4,
-        "categoryRank": 4,
-        "score": 112
-      }
-    },
-    {
-      "id": "universidade-livre-ciencia-da-computacao",
-      "owner": "Universidade-Livre",
-      "name": "ciencia-da-computacao",
-      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-      "avatarUrl": "https://github.com/Universidade-Livre.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 5,
-        "starsGained": 58
-      },
-      "metadata": {
-        "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-        "language": "",
-        "topics": [],
-        "stars": 21274,
-        "forks": 1719,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": []
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/Universidade-Livre/ciencia-da-computacao/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Conteúdos",
-        "summary": "Universidade Brasileira Livre Um caminho para a educação autodidata em Ciência da Computação! sum%C3%A1rio comunidade t%C3%A9cnicas-de-estudo-organiza%C3%A7%C3%A3o-e-aprendizagem curr%C3%ADculo CODEOFCONDUCT.md time O Curso de Ciência da Computação oferecido pela Universidade Livre Brasileira é uma educação completa em Ciência da Computação usando materiais on-line e em Português do Brasil. Este Curso não é pensado para treinamento em tecnologias específicas ou focado em habilidades profissionais direcionadas ao mercado, e sim para aqueles que desejam uma educação própria, com qualidade, fundada nos conceitos fundamentais da computação e é planejada para alunos com disciplina, comprometiment",
-        "headings": [
-          "Conteúdos",
-          "Sumário",
-          "Comunidade",
-          "Antes de começar",
-          "Técnicas de estudo, organização e aprendizagem",
-          "Git e GitHub",
-          "Currículo",
-          "Dependências entre assuntos"
-        ],
-        "commands": [],
-        "keywords": [
-          "conteúdos",
-          "sumário",
-          "comunidade",
-          "antes de começar"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/Universidade-Livre/imagens/refs/heads/main/outras/placeholder.png",
-        "thumbUrl": "https://raw.githubusercontent.com/Universidade-Livre/imagens/refs/heads/main/outras/placeholder.png",
-        "alt": "Universidade-Livre/ciencia-da-computacao",
-        "sourceUrl": "https://raw.githubusercontent.com/Universidade-Livre/imagens/refs/heads/main/outras/placeholder.png",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "unclassified",
-        "secondaryCategoryIds": [],
-        "confidence": 0.4,
-        "method": "rules",
-        "reasons": [
-          "No taxonomy rule matched with enough confidence"
-        ],
-        "signals": []
-      },
-      "rank": {
-        "globalRank": 5,
-        "categoryRank": 5,
-        "score": 95.8
-      }
-    },
-    {
-      "id": "ravindu644-droidspaces-oss",
-      "owner": "ravindu644",
-      "name": "Droidspaces-OSS",
-      "url": "https://github.com/ravindu644/Droidspaces-OSS",
-      "avatarUrl": "https://github.com/ravindu644.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 6,
-        "starsGained": 134
-      },
-      "metadata": {
-        "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-        "language": "Kotlin",
-        "topics": [],
-        "stars": 3025,
-        "forks": 336,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Kotlin"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/ravindu644/Droidspaces-OSS/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Droidspaces",
-        "summary": "English | ./Documentation/zh-CN/README.md Droidspaces runs full Linux distributions as containers on a rooted Android phone or a Linux PC. Each container boots its own init system, whether systemd, OpenRC or any other, on the host's kernel. There is no emulation and no virtual machine, so programs run at native speed. One static binary of about 450 KB does all of it, and the Android app drives that binary so you never need a terminal to get started. A real Linux system, not a chroot, not PRoot, not a virtual machine. Ubuntu, Debian, Fedora, Arch, Alpine, NixOS, OpenWrt and more boot with their own init as PID 1. Services, timers, reboot from inside the container, all of it works. Networking ",
-        "headings": [
-          "Droidspaces",
-          "Requirements",
-          "Get started",
-          "Screenshots",
-          "Documentation",
-          "Credits",
-          "License"
-        ],
-        "commands": [],
-        "keywords": [
-          "ai",
-          "droidspaces",
-          "requirements",
-          "get started",
-          "screenshots"
-        ],
-        "score": 95
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/ravindu644/Droidspaces-OSS/main/Documentation/resources/readme/hero.png",
-        "thumbUrl": "https://raw.githubusercontent.com/ravindu644/Droidspaces-OSS/main/Documentation/resources/readme/hero.png",
-        "alt": "Real Linux on Android, systemd and all. Droidspaces runs full Linux distributions directly on your phone",
-        "sourceUrl": "https://raw.githubusercontent.com/ravindu644/Droidspaces-OSS/main/Documentation/resources/readme/hero.png",
+        "url": "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/assets/package-manager-uv.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/assets/package-manager-uv.svg",
+        "alt": "Package Manager: uv",
+        "sourceUrl": "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/assets/package-manager-uv.svg",
         "promptHash": null
       },
       "classification": {
@@ -520,172 +858,96 @@
         "confidence": 0.7,
         "method": "rules",
         "reasons": [
-          "Matched ai"
+          "Matched model"
         ],
         "signals": [
-          "ai"
+          "model"
         ]
       },
       "rank": {
-        "globalRank": 6,
-        "categoryRank": 6,
-        "score": 101.4
+        "globalRank": 10,
+        "categoryRank": 10,
+        "score": 100
       }
     },
     {
-      "id": "infisical-infisical",
-      "owner": "Infisical",
-      "name": "infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "avatarUrl": "https://github.com/Infisical.png",
+      "id": "figma-mcp-server-guide",
+      "owner": "figma",
+      "name": "mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "avatarUrl": "https://github.com/figma.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 7,
-        "starsGained": 102
+        "sourceRank": 11,
+        "starsGained": 36
       },
       "metadata": {
-        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "language": "TypeScript",
+        "description": "A guide on how to use the Figma MCP server",
+        "language": "Python",
         "topics": [],
-        "stars": 31260,
-        "forks": 2544,
+        "stars": 2358,
+        "forks": 280,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
         "topLanguages": [
-          "TypeScript"
+          "Python"
         ]
       },
       "readmeRef": {
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/Infisical/infisical/main/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/figma/mcp-server-guide/main/README.md"
       },
       "readmeSignals": {
-        "title": null,
-        "summary": "The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. Community | Infisical Cloud | Self-Hosting | Docs | Website | X | Hiring Remote/SF We're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Centralize your application secrets and configuration across every environment, with versioning, rotation, and leak prevention built in. Find secrets that were committed to your code, and block commits that add new ones.",
+        "title": "Figma MCP Server Guide",
+        "summary": "The Figma MCP server brings Figma directly into your workflow by providing important design information and context to AI agents generating code from Figma design files. For the complete set of Figma MCP server docs, see our https://developers.figma.com/docs/figma-mcp-server/. By using the Figma MCP server and the related resources including these skills, you agree to the https://www.figma.com/legal/developer-terms/. These skills are currently available as a Beta feature. Write to the canvas remote server only: Create and modify native Figma content directly from your MCP client. With the right skills, agents can build and update frames, components, variables, and auto layout in your Figma f",
         "headings": [
-          "Introduction",
+          "Figma MCP Server Guide",
           "Features",
-          "Secrets Management",
-          "Secret Scanning",
-          "Certificate Management",
-          "Infisical Key Management System (KMS)",
-          "Privileged Access Management (PAM)",
-          "Agent Vault"
+          "Installation & Setup",
+          "Connect to the Figma MCP server",
+          "Prompting your MCP client",
+          "Tools and skills",
+          "MCP best practices",
+          "Structure your Figma file for better code"
         ],
         "commands": [],
         "keywords": [
-          "ai",
-          "agent",
-          "introduction",
+          "mcp",
+          "figma mcp server guide",
           "features",
-          "secrets management",
-          "secret scanning"
+          "installation & setup",
+          "connect to the figma mcp server"
         ],
         "score": 100
       },
       "visual": {
         "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/Infisical/infisical/main//img/logoname-black.svg",
-        "thumbUrl": "https://raw.githubusercontent.com/Infisical/infisical/main//img/logoname-black.svg",
-        "alt": "infisical",
-        "sourceUrl": "https://raw.githubusercontent.com/Infisical/infisical/main//img/logoname-black.svg",
+        "url": "https://help.figma.com/hc/article_attachments/34049303807895",
+        "thumbUrl": "https://help.figma.com/hc/article_attachments/34049303807895",
+        "alt": "figma/mcp-server-guide",
+        "sourceUrl": "https://help.figma.com/hc/article_attachments/34049303807895",
         "promptHash": null
       },
       "classification": {
         "primaryCategoryId": "ai",
         "secondaryCategoryIds": [],
-        "confidence": 0.8,
+        "confidence": 0.7,
         "method": "rules",
         "reasons": [
-          "Matched ai",
-          "Matched agent"
+          "Matched mcp"
         ],
         "signals": [
-          "ai",
-          "agent"
+          "mcp"
         ]
       },
       "rank": {
-        "globalRank": 7,
-        "categoryRank": 7,
-        "score": 96.2
-      }
-    },
-    {
-      "id": "cursor-plugins",
-      "owner": "cursor",
-      "name": "plugins",
-      "url": "https://github.com/cursor/plugins",
-      "avatarUrl": "https://github.com/cursor.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 8,
-        "starsGained": 279
-      },
-      "metadata": {
-        "description": "Cursor plugin specification and official plugins",
-        "language": "TypeScript",
-        "topics": [],
-        "stars": 21618,
-        "forks": 2611,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "TypeScript"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/cursor/plugins/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Cursor plugins",
-        "summary": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. | name | Plugin | Author | Category | description from marketplace | | teaching | teaching/ | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. | | continual-learning | continual-learning/ | Eric Zakariasson | Developer Tools | Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. | | cursor-team-kit | cursor-team-kit/ | Eric Zakariasson | Developer Tools | Internal team workflows for CI, code review, shipping, local automation",
-        "headings": [
-          "Cursor plugins",
-          "Plugins",
-          "Repository structure",
-          "License"
-        ],
-        "commands": [],
-        "keywords": [
-          "cursor plugins",
-          "plugins",
-          "repository structure",
-          "license"
-        ],
-        "score": 80
-      },
-      "visual": {
-        "kind": "repository_open_graph",
-        "url": "https://opengraph.githubassets.com/daily-tech-radar/cursor/plugins",
-        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/cursor/plugins",
-        "alt": "cursor/plugins",
-        "sourceUrl": "https://github.com/cursor/plugins",
-        "promptHash": "sha256:4b8206bfeced"
-      },
-      "classification": {
-        "primaryCategoryId": "unclassified",
-        "secondaryCategoryIds": [],
-        "confidence": 0.4,
-        "method": "rules",
-        "reasons": [
-          "No taxonomy rule matched with enough confidence"
-        ],
-        "signals": []
-      },
-      "rank": {
-        "globalRank": 8,
-        "categoryRank": 8,
-        "score": 104
+        "globalRank": 11,
+        "categoryRank": 11,
+        "score": 81.6
       }
     },
     {
@@ -697,15 +959,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 9,
-        "starsGained": 156
+        "sourceRank": 12,
+        "starsGained": 346
       },
       "metadata": {
         "description": "Chrome DevTools for coding agents",
         "language": "TypeScript",
         "topics": [],
-        "stars": 60556,
-        "forks": 4883,
+        "stars": 60928,
+        "forks": 5024,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -766,72 +1028,70 @@
         ]
       },
       "rank": {
-        "globalRank": 9,
-        "categoryRank": 9,
-        "score": 97.6
+        "globalRank": 12,
+        "categoryRank": 12,
+        "score": 96
       }
     },
     {
-      "id": "tauricresearch-tradingagents",
-      "owner": "TauricResearch",
-      "name": "TradingAgents",
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "avatarUrl": "https://github.com/TauricResearch.png",
+      "id": "voltagent-awesome-design-md",
+      "owner": "VoltAgent",
+      "name": "awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "avatarUrl": "https://github.com/VoltAgent.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 10,
-        "starsGained": 212
+        "sourceRank": 13,
+        "starsGained": 1682
       },
       "metadata": {
-        "description": "TradingAgents: Towards Agentic Finance Research",
-        "language": "TypeScript",
+        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "language": "",
         "topics": [],
-        "stars": 124998,
-        "forks": 23890,
+        "stars": 134584,
+        "forks": 14796,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
-        "topLanguages": [
-          "TypeScript"
-        ]
+        "topLanguages": []
       },
       "readmeRef": {
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/TauricResearch/TradingAgents/main/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/README.md"
       },
       "readmeSignals": {
-        "title": null,
-        "summary": "English | Deutsch | Español | français | 日本語 | 한국어 | Português | Русский | 中文 TradingAgents: Towards Agentic Finance Research Sign up at https://tauric.ai/signup. Create your https://tauric.ai/settings/api-keys. Or with npm: npm i -g @tauric/tradingagents Start your agentic finance research with Tauric! | Provider | Needs | | Tauric AI | https://tauric.ai/signup | | OpenAI, Anthropic, Google, DeepSeek, OpenRouter | their API key | | Self-hosted models vLLM, Ollama | its address and model | | AI subscriptions ChatGPT | tradingagents login chatgpt | With another provider, /login adds a Tauric API key for filings, statements and news. See docs/models.md.",
+        "title": "Awesome DESIGN.md",
+        "summary": "Curated collection of DESIGN.md analysis by developer focused websites. Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language. Built with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs. DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your project root and any AI coding agent or Google Stitch instantly understands how your UI should look. Markdown is",
         "headings": [
-          "Quick start",
-          "Models",
-          "Usage",
-          "Architecture",
-          "Agents and skills",
-          "Documentation",
-          "Citation",
-          "License"
+          "Awesome DESIGN.md",
+          "What is DESIGN.md?",
+          "Request a DESIGN.md",
+          "Collection",
+          "AI & LLM Platforms",
+          "Developer Tools & IDEs",
+          "Backend, Database & DevOps",
+          "Productivity & SaaS"
         ],
         "commands": [],
         "keywords": [
           "agent",
-          "quick start",
-          "models",
-          "usage",
-          "architecture"
+          "awesome design.md",
+          "what is design.md?",
+          "request a design.md",
+          "collection"
         ],
         "score": 100
       },
       "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/TauricResearch/TradingAgents/main/assets/demo.gif",
-        "thumbUrl": "https://raw.githubusercontent.com/TauricResearch/TradingAgents/main/assets/demo.gif",
-        "alt": "TradingAgents researching a question in the terminal",
-        "sourceUrl": "https://raw.githubusercontent.com/TauricResearch/TradingAgents/main/assets/demo.gif",
-        "promptHash": null
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/VoltAgent/awesome-design-md",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/VoltAgent/awesome-design-md",
+        "alt": "VoltAgent/awesome-design-md",
+        "sourceUrl": "https://github.com/VoltAgent/awesome-design-md",
+        "promptHash": "sha256:b998204198f2"
       },
       "classification": {
         "primaryCategoryId": "ai",
@@ -846,9 +1106,91 @@
         ]
       },
       "rank": {
-        "globalRank": 10,
-        "categoryRank": 10,
+        "globalRank": 13,
+        "categoryRank": 13,
+        "score": 94
+      }
+    },
+    {
+      "id": "arnasdon-wacrm",
+      "owner": "ArnasDon",
+      "name": "wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "avatarUrl": "https://github.com/ArnasDon.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 14,
+        "starsGained": 156
+      },
+      "metadata": {
+        "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 3211,
+        "forks": 7329,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/ArnasDon/wacrm/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "wacrm — open-source WhatsApp CRM",
+        "summary": "Free, MIT-licensed, self-hosted CRM for WhatsApp® — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations on the official WhatsApp Business API. Fork it, brand it, host it. Website and docs: https://wacrm.tech · https://wacrm.tech/docs · https://wacrm.tech/alternatives · https://wacrm.tech/blog ./LICENSE https://github.com/ArnasDon/wacrm/actions/workflows/ci.yml https://nextjs.org https://supabase.com https://github.com/ArnasDon/wacrm/stargazers This repo is the product — clone or fork it to run your own CRM. The website, self-host docs and comparison guides are at https://wacrm.tech.",
+        "headings": [
+          "wacrm — open-source WhatsApp CRM",
+          "How wacrm compares",
+          "What you get out of the box",
+          "Why fork this?",
+          "Quick start",
+          "Fork on GitHub first: https://github.com/ArnasDon/wacrm → Fork",
+          "🚀 Deploy on Hostinger (recommended)",
+          "Why Hostinger?"
+        ],
+        "commands": [
+          "npm install\ncp .env.local.example .env.local   # fill in Supabase + Meta creds"
+        ],
+        "keywords": [
+          "automation",
+          "wacrm — open-source whatsapp crm",
+          "how wacrm compares",
+          "what you get out of the box",
+          "why fork this?"
+        ],
         "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/ArnasDon/wacrm/main/.github/assets/hostinger-deploy.png",
+        "thumbUrl": "https://raw.githubusercontent.com/ArnasDon/wacrm/main/.github/assets/hostinger-deploy.png",
+        "alt": "Ship your Node.js app in one click — Deploy to Hostinger",
+        "sourceUrl": "https://raw.githubusercontent.com/ArnasDon/wacrm/main/.github/assets/hostinger-deploy.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "tools",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched automation"
+        ],
+        "signals": [
+          "automation"
+        ]
+      },
+      "rank": {
+        "globalRank": 14,
+        "categoryRank": 14,
+        "score": 87.6
       }
     }
   ],
@@ -859,11 +1201,26 @@
       "label": "AI",
       "categoryId": "ai",
       "repoIds": [
+        "infisical-infisical",
         "mattpocock-skills",
-        "ravindu644-droidspaces-oss",
-        "tauricresearch-tradingagents",
+        "unslothai-unsloth",
+        "niko1221-strata",
+        "jundot-omlx",
+        "ggml-org-llama-cpp",
+        "alishahryar1-free-claude-code",
         "chromedevtools-chrome-devtools-mcp",
-        "infisical-infisical"
+        "voltagent-awesome-design-md",
+        "figma-mcp-server-guide"
+      ],
+      "sort": "score"
+    },
+    {
+      "id": "tools",
+      "type": "category",
+      "label": "工具",
+      "categoryId": "tools",
+      "repoIds": [
+        "arnasdon-wacrm"
       ],
       "sort": "score"
     },
@@ -883,21 +1240,19 @@
       "label": "Needs Review",
       "categoryId": "unclassified",
       "repoIds": [
-        "andrewyng-openworker",
-        "cursor-plugins",
         "bitcoin-bitcoin",
-        "universidade-livre-ciencia-da-computacao"
+        "cursor-plugins"
       ],
       "sort": "score"
     }
   ],
   "health": {
     "status": "ok",
-    "candidateCount": 10,
-    "enrichedRepoCount": 10,
-    "unclassifiedRepoCount": 4,
+    "candidateCount": 14,
+    "enrichedRepoCount": 14,
+    "unclassifiedRepoCount": 2,
     "warnings": [
-      "7 repos used README images, 0 used Agnes images, 3 fell back to repository Open Graph covers"
+      "10 repos used README images, 0 used Agnes images, 4 fell back to repository Open Graph covers"
     ]
   }
 }
