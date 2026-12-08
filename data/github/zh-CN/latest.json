@@ -1,9 +1,9 @@
 {
   "schemaVersion": "trendreader.daily.v1",
-  "packageId": "github-daily-All-2026-12-07",
+  "packageId": "github-daily-All-2026-12-08",
   "locale": "zh-CN",
-  "generatedAt": "2026-12-07T20:16:48.089Z",
-  "expiresAt": "2026-12-08T20:16:48.089Z",
+  "generatedAt": "2026-12-08T20:17:25.415Z",
+  "expiresAt": "2026-12-09T20:17:25.415Z",
   "sourceWindow": {
     "since": "daily",
     "language": "All",
@@ -14,12 +14,12 @@
       "id": "github_trending_html",
       "role": "candidate",
       "status": "ok",
-      "itemCount": 16
+      "itemCount": 21
     }
   ],
   "taxonomy": {
-    "version": "2026-12-07",
-    "generatedAt": "2026-12-07T20:16:48.089Z",
+    "version": "2026-12-08",
+    "generatedAt": "2026-12-08T20:17:25.415Z",
     "categories": [
       {
         "id": "ai",
@@ -60,6 +60,166 @@
   },
   "repos": [
     {
+      "id": "chromedevtools-chrome-devtools-mcp",
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "avatarUrl": "https://github.com/ChromeDevTools.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 1,
+        "starsGained": 400
+      },
+      "metadata": {
+        "description": "Chrome DevTools for coding agents",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 62171,
+        "forks": 5244,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Chrome DevTools for agents",
+        "summary": "Chrome DevTools for agents chrome-devtools-mcp lets your coding agent such as Antigravity, Claude, Cursor or Copilot control and inspect a live Chrome browser. It is available as a Model-Context-Protocol MCP server and as a CLIcli. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis. Tool referencetool-reference | CLIcli | Skillsskills | Changelogchangelog | Contributingcontributing | Troubleshootingtroubleshooting | Design Principlesdesign-principles Get performance insights: Uses https://github.com/ChromeDevTools/devtools-frontend to record traces and extract actionable performance insights. Ad",
+        "headings": [
+          "Chrome DevTools for agents",
+          "Key features",
+          "Disclaimers",
+          "**Usage statistics**",
+          "Update checks",
+          "Requirements",
+          "Getting started",
+          "MCP Client configuration"
+        ],
+        "commands": [],
+        "keywords": [
+          "agent",
+          "mcp",
+          "chrome devtools for agents",
+          "key features",
+          "disclaimers",
+          "**usage statistics**"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/ChromeDevTools/chrome-devtools-mcp",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/ChromeDevTools/chrome-devtools-mcp",
+        "alt": "ChromeDevTools/chrome-devtools-mcp",
+        "sourceUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "promptHash": "sha256:335d39c52fa7"
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched agent",
+          "Matched mcp"
+        ],
+        "signals": [
+          "agent",
+          "mcp"
+        ]
+      },
+      "rank": {
+        "globalRank": 1,
+        "categoryRank": 1,
+        "score": 118
+      }
+    },
+    {
+      "id": "helm-helm",
+      "owner": "helm",
+      "name": "helm",
+      "url": "https://github.com/helm/helm",
+      "avatarUrl": "https://github.com/helm.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 2,
+        "starsGained": 60
+      },
+      "metadata": {
+        "description": "The Kubernetes Package Manager",
+        "language": "Go",
+        "topics": [],
+        "stars": 30698,
+        "forks": 7989,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Go"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/helm/helm/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Helm",
+        "summary": "Helm is a tool for managing Charts. Charts are packages of pre-configured Kubernetes resources. Find and use https://artifacthub.io/packages/search?kind=0 to run in Kubernetes Share your own applications as Helm Charts Create reproducible builds of your Kubernetes applications Intelligently manage your Kubernetes manifest files Manage releases of Helm packages Helm is a tool that streamlines installing and managing Kubernetes applications. Think of it like apt/yum/homebrew for Kubernetes. Helm renders your templates and communicates with the Kubernetes API Helm runs on your laptop, CI/CD, or wherever you want it to run. Charts are Helm packages that contain at least two things: A description",
+        "headings": [
+          "Helm",
+          "Helm in a Handbasket",
+          "Helm Development and Stable Versions",
+          "Install",
+          "Docs",
+          "Roadmap",
+          "Community, discussion, contribution, and support",
+          "Contribution"
+        ],
+        "commands": [],
+        "keywords": [
+          "helm",
+          "helm in a handbasket",
+          "helm development and stable versions",
+          "install"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/helm/helm",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/helm/helm",
+        "alt": "helm/helm",
+        "sourceUrl": "https://github.com/helm/helm",
+        "promptHash": "sha256:184f71f7945c"
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 2,
+        "categoryRank": 2,
+        "score": 102
+      }
+    },
+    {
       "id": "rindig-icm-architect",
       "owner": "RinDig",
       "name": "icm-architect",
@@ -68,15 +228,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 1,
-        "starsGained": 1292
+        "sourceRank": 3,
+        "starsGained": 1704
       },
       "metadata": {
         "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
         "language": "Python",
         "topics": [],
-        "stars": 8535,
-        "forks": 775,
+        "stars": 9904,
+        "forks": 962,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -130,72 +290,74 @@
         ]
       },
       "rank": {
-        "globalRank": 1,
-        "categoryRank": 1,
-        "score": 118
+        "globalRank": 3,
+        "categoryRank": 3,
+        "score": 114
       }
     },
     {
-      "id": "niko1221-strata",
-      "owner": "Niko1221",
-      "name": "Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "avatarUrl": "https://github.com/Niko1221.png",
+      "id": "ruvnet-ruflo",
+      "owner": "ruvnet",
+      "name": "ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "avatarUrl": "https://github.com/ruvnet.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 2,
-        "starsGained": 2847
+        "sourceRank": 4,
+        "starsGained": 222
       },
       "metadata": {
-        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-        "language": "C++",
+        "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "language": "TypeScript",
         "topics": [],
-        "stars": 55989,
-        "forks": 6471,
+        "stars": 83339,
+        "forks": 9853,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
         "topLanguages": [
-          "C++"
+          "TypeScript"
         ]
       },
       "readmeRef": {
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/Niko1221/Strata/main/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/ruvnet/ruflo/main/README.md"
       },
       "readmeSignals": {
-        "title": null,
-        "summary": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and yours to run. Use Strata on your desktop or with your favorite coding tools. No account needed. We recommend ISTA-DASLab first, then Unsloth and other providers, where a compatible model fits. | Pack | Size | Made for | | Strata Compact | 11.49 GB | 12 GiB graphics card | | Strata Balanced | 22.64 GB | 24 GiB graphics card | | Strata Ultra | 28.08 GB | 32 GiB graphics card |",
+        "title": "One-line install (POSIX shells only — see Windows note below)",
+        "summary": "An agent meta-harness for Claude Code and Codex. Then open Claude Code in the same folder and give it a real task, for example: init adds ruflo's agents, hooks, memory and MCP server to the project, and Claude Code picks them up on its next start. Codex and other MCP clients work too: point them at npx -y ruflo@latest mcp start. Check the result. Ask the agent to name the module it chose, show the test it added, and report the test command and result. Review the diff in your project. docs/ruflo-explained.md · mission-control · install-options There are two different install paths with very different surface areas. Pick based on what you need 1744:",
         "headings": [
-          "Models",
-          "Install",
-          "Desktop app",
-          "Terminal app",
-          "Hardware",
-          "Tools",
-          "Help",
-          "Sponsors of Strata"
+          "ruOS Desktop",
+          "Run your first task",
+          "<img src=\"docs/assets/readme/icons/terminal.svg\" width=\"28\" height=\"28\" alt=\"\"> CLI Install",
+          "One-line install (POSIX shells only — see Windows note below)",
+          "Interactive setup wizard — runs identically on every platform",
+          "Quick non-interactive init",
+          "npx ruflo@latest init",
+          "Or install globally"
         ],
-        "commands": [],
+        "commands": [
+          "npm install -g ruflo@latest"
+        ],
         "keywords": [
           "ai",
-          "model",
-          "models",
-          "install",
-          "desktop app",
-          "terminal app"
+          "agent",
+          "ruos desktop",
+          "run your first task",
+          "<img src=\"docs/assets/readme/icons/terminal.svg\" width=\"28\" height=\"28\" alt=\"\"> cli install",
+          "one-line install (posix shells only — see windows note below)"
         ],
         "score": 100
       },
       "visual": {
         "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/Niko1221/Strata/main/app/host/public/brand/strata-lockup-light.svg",
-        "thumbUrl": "https://raw.githubusercontent.com/Niko1221/Strata/main/app/host/public/brand/strata-lockup-light.svg",
-        "alt": "Strata",
-        "sourceUrl": "https://raw.githubusercontent.com/Niko1221/Strata/main/app/host/public/brand/strata-lockup-light.svg",
+        "url": "https://raw.githubusercontent.com/ruvnet/ruflo/main/ruflo/assets/ruflo-neon-flicker.gif",
+        "thumbUrl": "https://raw.githubusercontent.com/ruvnet/ruflo/main/ruflo/assets/ruflo-neon-flicker.gif",
+        "alt": "Ruflo animated neon sign",
+        "sourceUrl": "https://raw.githubusercontent.com/ruvnet/ruflo/main/ruflo/assets/ruflo-neon-flicker.gif",
         "promptHash": null
       },
       "classification": {
@@ -205,71 +367,76 @@
         "method": "rules",
         "reasons": [
           "Matched ai",
-          "Matched model"
+          "Matched agent"
         ],
         "signals": [
           "ai",
-          "model"
+          "agent"
         ]
       },
       "rank": {
-        "globalRank": 2,
-        "categoryRank": 2,
-        "score": 116
+        "globalRank": 4,
+        "categoryRank": 4,
+        "score": 112
       }
     },
     {
-      "id": "bitcoin-bitcoin",
-      "owner": "bitcoin",
-      "name": "bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "avatarUrl": "https://github.com/bitcoin.png",
+      "id": "prettier-prettier",
+      "owner": "prettier",
+      "name": "prettier",
+      "url": "https://github.com/prettier/prettier",
+      "avatarUrl": "https://github.com/prettier.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 3,
-        "starsGained": 573
+        "sourceRank": 5,
+        "starsGained": 17
       },
       "metadata": {
-        "description": "Bitcoin Core integration/staging tree",
-        "language": "C++",
+        "description": "Prettier is an opinionated code formatter.",
+        "language": "JavaScript",
         "topics": [],
-        "stars": 92027,
-        "forks": 39825,
+        "stars": 52623,
+        "forks": 5118,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
         "topLanguages": [
-          "C++"
+          "JavaScript"
         ]
       },
       "readmeRef": {
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/bitcoin/bitcoin/master/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/prettier/prettier/main/README.md"
       },
       "readmeSignals": {
         "title": null,
-        "summary": "Bitcoin Core integration/staging tree ===================================== For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user interface, which can be optionally built. Further information about Bitcoin Core is available in the /doc. Bitcoin Core is released under the terms of the MIT license. See COPYING for more information or see https://opensource.org/license/MIT.",
+        "summary": "JavaScript · TypeScript · Flow · JSX · JSON CSS · SCSS · Less HTML · Vue · Angular GraphQL · Markdown · YAML Your favorite language? Prettier is an opinionated code formatter. It enforces a consistent style by parsing your code and re-printing it with its own rules that take the maximum line length into account, wrapping code when necessary. Prettier can be run https://prettier.io/docs/editors on-save, in a https://prettier.io/docs/precommit, or in https://prettier.io/docs/cli--list-different to ensure your codebase has a consistent style without devs ever having to post a nit-picky comment on a code review ever again!",
         "headings": [
-          "Automated Testing",
-          "Manual Quality Assurance (QA) Testing"
+          "Intro",
+          "Input",
+          "Output",
+          "Badge",
+          "Contributing"
         ],
         "commands": [],
         "keywords": [
-          "automated testing",
-          "manual quality assurance (qa) testing"
+          "intro",
+          "input",
+          "output",
+          "badge"
         ],
-        "score": 70
+        "score": 85
       },
       "visual": {
         "kind": "repository_open_graph",
-        "url": "https://opengraph.githubassets.com/daily-tech-radar/bitcoin/bitcoin",
-        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/bitcoin/bitcoin",
-        "alt": "bitcoin/bitcoin",
-        "sourceUrl": "https://github.com/bitcoin/bitcoin",
-        "promptHash": "sha256:b72dd9e81e53"
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/prettier/prettier",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/prettier/prettier",
+        "alt": "prettier/prettier",
+        "sourceUrl": "https://github.com/prettier/prettier",
+        "promptHash": "sha256:bab6eced68ac"
       },
       "classification": {
         "primaryCategoryId": "unclassified",
@@ -282,9 +449,167 @@
         "signals": []
       },
       "rank": {
-        "globalRank": 3,
-        "categoryRank": 3,
-        "score": 114
+        "globalRank": 5,
+        "categoryRank": 5,
+        "score": 91.7
+      }
+    },
+    {
+      "id": "fluxcd-flux2",
+      "owner": "fluxcd",
+      "name": "flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "avatarUrl": "https://github.com/fluxcd.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 6,
+        "starsGained": 58
+      },
+      "metadata": {
+        "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+        "language": "Go",
+        "topics": [],
+        "stars": 8659,
+        "forks": 865,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Go"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/fluxcd/flux2/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Flux version 2",
+        "summary": "Flux is a tool for keeping Kubernetes clusters in sync with sources of configuration like Git repositories and OCI artifacts, and automating updates to configuration when there is new code to deploy. Flux version 2 \"v2\" is built from the ground up to use Kubernetes' API extension system, and to integrate with Prometheus and other core components of the Kubernetes ecosystem. In version 2, Flux supports multi-tenancy and support for syncing an arbitrary number of Git repositories, among other long-requested features. Flux v2 is constructed with the gitops-toolkit, a set of composable APIs and specialized tools for building Continuous Delivery on top of Kubernetes.",
+        "headings": [
+          "Flux version 2",
+          "Quickstart and documentation",
+          "GitOps Toolkit",
+          "Components",
+          "Community",
+          "Events"
+        ],
+        "commands": [],
+        "keywords": [
+          "tool",
+          "flux version 2",
+          "quickstart and documentation",
+          "gitops toolkit",
+          "components"
+        ],
+        "score": 90
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/fluxcd/flux2/main/docs/diagrams/fluxcd-controllers.png",
+        "thumbUrl": "https://raw.githubusercontent.com/fluxcd/flux2/main/docs/diagrams/fluxcd-controllers.png",
+        "alt": "overview",
+        "sourceUrl": "https://raw.githubusercontent.com/fluxcd/flux2/main/docs/diagrams/fluxcd-controllers.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "tools",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched tool"
+        ],
+        "signals": [
+          "tool"
+        ]
+      },
+      "rank": {
+        "globalRank": 6,
+        "categoryRank": 6,
+        "score": 93.8
+      }
+    },
+    {
+      "id": "rohitg00-ai-engineering-from-scratch",
+      "owner": "rohitg00",
+      "name": "ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "avatarUrl": "https://github.com/rohitg00.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 7,
+        "starsGained": 219
+      },
+      "metadata": {
+        "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+        "language": "Python",
+        "topics": [],
+        "stars": 82329,
+        "forks": 14885,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/rohitg00/ai-engineering-from-scratch/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Implement model internals, retrieval pipelines, and agent runtimes. Test them, inspect failures, and keep the code and evaluation results. Free, open source, MIT. Learn on the website, with a coding agent, or by running local code. 542 lessons. 20 phases. Python, TypeScript, Rust, Julia, Go. Turn your coding agent into a tutor with one command: Your support keeps every lesson free and open source. See all supporters · Become a sponsor A framework call hides the part that breaks. When a loss turns into NaN or an agent repeats the same tool call, the person who wrote the small version knows where to look. Most lessons have you write that small version first and run it, then show where producti",
+        "headings": [
+          "Sponsors",
+          "Why build it from scratch",
+          "Learning paths",
+          "Gradient descent",
+          "Projects",
+          "Choose how to learn",
+          "On the website",
+          "With an AI tutor"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "sponsors",
+          "why build it from scratch",
+          "learning paths",
+          "gradient descent"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/rohitg00/ai-engineering-from-scratch/main/assets/readme/header-light.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/rohitg00/ai-engineering-from-scratch/main/assets/readme/header-light.svg",
+        "alt": "AI Engineering from Scratch",
+        "sourceUrl": "https://raw.githubusercontent.com/rohitg00/ai-engineering-from-scratch/main/assets/readme/header-light.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 7,
+        "categoryRank": 7,
+        "score": 106
       }
     },
     {
@@ -296,15 +621,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 4,
-        "starsGained": 1306
+        "sourceRank": 8,
+        "starsGained": 1182
       },
       "metadata": {
         "description": "The Open Standard for Generative UI",
         "language": "TypeScript",
         "topics": [],
-        "stars": 20419,
-        "forks": 1567,
+        "stars": 21417,
+        "forks": 1679,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -369,155 +694,57 @@
         ]
       },
       "rank": {
-        "globalRank": 4,
-        "categoryRank": 4,
-        "score": 112
+        "globalRank": 8,
+        "categoryRank": 8,
+        "score": 104
       }
     },
     {
-      "id": "infisical-infisical",
-      "owner": "Infisical",
-      "name": "infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "avatarUrl": "https://github.com/Infisical.png",
+      "id": "elastic-elasticsearch",
+      "owner": "elastic",
+      "name": "elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "avatarUrl": "https://github.com/elastic.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 5,
-        "starsGained": 582
+        "sourceRank": 9,
+        "starsGained": 71
       },
       "metadata": {
-        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "language": "TypeScript",
+        "description": "Free and Open Source, Distributed, RESTful Search Engine",
+        "language": "Java",
         "topics": [],
-        "stars": 33010,
-        "forks": 2880,
+        "stars": 79066,
+        "forks": 26173,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
         "topLanguages": [
-          "TypeScript"
+          "Java"
         ]
       },
       "readmeRef": {
-        "status": "available",
-        "path": "README.md",
+        "status": "missing",
+        "path": null,
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/Infisical/infisical/main/README.md"
+        "rawUrl": null
       },
       "readmeSignals": {
-        "title": null,
-        "summary": "The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. Community | Infisical Cloud | Self-Hosting | Docs | Website | X | Hiring Remote/SF We're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Centralize your application secrets and configuration across every environment, with versioning, rotation, and leak prevention built in. Find secrets that were committed to your code, and block commits that add new ones.",
-        "headings": [
-          "Introduction",
-          "Features",
-          "Secrets Management",
-          "Secret Scanning",
-          "Certificate Management",
-          "Infisical Key Management System (KMS)",
-          "Privileged Access Management (PAM)",
-          "Agent Vault"
-        ],
+        "title": "elasticsearch",
+        "summary": "Free and Open Source, Distributed, RESTful Search Engine",
+        "headings": [],
         "commands": [],
-        "keywords": [
-          "ai",
-          "agent",
-          "introduction",
-          "features",
-          "secrets management",
-          "secret scanning"
-        ],
-        "score": 100
+        "keywords": [],
+        "score": 40
       },
       "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/Infisical/infisical/main//img/logoname-black.svg",
-        "thumbUrl": "https://raw.githubusercontent.com/Infisical/infisical/main//img/logoname-black.svg",
-        "alt": "infisical",
-        "sourceUrl": "https://raw.githubusercontent.com/Infisical/infisical/main//img/logoname-black.svg",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.8,
-        "method": "rules",
-        "reasons": [
-          "Matched ai",
-          "Matched agent"
-        ],
-        "signals": [
-          "ai",
-          "agent"
-        ]
-      },
-      "rank": {
-        "globalRank": 5,
-        "categoryRank": 5,
-        "score": 110
-      }
-    },
-    {
-      "id": "jesdga95-basalt",
-      "owner": "jesdga95",
-      "name": "basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "avatarUrl": "https://github.com/jesdga95.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 6,
-        "starsGained": 304
-      },
-      "metadata": {
-        "description": "Local inference engine optimized for NVIDIA Blackwell",
-        "language": "C++",
-        "topics": [],
-        "stars": 3953,
-        "forks": 746,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "C++"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/jesdga95/basalt/main/README.md"
-      },
-      "readmeSignals": {
-        "title": null,
-        "summary": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on an NVIDIA Blackwell GPU sm120 on Linux and Windows x64, and on the DGX Spark GB10, Arm64, with what does not fit in VRAM the experts of a mixture-of-experts model in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: https://basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See CONTRIBUTING.mdother-ways-to-help.",
-        "headings": [
-          "Requirements",
-          "Quick start",
-          "Models",
-          "Video",
-          "Documentation",
-          "Credits",
-          "License"
-        ],
-        "commands": [
-          "pip install -r requirements.txt"
-        ],
-        "keywords": [
-          "requirements",
-          "quick start",
-          "models",
-          "video"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
-        "thumbUrl": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
-        "alt": "Basalt",
-        "sourceUrl": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
-        "promptHash": null
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/elastic/elasticsearch",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/elastic/elasticsearch",
+        "alt": "elastic/elasticsearch",
+        "sourceUrl": "https://github.com/elastic/elasticsearch",
+        "promptHash": "sha256:cc9c2fcb98fa"
       },
       "classification": {
         "primaryCategoryId": "unclassified",
@@ -530,9 +757,86 @@
         "signals": []
       },
       "rank": {
-        "globalRank": 6,
-        "categoryRank": 6,
-        "score": 108
+        "globalRank": 9,
+        "categoryRank": 9,
+        "score": 89.1
+      }
+    },
+    {
+      "id": "nodejs-node",
+      "owner": "nodejs",
+      "name": "node",
+      "url": "https://github.com/nodejs/node",
+      "avatarUrl": "https://github.com/nodejs.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 10,
+        "starsGained": 79
+      },
+      "metadata": {
+        "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+        "language": "JavaScript",
+        "topics": [],
+        "stars": 123723,
+        "forks": 37995,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "JavaScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/nodejs/node/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Node.js",
+        "summary": "Node.js is an open-source, cross-platform JavaScript runtime environment. For information on using Node.js, see the Node.js website. The Node.js project uses an ./GOVERNANCE.md. The OpenJS Foundation provides support for the project. support release-types download lts-current-and-alpha-releases nightly-releases api-documentation verifying-binaries building-nodejs security contributing-to-nodejs current-project-team-members tsc-technical-steering-committee collaborators triagers release-keys license Looking for help? Check out the .github/SUPPORT.md. Alpha: Under active development where semver-major changes are allowed. Each October, a new release line for example, Node.js 27 branches off ma",
+        "headings": [
+          "Node.js",
+          "Table of contents",
+          "Support",
+          "Release types",
+          "Download",
+          "Verifying binaries",
+          "Building Node.js",
+          "Security"
+        ],
+        "commands": [],
+        "keywords": [
+          "node.js",
+          "table of contents",
+          "support",
+          "release types"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/nodejs/node",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/nodejs/node",
+        "alt": "nodejs/node",
+        "sourceUrl": "https://github.com/nodejs/node",
+        "promptHash": "sha256:52b7d21bf01f"
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 10,
+        "categoryRank": 10,
+        "score": 87.9
       }
     },
     {
@@ -544,15 +848,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 7,
-        "starsGained": 1026
+        "sourceRank": 11,
+        "starsGained": 1416
       },
       "metadata": {
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "language": "Rust",
         "topics": [],
-        "stars": 11580,
-        "forks": 896,
+        "stars": 12894,
+        "forks": 1087,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -610,9 +914,92 @@
         ]
       },
       "rank": {
-        "globalRank": 7,
-        "categoryRank": 7,
-        "score": 106
+        "globalRank": 11,
+        "categoryRank": 11,
+        "score": 98
+      }
+    },
+    {
+      "id": "bittersecurity-decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "avatarUrl": "https://github.com/BitterSecurity.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 12,
+        "starsGained": 713
+      },
+      "metadata": {
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "topics": [],
+        "stars": 9114,
+        "forks": 1822,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Project status: We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image. The web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place. You can watch the agents use them live, right from your browser. These commands install the current OSS release. The launcher starts the services on your machine with Docker Compose and opens the terminal CLI.",
+        "headings": [
+          "Coming soon: Self-hosted web workspace",
+          "WEB DEMO",
+          "Install",
+          "Inside the interactive CLI",
+          "Use from Claude Code or Codex",
+          "Use as a library (pip)",
+          "💖 Support Decepticon",
+          "Benchmark"
+        ],
+        "commands": [
+          "pip install decepticon              # core SDK",
+          "pip install \"decepticon[neo4j]\"     # + the knowledge-graph attack-chain tools"
+        ],
+        "keywords": [
+          "agent",
+          "coming soon: self-hosted web workspace",
+          "web demo",
+          "install",
+          "inside the interactive cli"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/web-preview/01-workspace.png",
+        "thumbUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/web-preview/01-workspace.png",
+        "alt": "Decepticon workspace replay",
+        "sourceUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/web-preview/01-workspace.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 12,
+        "categoryRank": 12,
+        "score": 96
       }
     },
     {
@@ -624,15 +1011,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 8,
-        "starsGained": 483
+        "sourceRank": 13,
+        "starsGained": 464
       },
       "metadata": {
         "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
         "language": "Python",
         "topics": [],
-        "stars": 82049,
-        "forks": 7825,
+        "stars": 82485,
+        "forks": 7943,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -700,229 +1087,71 @@
         ]
       },
       "rank": {
-        "globalRank": 8,
-        "categoryRank": 8,
-        "score": 104
+        "globalRank": 13,
+        "categoryRank": 13,
+        "score": 94
       }
     },
     {
-      "id": "jundot-omlx",
-      "owner": "jundot",
-      "name": "omlx",
-      "url": "https://github.com/jundot/omlx",
-      "avatarUrl": "https://github.com/jundot.png",
+      "id": "rancher-rancher",
+      "owner": "rancher",
+      "name": "rancher",
+      "url": "https://github.com/rancher/rancher",
+      "avatarUrl": "https://github.com/rancher.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 9,
-        "starsGained": 305
+        "sourceRank": 14,
+        "starsGained": 58
       },
       "metadata": {
-        "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-        "language": "Python",
+        "description": "Complete container management platform",
+        "language": "Go",
         "topics": [],
-        "stars": 24987,
-        "forks": 2510,
+        "stars": 26186,
+        "forks": 3277,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
         "topLanguages": [
-          "Python"
+          "Go"
         ]
       },
       "readmeRef": {
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/jundot/omlx/main/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/rancher/rancher/main/README.md"
       },
       "readmeSignals": {
-        "title": "No full Xcode? brew install jundot/omlx/omlx installs without the kernels",
-        "summary": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Benchmarks · oMLX.ai Every LLM server I tried made me choose between convenience and control. I wanted to pin everyday models in memory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context stays cached and reusable across requests, making local LLMs practical for real coding work with tools like Claud",
+        "title": "Rancher",
+        "summary": "Rancher is an open source container management platform built for organizations that deploy containers in production. Rancher makes it easy to run Kubernetes everywhere, meet IT requirements, and empower DevOps teams. v2.16.0 - rancher/rancher:v2.16.0 / rancher/rancher:stable - Read the full release https://github.com/rancher/rancher/releases/tag/v2.16.0. To get automated notifications of our latest release, you can watch the announcements category in our https://forums.suse.com/c/announcements/12, or subscribe to the RSS feed https://forums.suse.com/c/announcements/12.rss.",
         "headings": [
-          "Install",
-          "macOS App",
-          "Homebrew",
-          "No full Xcode? brew install jundot/omlx/omlx installs without the kernels",
-          "Upgrade to the latest version",
-          "Run as a background service (auto-restarts on crash)",
-          "Optional: MCP (Model Context Protocol) support, then restart to load it",
-          "From Source"
-        ],
-        "commands": [
-          "pip install mcp",
-          "pip install -e ."
-        ],
-        "keywords": [
-          "llm",
-          "install",
-          "macos app",
-          "homebrew",
-          "no full xcode? brew install jundot/omlx/omlx installs without the kernels"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/icon-rounded-light.svg",
-        "thumbUrl": "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/icon-rounded-light.svg",
-        "alt": "oMLX",
-        "sourceUrl": "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/icon-rounded-light.svg",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched llm"
-        ],
-        "signals": [
-          "llm"
-        ]
-      },
-      "rank": {
-        "globalRank": 9,
-        "categoryRank": 9,
-        "score": 102
-      }
-    },
-    {
-      "id": "lukasz-madon-awesome-remote-job",
-      "owner": "lukasz-madon",
-      "name": "awesome-remote-job",
-      "url": "https://github.com/lukasz-madon/awesome-remote-job",
-      "avatarUrl": "https://github.com/lukasz-madon.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 10,
-        "starsGained": 1076
-      },
-      "metadata": {
-        "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
-        "language": "",
-        "topics": [],
-        "stars": 54072,
-        "forks": 5222,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": []
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/lukasz-madon/awesome-remote-job/master/README.md"
-      },
-      "readmeSignals": {
-        "title": "Awesome Remote Job [![Awesome](https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) [![Track Awesome List](https://www.trackawesomelist.com/badge.svg)](https://www.trackawesomelist.com/lukasz-madon/awesome-remote-job/)",
-        "summary": "Awesome Remote Job https://github.com/sindresorhus/awesome https://www.trackawesomelist.com/lukasz-madon/awesome-remote-job/ A curated list of awesome https://en.wikipedia.org/wiki/Telecommuting resources. Languages README.md README.es.md README.fr.md README.zh.md README.ja.md To contribute, click README.md and then the pencil icon. Make your changes and click the \"Propose file change\" button to submit a pull request. Make sure to follow CONTRIBUTING.md. Table of Contents awesome-remote-job-- languages table-of-contents articles--posts videos books humor job-boards job-boards-aggregators housing relocation-incentives interviewing events newsletters podcasts companies-with-remote-dna qa commu",
-        "headings": [
-          "Awesome Remote Job [![Awesome](https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) [![Track Awesome List](https://www.trackawesomelist.com/badge.svg)](https://www.trackawesomelist.com/lukasz-madon/awesome-remote-job/)",
-          "Languages",
-          "Table of Contents",
-          "Articles & Posts",
-          "Videos",
-          "Books",
-          "Humor",
-          "Job boards"
-        ],
-        "commands": [],
-        "keywords": [
-          "awesome remote job [![awesome](https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) [![track awesome list](https://www.trackawesomelist.com/badge.svg)](https://www.trackawesomelist.com/lukasz-madon/awesome-remote-job/)",
-          "languages",
-          "table of contents",
-          "articles & posts"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg",
-        "thumbUrl": "https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg",
-        "alt": "CC0",
-        "sourceUrl": "https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "unclassified",
-        "secondaryCategoryIds": [],
-        "confidence": 0.4,
-        "method": "rules",
-        "reasons": [
-          "No taxonomy rule matched with enough confidence"
-        ],
-        "signals": []
-      },
-      "rank": {
-        "globalRank": 10,
-        "categoryRank": 10,
-        "score": 100
-      }
-    },
-    {
-      "id": "flectar-mail",
-      "owner": "flectar",
-      "name": "mail",
-      "url": "https://github.com/flectar/mail",
-      "avatarUrl": "https://github.com/flectar.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 11,
-        "starsGained": 268
-      },
-      "metadata": {
-        "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-        "language": "Rust",
-        "topics": [],
-        "stars": 2852,
-        "forks": 217,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Rust"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/flectar/mail/main/README.md"
-      },
-      "readmeSignals": {
-        "title": null,
-        "summary": "Flectar Mail English · Español · Deutsch · Français · Português Brasil · Русский · हिन्दी · العربية · 简体中文 Email, made fast again Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle. Website · Report an issue · Contribute Flectar Mail is a lightweight, native home for your email, calendars, and contacts. It is engineered to open instantly, stay responsive, and use a fraction of the memory of a typical web-based mail client. | Benefit | Details | | Fast from the first click | A native interface and local-first data path get you to your inbox without waiting on a browser runtime. | | About 20 MB of private mem",
-        "headings": [
-          "❓ Why Flectar Mail?",
-          "⚡ Performance",
-          "How it compares",
-          "✨ Features",
-          "Full and minimal workspaces",
-          "Tabs, conversations, and profiles",
-          "Color palettes",
-          "Frameless window"
+          "Rancher",
+          "Stable Release",
+          "Quick Start",
+          "Installation",
+          "Minimum Requirements",
+          "Using Rancher",
+          "Source Code",
+          "Build configuration"
         ],
         "commands": [],
         "keywords": [
           "ai",
-          "❓ why flectar mail?",
-          "⚡ performance",
-          "how it compares",
-          "✨ features"
+          "rancher",
+          "stable release",
+          "quick start",
+          "installation"
         ],
         "score": 100
       },
       "visual": {
         "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/mobile-light.png",
-        "thumbUrl": "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/mobile-light.png",
-        "alt": "Flectar Mail mobile inbox in light mode",
-        "sourceUrl": "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/mobile-light.png",
+        "url": "https://raw.githubusercontent.com/rancher/rancher/main/available-in-marketplace_white_bg.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/rancher/rancher/main/available-in-marketplace_white_bg.webp",
+        "alt": "SUSE Rancher for EKS available in AWS marketplace",
+        "sourceUrl": "https://raw.githubusercontent.com/rancher/rancher/main/available-in-marketplace_white_bg.webp",
         "promptHash": null
       },
       "classification": {
@@ -938,9 +1167,401 @@
         ]
       },
       "rank": {
-        "globalRank": 11,
-        "categoryRank": 11,
-        "score": 98
+        "globalRank": 14,
+        "categoryRank": 14,
+        "score": 77.8
+      }
+    },
+    {
+      "id": "goharbor-harbor",
+      "owner": "goharbor",
+      "name": "harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "avatarUrl": "https://github.com/goharbor.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 15,
+        "starsGained": 22
+      },
+      "metadata": {
+        "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+        "language": "Go",
+        "topics": [],
+        "stars": 29987,
+        "forks": 5495,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Go"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/goharbor/harbor/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Harbor",
+        "summary": "Community Meeting| |The Harbor Project holds bi-weekly community calls in two different timezones. To join the community calls or to watch previous meeting notes and recordings, please visit the https://github.com/goharbor/community/blob/master/MEETINGSCHEDULE.md.| Note: The main branch may be in an unstable or even broken state during development. Please use https://github.com/goharbor/harbor/releases instead of the main branch in order to get a stable set of binaries. Harbor is an open source trusted cloud native registry project that stores, signs, and scans content. Harbor extends the open source Docker Distribution by adding the functionalities usually required by users such as security",
+        "headings": [
+          "Harbor",
+          "Features",
+          "Architecture",
+          "API",
+          "Install & Run",
+          "Verifying Release Signatures",
+          "Install Cosign (v2.0+)",
+          "Verify signature"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "harbor",
+          "features",
+          "architecture",
+          "api"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://app.fossa.com/api/projects/git%2Bgithub.com%2Fgoharbor%2Fharbor.svg?type=large",
+        "thumbUrl": "https://app.fossa.com/api/projects/git%2Bgithub.com%2Fgoharbor%2Fharbor.svg?type=large",
+        "alt": "FOSSA Status",
+        "sourceUrl": "https://app.fossa.com/api/projects/git%2Bgithub.com%2Fgoharbor%2Fharbor.svg?type=large",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 15,
+        "categoryRank": 15,
+        "score": 72.2
+      }
+    },
+    {
+      "id": "zeux-meshoptimizer",
+      "owner": "zeux",
+      "name": "meshoptimizer",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "avatarUrl": "https://github.com/zeux.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 16,
+        "starsGained": 54
+      },
+      "metadata": {
+        "description": "Mesh optimization library that makes meshes smaller and faster to render",
+        "language": "C++",
+        "topics": [],
+        "stars": 9280,
+        "forks": 823,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "C++"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/zeux/meshoptimizer/master/README.md"
+      },
+      "readmeSignals": {
+        "title": "🐇 meshoptimizer [![Actions Status](https://github.com/zeux/meshoptimizer/workflows/build/badge.svg)](https://github.com/zeux/meshoptimizer/actions) [![codecov.io](https://codecov.io/github/zeux/meshoptimizer/coverage.svg?branch=master)](https://codecov.io/github/zeux/meshoptimizer?branch=master) [![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md) [![GitHub](https://img.shields.io/badge/repo-github-green.svg)](https://github.com/zeux/meshoptimizer)",
+        "summary": "🐇 meshoptimizer https://github.com/zeux/meshoptimizer/actions https://codecov.io/github/zeux/meshoptimizer?branch=master LICENSE.md https://github.com/zeux/meshoptimizer When a GPU renders triangle meshes, various stages of the GPU pipeline have to process vertex and index data. The efficiency of these stages depends on the data you feed to them; this library provides algorithms to help optimize meshes for these stages, as well as algorithms to reduce the mesh complexity and storage overhead. The library provides a C and C++ interface for all algorithms; you can use it from C/C++ or from other languages via FFI such as P/Invoke. If you want to use this library from Rust, you should use http",
+        "headings": [
+          "🐇 meshoptimizer [![Actions Status](https://github.com/zeux/meshoptimizer/workflows/build/badge.svg)](https://github.com/zeux/meshoptimizer/actions) [![codecov.io](https://codecov.io/github/zeux/meshoptimizer/coverage.svg?branch=master)](https://codecov.io/github/zeux/meshoptimizer?branch=master) [![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md) [![GitHub](https://img.shields.io/badge/repo-github-green.svg)](https://github.com/zeux/meshoptimizer)",
+          "Purpose",
+          "Installing",
+          "Building",
+          "Core pipeline",
+          "Indexing",
+          "Vertex cache optimization",
+          "Overdraw optimization"
+        ],
+        "commands": [],
+        "keywords": [
+          "🐇 meshoptimizer [![actions status](https://github.com/zeux/meshoptimizer/workflows/build/badge.svg)](https://github.com/zeux/meshoptimizer/actions) [![codecov.io](https://codecov.io/github/zeux/meshoptimizer/coverage.svg?branch=master)](https://codecov.io/github/zeux/meshoptimizer?branch=master) [![mit](https://img.shields.io/badge/license-mit-blue.svg)](license.md) [![github](https://img.shields.io/badge/repo-github-green.svg)](https://github.com/zeux/meshoptimizer)",
+          "purpose",
+          "installing",
+          "building"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/zeux/meshoptimizer",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/zeux/meshoptimizer",
+        "alt": "zeux/meshoptimizer",
+        "sourceUrl": "https://github.com/zeux/meshoptimizer",
+        "promptHash": "sha256:b921c73be83e"
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 16,
+        "categoryRank": 16,
+        "score": 73.4
+      }
+    },
+    {
+      "id": "jesdga95-basalt",
+      "owner": "jesdga95",
+      "name": "basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "avatarUrl": "https://github.com/jesdga95.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 17,
+        "starsGained": 616
+      },
+      "metadata": {
+        "description": "Local inference engine optimized for NVIDIA Blackwell",
+        "language": "C++",
+        "topics": [],
+        "stars": 4529,
+        "forks": 906,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "C++"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/jesdga95/basalt/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on an NVIDIA Blackwell GPU sm120 on Linux and Windows x64, and on the DGX Spark GB10, Arm64, with what does not fit in VRAM the experts of a mixture-of-experts model in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: https://basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See CONTRIBUTING.mdother-ways-to-help.",
+        "headings": [
+          "Requirements",
+          "Quick start",
+          "Models",
+          "Video",
+          "Documentation",
+          "Credits",
+          "License"
+        ],
+        "commands": [
+          "pip install -r requirements.txt"
+        ],
+        "keywords": [
+          "requirements",
+          "quick start",
+          "models",
+          "video"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
+        "thumbUrl": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
+        "alt": "Basalt",
+        "sourceUrl": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 17,
+        "categoryRank": 17,
+        "score": 86
+      }
+    },
+    {
+      "id": "prometheus-prometheus",
+      "owner": "prometheus",
+      "name": "prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "avatarUrl": "https://github.com/prometheus.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 18,
+        "starsGained": 42
+      },
+      "metadata": {
+        "description": "The Prometheus monitoring system and time series database.",
+        "language": "Go",
+        "topics": [],
+        "stars": 68370,
+        "forks": 11153,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Go"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/prometheus/prometheus/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Visit prometheus.io for the full documentation, examples and guides. Prometheus, a https://cncf.io/ project, is a systems and service monitoring system. It collects metrics from configured targets at given intervals, evaluates rule expressions, displays the results, and can trigger alerts when specified conditions are observed. The features that distinguish Prometheus from other metrics and monitoring systems are: A multi-dimensional data model time series defined by metric name and set of key/value dimensions PromQL, a powerful and flexible query language to leverage this dimensionality No dependency on distributed storage; single server nodes are autonomous An HTTP pull model for time seri",
+        "headings": [
+          "Architecture overview",
+          "Install",
+          "Precompiled binaries",
+          "Docker images",
+          "Building from source",
+          "Service discovery plugins",
+          "Building the Docker image",
+          "Using Prometheus as a Go Library"
+        ],
+        "commands": [],
+        "keywords": [
+          "database",
+          "architecture overview",
+          "install",
+          "precompiled binaries",
+          "docker images"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://quay.io/repository/prometheus/prometheus/status",
+        "thumbUrl": "https://quay.io/repository/prometheus/prometheus/status",
+        "alt": "Docker Repository on Quay",
+        "sourceUrl": "https://quay.io/repository/prometheus/prometheus/status",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "backend",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched database"
+        ],
+        "signals": [
+          "database"
+        ]
+      },
+      "rank": {
+        "globalRank": 18,
+        "categoryRank": 18,
+        "score": 68.2
+      }
+    },
+    {
+      "id": "grafana-loki",
+      "owner": "grafana",
+      "name": "loki",
+      "url": "https://github.com/grafana/loki",
+      "avatarUrl": "https://github.com/grafana.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 19,
+        "starsGained": 28
+      },
+      "metadata": {
+        "description": "Like Prometheus, but for logs.",
+        "language": "Go",
+        "topics": [],
+        "stars": 29480,
+        "forks": 4265,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Go"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/grafana/loki/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Loki: like Prometheus, but for logs.",
+        "summary": "Loki is a horizontally-scalable, highly-available, multi-tenant log aggregation system inspired by https://prometheus.io/. It is designed to be very cost effective and easy to operate. It does not index the contents of the logs, but rather a set of labels for each log stream. Compared to other log aggregation systems, Loki: does not do full text indexing on logs. By storing compressed, unstructured logs and only indexing metadata, Loki is simpler to operate and cheaper to run. indexes and groups log streams using the same labels you’re already using with Prometheus, enabling you to seamlessly switch between metrics and logs using the same labels that you’re already using with Prometheus. is ",
+        "headings": [
+          "Loki: like Prometheus, but for logs.",
+          "Getting started",
+          "⚠️ Helm Chart Migration",
+          "Upgrading",
+          "Documentation",
+          "Getting Help",
+          "Further Reading",
+          "Contributing"
+        ],
+        "commands": [],
+        "keywords": [
+          "loki: like prometheus, but for logs.",
+          "getting started",
+          "⚠️ helm chart migration",
+          "upgrading"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/grafana/loki",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/grafana/loki",
+        "alt": "grafana/loki",
+        "sourceUrl": "https://github.com/grafana/loki",
+        "promptHash": "sha256:2dcf81672925"
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 19,
+        "categoryRank": 19,
+        "score": 64.8
       }
     },
     {
@@ -952,15 +1573,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 12,
-        "starsGained": 217
+        "sourceRank": 20,
+        "starsGained": 576
       },
       "metadata": {
-        "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+        "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
         "language": "JavaScript",
         "topics": [],
-        "stars": 32119,
-        "forks": 3168,
+        "stars": 32701,
+        "forks": 3294,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -976,7 +1597,7 @@
       },
       "readmeSignals": {
         "title": "OpenCLI",
-        "summary": "Convert any website into a CLI & run Browser Use on your logged-in Chrome. Turn websites and browser sessions into deterministic interfaces for humans and AI agents. Or run Browser Use against any page — navigate, fill forms, click, extract, automate. ./README.zh-CN.md https://www.npmjs.com/package/@jackwener/opencli https://chromewebstore.google.com/detail/opencli/ildkmabpimmkaediidaifkhjpohdnifk https://nodejs.org ./LICENSE Sponsored by NiuProxy — NiuProxy Plus: 100TB $0.20/GB, 10TB $0.25/GB. PAY2: 10% off recharges. Promo: Nov 19–Dec 19, 2026. OpenCLI is a general-purpose browser automation CLI for AI agents and an agent-browser alternative. Navigate, inspect, click, fill forms, extract, ",
+        "summary": "Convert any website into a CLI & run Browser Use on your logged-in Chrome. Turn websites and browser sessions into deterministic interfaces for humans and AI agents. Or run Browser Use against any page — navigate, fill forms, click, extract, automate. ./README.zh-CN.md https://www.npmjs.com/package/@jackwener/opencli https://chromewebstore.google.com/detail/opencli/ildkmabpimmkaediidaifkhjpohdnifk https://nodejs.org ./LICENSE Sponsored by NiuProxy — NiuProxy Plus: 100TB $0.20/GB, 10TB $0.25/GB. PAY2: 10% off recharges. Promo: Nov 19–Dec 19, 2026. OpenCLI is a general-purpose browser automation CLI for AI agents and an agent-browser alternative Apache-2.0, 170+ built-in site adapters. Navigat",
         "headings": [
           "OpenCLI",
           "Agent command contract",
@@ -988,11 +1609,13 @@
           "5. Run your first commands"
         ],
         "commands": [
+          "npm install -g @jackwener/opencli",
           "npm install -g @jackwener/opencli"
         ],
         "keywords": [
           "ai",
           "agent",
+          "mcp",
           "opencli",
           "agent command contract",
           "quick start",
@@ -1006,170 +1629,92 @@
         "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/jackwener/OpenCLI",
         "alt": "jackwener/OpenCLI",
         "sourceUrl": "https://github.com/jackwener/OpenCLI",
-        "promptHash": "sha256:3d677ce50a4f"
+        "promptHash": "sha256:084ab314dfd3"
       },
       "classification": {
         "primaryCategoryId": "ai",
         "secondaryCategoryIds": [],
-        "confidence": 0.8,
+        "confidence": 0.9,
         "method": "rules",
         "reasons": [
           "Matched ai",
-          "Matched agent"
-        ],
-        "signals": [
-          "ai",
-          "agent"
-        ]
-      },
-      "rank": {
-        "globalRank": 12,
-        "categoryRank": 12,
-        "score": 96
-      }
-    },
-    {
-      "id": "chromedevtools-chrome-devtools-mcp",
-      "owner": "ChromeDevTools",
-      "name": "chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "avatarUrl": "https://github.com/ChromeDevTools.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 13,
-        "starsGained": 432
-      },
-      "metadata": {
-        "description": "Chrome DevTools for coding agents",
-        "language": "TypeScript",
-        "topics": [],
-        "stars": 61713,
-        "forks": 5172,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "TypeScript"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Chrome DevTools for agents",
-        "summary": "Chrome DevTools for agents chrome-devtools-mcp lets your coding agent such as Antigravity, Claude, Cursor or Copilot control and inspect a live Chrome browser. It is available as a Model-Context-Protocol MCP server and as a CLIcli. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis. Tool referencetool-reference | CLIcli | Skillsskills | Changelogchangelog | Contributingcontributing | Troubleshootingtroubleshooting | Design Principlesdesign-principles Get performance insights: Uses https://github.com/ChromeDevTools/devtools-frontend to record traces and extract actionable performance insights. Ad",
-        "headings": [
-          "Chrome DevTools for agents",
-          "Key features",
-          "Disclaimers",
-          "**Usage statistics**",
-          "Update checks",
-          "Requirements",
-          "Getting started",
-          "MCP Client configuration"
-        ],
-        "commands": [],
-        "keywords": [
-          "agent",
-          "mcp",
-          "chrome devtools for agents",
-          "key features",
-          "disclaimers",
-          "**usage statistics**"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "repository_open_graph",
-        "url": "https://opengraph.githubassets.com/daily-tech-radar/ChromeDevTools/chrome-devtools-mcp",
-        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/ChromeDevTools/chrome-devtools-mcp",
-        "alt": "ChromeDevTools/chrome-devtools-mcp",
-        "sourceUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-        "promptHash": "sha256:335d39c52fa7"
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.8,
-        "method": "rules",
-        "reasons": [
           "Matched agent",
           "Matched mcp"
         ],
         "signals": [
+          "ai",
           "agent",
           "mcp"
         ]
       },
       "rank": {
-        "globalRank": 13,
-        "categoryRank": 13,
-        "score": 94
+        "globalRank": 20,
+        "categoryRank": 20,
+        "score": 80
       }
     },
     {
-      "id": "avelino-awesome-go",
-      "owner": "avelino",
-      "name": "awesome-go",
-      "url": "https://github.com/avelino/awesome-go",
-      "avatarUrl": "https://github.com/avelino.png",
+      "id": "andrewyng-openworker",
+      "owner": "andrewyng",
+      "name": "openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "avatarUrl": "https://github.com/andrewyng.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 14,
-        "starsGained": 210
+        "sourceRank": 21,
+        "starsGained": 241
       },
       "metadata": {
-        "description": "A curated list of awesome Go frameworks, libraries and software",
-        "language": "Go",
+        "description": "",
+        "language": "Python",
         "topics": [],
-        "stars": 198135,
-        "forks": 13856,
+        "stars": 22115,
+        "forks": 3280,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
         "topLanguages": [
-          "Go"
+          "Python"
         ]
       },
       "readmeRef": {
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/avelino/awesome-go/main/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/andrewyng/openworker/main/README.md"
       },
       "readmeSignals": {
-        "title": "Awesome Go",
-        "summary": "We use the https://github.com/gobridge/about-us/blob/master/README.md community Slack for instant communication, follow the https://invite.slack.golangbridge.org/. Awesome Go has no monthly fee, but we have employees who work hard to keep it running. With money raised, we can repay the effort of each person involved! You can see how we calculate our billing and distribution as it is open to the entire community. Want to be a supporter of the project click mailto:avelinorun+oss@gmail.com?subject=awesome-go%3A%20project%20support. A curated list of awesome Go frameworks, libraries, and software. Inspired by https://github.com/vinta/awesome-python.",
+        "title": "1. One-time bootstrap - creates the Python venv at .venv",
+        "summary": "A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the OpenWorker Harness SDK. Bring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval. This README mainly covers the OpenWorker Desktop App. For SDK setup, examples and architecture, see the harness/README.md.",
         "headings": [
-          "Awesome Go",
-          "Contents",
-          "Actor Model",
-          "Artificial Intelligence",
-          "Audio and Music",
-          "Authentication and Authorization",
-          "Blockchain",
-          "Bot Building"
+          "Use the OpenWorker Desktop App",
+          "Build agentic apps using OpenWorker Harness SDK",
+          "What you can do with the Desktop App",
+          "Try your first task",
+          "Governed by design",
+          "Bring your own model",
+          "Desktop App privacy",
+          "Documentation"
         ],
-        "commands": [],
+        "commands": [
+          "npm install @openworkerai/harness-sdk",
+          "npm install\nnpm run dev        # browser UI on the Vite dev port"
+        ],
         "keywords": [
-          "awesome go",
-          "contents",
-          "actor model",
-          "artificial intelligence"
+          "use the openworker desktop app",
+          "build agentic apps using openworker harness sdk",
+          "what you can do with the desktop app",
+          "try your first task"
         ],
         "score": 100
       },
       "visual": {
         "kind": "readme_image",
-        "url": "https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=291535&theme=light",
-        "thumbUrl": "https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=291535&theme=light",
-        "alt": "awesome-go - Curated list of awesome Go frameworks, libraries and software | Product Hunt",
-        "sourceUrl": "https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=291535&theme=light",
+        "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/how-it-works.png",
+        "thumbUrl": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/how-it-works.png",
+        "alt": "How the OpenWorker Desktop App works",
+        "sourceUrl": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/how-it-works.png",
         "promptHash": null
       },
       "classification": {
@@ -1183,172 +1728,9 @@
         "signals": []
       },
       "rank": {
-        "globalRank": 14,
-        "categoryRank": 14,
-        "score": 92
-      }
-    },
-    {
-      "id": "tt-a1i-archify",
-      "owner": "tt-a1i",
-      "name": "archify",
-      "url": "https://github.com/tt-a1i/archify",
-      "avatarUrl": "https://github.com/tt-a1i.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 15,
-        "starsGained": 713
-      },
-      "metadata": {
-        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-        "language": "JavaScript",
-        "topics": [],
-        "stars": 105260,
-        "forks": 7227,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "JavaScript"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/tt-a1i/archify/main/README.md"
-      },
-      "readmeSignals": {
-        "title": null,
-        "summary": "Turn anything you want to understand, plan, or share into an interactive visual. Official channels： archify.si · GitHub Archify is free and open source. Third-party online services and paid plans are operated by their respective providers and do not represent Archify. Service details → Start with an idea, a question, or a plan. Describe it to your AI agent, and Archify turns it into an interactive HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems—make it your own. 10 diagram types · One-page answers in 4 styles · Architecture Diagnosis · Story walkthroughs with 1080p video · PR/MR walkthroughs",
-        "headings": [
-          "See Archify in action",
-          "Install, then describe your idea",
-          "Ask a question, get a one-page answer",
-          "❤️ Sponsors",
-          "Show what matters",
-          "Understand a real repository",
-          "Diagnose a repository",
-          "Walk through it as a story, or a pull request"
-        ],
-        "commands": [],
-        "keywords": [
-          "agent",
-          "see archify in action",
-          "install, then describe your idea",
-          "ask a question, get a one-page answer",
-          "❤️ sponsors"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/explainer-tls-en.png",
-        "thumbUrl": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/explainer-tls-en.png",
-        "alt": "An explainer page: the answer first, then steps beside the sequence diagram they walk through",
-        "sourceUrl": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/explainer-tls-en.png",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched agent"
-        ],
-        "signals": [
-          "agent"
-        ]
-      },
-      "rank": {
-        "globalRank": 15,
-        "categoryRank": 15,
-        "score": 90
-      }
-    },
-    {
-      "id": "bittersecurity-decepticon",
-      "owner": "BitterSecurity",
-      "name": "Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "avatarUrl": "https://github.com/BitterSecurity.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 16,
-        "starsGained": 751
-      },
-      "metadata": {
-        "description": "Autonomous Hacking Agent for Red Team",
-        "language": "Python",
-        "topics": [],
-        "stars": 8427,
-        "forks": 1679,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/README.md"
-      },
-      "readmeSignals": {
-        "title": null,
-        "summary": "Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Compose. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" These commands install the current OSS release. The launcher starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: https://docs.docker.com/get-docker/ and Docker Compose v2. Supported on macOS Apple Silicon + Intel, Linux amd64 + arm64, and Windows amd64 + arm64 — native via PowerShell or via WSL2 Ubuntu / Kali.",
-        "headings": [
-          "Install",
-          "Inside the interactive CLI",
-          "Use from Claude Code or Codex",
-          "Use as a library (pip)",
-          "💖 Support Decepticon",
-          "Benchmark",
-          "What is Decepticon?",
-          "Why Decepticon?"
-        ],
-        "commands": [
-          "pip install decepticon              # core SDK",
-          "pip install \"decepticon[neo4j]\"     # + the knowledge-graph attack-chain tools"
-        ],
-        "keywords": [
-          "agent",
-          "install",
-          "inside the interactive cli",
-          "use from claude code or codex",
-          "use as a library (pip)"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/benchmark/decepticon_donut.png",
-        "thumbUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/benchmark/decepticon_donut.png",
-        "alt": "Decepticon — XBOW pass rate 102/104 (98.08%)",
-        "sourceUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/benchmark/decepticon_donut.png",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched agent"
-        ],
-        "signals": [
-          "agent"
-        ]
-      },
-      "rank": {
-        "globalRank": 16,
-        "categoryRank": 16,
-        "score": 88
+        "globalRank": 21,
+        "categoryRank": 21,
+        "score": 78
       }
     }
   ],
@@ -1359,17 +1741,26 @@
       "label": "AI",
       "categoryId": "ai",
       "repoIds": [
-        "rindig-icm-architect",
-        "niko1221-strata",
-        "infisical-infisical",
-        "magnitudedev-magnitude",
-        "unslothai-unsloth",
-        "jundot-omlx",
-        "flectar-mail",
-        "jackwener-opencli",
         "chromedevtools-chrome-devtools-mcp",
-        "tt-a1i-archify",
-        "bittersecurity-decepticon"
+        "rindig-icm-architect",
+        "ruvnet-ruflo",
+        "rohitg00-ai-engineering-from-scratch",
+        "magnitudedev-magnitude",
+        "bittersecurity-decepticon",
+        "unslothai-unsloth",
+        "jackwener-opencli",
+        "rancher-rancher",
+        "goharbor-harbor"
+      ],
+      "sort": "score"
+    },
+    {
+      "id": "tools",
+      "type": "category",
+      "label": "工具",
+      "categoryId": "tools",
+      "repoIds": [
+        "fluxcd-flux2"
       ],
       "sort": "score"
     },
@@ -1384,26 +1775,40 @@
       "sort": "score"
     },
     {
+      "id": "backend",
+      "type": "category",
+      "label": "后端",
+      "categoryId": "backend",
+      "repoIds": [
+        "prometheus-prometheus"
+      ],
+      "sort": "score"
+    },
+    {
       "id": "unclassified",
       "type": "review",
       "label": "Needs Review",
       "categoryId": "unclassified",
       "repoIds": [
-        "bitcoin-bitcoin",
+        "helm-helm",
+        "prettier-prettier",
+        "elastic-elasticsearch",
+        "nodejs-node",
         "jesdga95-basalt",
-        "lukasz-madon-awesome-remote-job",
-        "avelino-awesome-go"
+        "andrewyng-openworker",
+        "zeux-meshoptimizer",
+        "grafana-loki"
       ],
       "sort": "score"
     }
   ],
   "health": {
     "status": "ok",
-    "candidateCount": 16,
-    "enrichedRepoCount": 16,
-    "unclassifiedRepoCount": 4,
+    "candidateCount": 21,
+    "enrichedRepoCount": 20,
+    "unclassifiedRepoCount": 8,
     "warnings": [
-      "12 repos used README images, 0 used Agnes images, 4 fell back to repository Open Graph covers"
+      "12 repos used README images, 0 used Agnes images, 9 fell back to repository Open Graph covers"
     ]
   }
 }
