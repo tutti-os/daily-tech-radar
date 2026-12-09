@@ -1,9 +1,9 @@
 {
   "schemaVersion": "trendreader.daily.v1",
-  "packageId": "github-daily-All-2026-12-08",
+  "packageId": "github-daily-All-2026-12-09",
   "locale": "zh-CN",
-  "generatedAt": "2026-12-08T20:17:25.415Z",
-  "expiresAt": "2026-12-09T20:17:25.415Z",
+  "generatedAt": "2026-12-09T20:18:56.903Z",
+  "expiresAt": "2026-12-10T20:18:56.903Z",
   "sourceWindow": {
     "since": "daily",
     "language": "All",
@@ -14,12 +14,12 @@
       "id": "github_trending_html",
       "role": "candidate",
       "status": "ok",
-      "itemCount": 21
+      "itemCount": 12
     }
   ],
   "taxonomy": {
-    "version": "2026-12-08",
-    "generatedAt": "2026-12-08T20:17:25.415Z",
+    "version": "2026-12-09",
+    "generatedAt": "2026-12-09T20:18:56.903Z",
     "categories": [
       {
         "id": "ai",
@@ -60,786 +60,6 @@
   },
   "repos": [
     {
-      "id": "chromedevtools-chrome-devtools-mcp",
-      "owner": "ChromeDevTools",
-      "name": "chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "avatarUrl": "https://github.com/ChromeDevTools.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 1,
-        "starsGained": 400
-      },
-      "metadata": {
-        "description": "Chrome DevTools for coding agents",
-        "language": "TypeScript",
-        "topics": [],
-        "stars": 62171,
-        "forks": 5244,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "TypeScript"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Chrome DevTools for agents",
-        "summary": "Chrome DevTools for agents chrome-devtools-mcp lets your coding agent such as Antigravity, Claude, Cursor or Copilot control and inspect a live Chrome browser. It is available as a Model-Context-Protocol MCP server and as a CLIcli. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis. Tool referencetool-reference | CLIcli | Skillsskills | Changelogchangelog | Contributingcontributing | Troubleshootingtroubleshooting | Design Principlesdesign-principles Get performance insights: Uses https://github.com/ChromeDevTools/devtools-frontend to record traces and extract actionable performance insights. Ad",
-        "headings": [
-          "Chrome DevTools for agents",
-          "Key features",
-          "Disclaimers",
-          "**Usage statistics**",
-          "Update checks",
-          "Requirements",
-          "Getting started",
-          "MCP Client configuration"
-        ],
-        "commands": [],
-        "keywords": [
-          "agent",
-          "mcp",
-          "chrome devtools for agents",
-          "key features",
-          "disclaimers",
-          "**usage statistics**"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "repository_open_graph",
-        "url": "https://opengraph.githubassets.com/daily-tech-radar/ChromeDevTools/chrome-devtools-mcp",
-        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/ChromeDevTools/chrome-devtools-mcp",
-        "alt": "ChromeDevTools/chrome-devtools-mcp",
-        "sourceUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-        "promptHash": "sha256:335d39c52fa7"
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.8,
-        "method": "rules",
-        "reasons": [
-          "Matched agent",
-          "Matched mcp"
-        ],
-        "signals": [
-          "agent",
-          "mcp"
-        ]
-      },
-      "rank": {
-        "globalRank": 1,
-        "categoryRank": 1,
-        "score": 118
-      }
-    },
-    {
-      "id": "helm-helm",
-      "owner": "helm",
-      "name": "helm",
-      "url": "https://github.com/helm/helm",
-      "avatarUrl": "https://github.com/helm.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 2,
-        "starsGained": 60
-      },
-      "metadata": {
-        "description": "The Kubernetes Package Manager",
-        "language": "Go",
-        "topics": [],
-        "stars": 30698,
-        "forks": 7989,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Go"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/helm/helm/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Helm",
-        "summary": "Helm is a tool for managing Charts. Charts are packages of pre-configured Kubernetes resources. Find and use https://artifacthub.io/packages/search?kind=0 to run in Kubernetes Share your own applications as Helm Charts Create reproducible builds of your Kubernetes applications Intelligently manage your Kubernetes manifest files Manage releases of Helm packages Helm is a tool that streamlines installing and managing Kubernetes applications. Think of it like apt/yum/homebrew for Kubernetes. Helm renders your templates and communicates with the Kubernetes API Helm runs on your laptop, CI/CD, or wherever you want it to run. Charts are Helm packages that contain at least two things: A description",
-        "headings": [
-          "Helm",
-          "Helm in a Handbasket",
-          "Helm Development and Stable Versions",
-          "Install",
-          "Docs",
-          "Roadmap",
-          "Community, discussion, contribution, and support",
-          "Contribution"
-        ],
-        "commands": [],
-        "keywords": [
-          "helm",
-          "helm in a handbasket",
-          "helm development and stable versions",
-          "install"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "repository_open_graph",
-        "url": "https://opengraph.githubassets.com/daily-tech-radar/helm/helm",
-        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/helm/helm",
-        "alt": "helm/helm",
-        "sourceUrl": "https://github.com/helm/helm",
-        "promptHash": "sha256:184f71f7945c"
-      },
-      "classification": {
-        "primaryCategoryId": "unclassified",
-        "secondaryCategoryIds": [],
-        "confidence": 0.4,
-        "method": "rules",
-        "reasons": [
-          "No taxonomy rule matched with enough confidence"
-        ],
-        "signals": []
-      },
-      "rank": {
-        "globalRank": 2,
-        "categoryRank": 2,
-        "score": 102
-      }
-    },
-    {
-      "id": "rindig-icm-architect",
-      "owner": "RinDig",
-      "name": "icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "avatarUrl": "https://github.com/RinDig.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 3,
-        "starsGained": 1704
-      },
-      "metadata": {
-        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-        "language": "Python",
-        "topics": [],
-        "stars": 9904,
-        "forks": 962,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/RinDig/icm-architect/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "icm-architect",
-        "summary": "An agent skill that designs any process, idea, or problem into an ICM workspace folder structure as agent architecture, or restructures an existing folder, repo, or vault into one. It follows the open https://agentskills.io format, so it works in any agent that reads SKILL.md Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others and in any model you hand the folder to. ICM Interpretable Context Methodology replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can o",
-        "headings": [
-          "icm-architect",
-          "What it does",
-          "Install",
-          "What's inside"
-        ],
-        "commands": [],
-        "keywords": [
-          "agent",
-          "icm-architect",
-          "what it does",
-          "install",
-          "what's inside"
-        ],
-        "score": 80
-      },
-      "visual": {
-        "kind": "repository_open_graph",
-        "url": "https://opengraph.githubassets.com/daily-tech-radar/RinDig/icm-architect",
-        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/RinDig/icm-architect",
-        "alt": "RinDig/icm-architect",
-        "sourceUrl": "https://github.com/RinDig/icm-architect",
-        "promptHash": "sha256:37fe14b2035c"
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched agent"
-        ],
-        "signals": [
-          "agent"
-        ]
-      },
-      "rank": {
-        "globalRank": 3,
-        "categoryRank": 3,
-        "score": 114
-      }
-    },
-    {
-      "id": "ruvnet-ruflo",
-      "owner": "ruvnet",
-      "name": "ruflo",
-      "url": "https://github.com/ruvnet/ruflo",
-      "avatarUrl": "https://github.com/ruvnet.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 4,
-        "starsGained": 222
-      },
-      "metadata": {
-        "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-        "language": "TypeScript",
-        "topics": [],
-        "stars": 83339,
-        "forks": 9853,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "TypeScript"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/ruvnet/ruflo/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "One-line install (POSIX shells only — see Windows note below)",
-        "summary": "An agent meta-harness for Claude Code and Codex. Then open Claude Code in the same folder and give it a real task, for example: init adds ruflo's agents, hooks, memory and MCP server to the project, and Claude Code picks them up on its next start. Codex and other MCP clients work too: point them at npx -y ruflo@latest mcp start. Check the result. Ask the agent to name the module it chose, show the test it added, and report the test command and result. Review the diff in your project. docs/ruflo-explained.md · mission-control · install-options There are two different install paths with very different surface areas. Pick based on what you need 1744:",
-        "headings": [
-          "ruOS Desktop",
-          "Run your first task",
-          "<img src=\"docs/assets/readme/icons/terminal.svg\" width=\"28\" height=\"28\" alt=\"\"> CLI Install",
-          "One-line install (POSIX shells only — see Windows note below)",
-          "Interactive setup wizard — runs identically on every platform",
-          "Quick non-interactive init",
-          "npx ruflo@latest init",
-          "Or install globally"
-        ],
-        "commands": [
-          "npm install -g ruflo@latest"
-        ],
-        "keywords": [
-          "ai",
-          "agent",
-          "ruos desktop",
-          "run your first task",
-          "<img src=\"docs/assets/readme/icons/terminal.svg\" width=\"28\" height=\"28\" alt=\"\"> cli install",
-          "one-line install (posix shells only — see windows note below)"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/ruvnet/ruflo/main/ruflo/assets/ruflo-neon-flicker.gif",
-        "thumbUrl": "https://raw.githubusercontent.com/ruvnet/ruflo/main/ruflo/assets/ruflo-neon-flicker.gif",
-        "alt": "Ruflo animated neon sign",
-        "sourceUrl": "https://raw.githubusercontent.com/ruvnet/ruflo/main/ruflo/assets/ruflo-neon-flicker.gif",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.8,
-        "method": "rules",
-        "reasons": [
-          "Matched ai",
-          "Matched agent"
-        ],
-        "signals": [
-          "ai",
-          "agent"
-        ]
-      },
-      "rank": {
-        "globalRank": 4,
-        "categoryRank": 4,
-        "score": 112
-      }
-    },
-    {
-      "id": "prettier-prettier",
-      "owner": "prettier",
-      "name": "prettier",
-      "url": "https://github.com/prettier/prettier",
-      "avatarUrl": "https://github.com/prettier.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 5,
-        "starsGained": 17
-      },
-      "metadata": {
-        "description": "Prettier is an opinionated code formatter.",
-        "language": "JavaScript",
-        "topics": [],
-        "stars": 52623,
-        "forks": 5118,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "JavaScript"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/prettier/prettier/main/README.md"
-      },
-      "readmeSignals": {
-        "title": null,
-        "summary": "JavaScript · TypeScript · Flow · JSX · JSON CSS · SCSS · Less HTML · Vue · Angular GraphQL · Markdown · YAML Your favorite language? Prettier is an opinionated code formatter. It enforces a consistent style by parsing your code and re-printing it with its own rules that take the maximum line length into account, wrapping code when necessary. Prettier can be run https://prettier.io/docs/editors on-save, in a https://prettier.io/docs/precommit, or in https://prettier.io/docs/cli--list-different to ensure your codebase has a consistent style without devs ever having to post a nit-picky comment on a code review ever again!",
-        "headings": [
-          "Intro",
-          "Input",
-          "Output",
-          "Badge",
-          "Contributing"
-        ],
-        "commands": [],
-        "keywords": [
-          "intro",
-          "input",
-          "output",
-          "badge"
-        ],
-        "score": 85
-      },
-      "visual": {
-        "kind": "repository_open_graph",
-        "url": "https://opengraph.githubassets.com/daily-tech-radar/prettier/prettier",
-        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/prettier/prettier",
-        "alt": "prettier/prettier",
-        "sourceUrl": "https://github.com/prettier/prettier",
-        "promptHash": "sha256:bab6eced68ac"
-      },
-      "classification": {
-        "primaryCategoryId": "unclassified",
-        "secondaryCategoryIds": [],
-        "confidence": 0.4,
-        "method": "rules",
-        "reasons": [
-          "No taxonomy rule matched with enough confidence"
-        ],
-        "signals": []
-      },
-      "rank": {
-        "globalRank": 5,
-        "categoryRank": 5,
-        "score": 91.7
-      }
-    },
-    {
-      "id": "fluxcd-flux2",
-      "owner": "fluxcd",
-      "name": "flux2",
-      "url": "https://github.com/fluxcd/flux2",
-      "avatarUrl": "https://github.com/fluxcd.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 6,
-        "starsGained": 58
-      },
-      "metadata": {
-        "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
-        "language": "Go",
-        "topics": [],
-        "stars": 8659,
-        "forks": 865,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Go"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/fluxcd/flux2/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Flux version 2",
-        "summary": "Flux is a tool for keeping Kubernetes clusters in sync with sources of configuration like Git repositories and OCI artifacts, and automating updates to configuration when there is new code to deploy. Flux version 2 \"v2\" is built from the ground up to use Kubernetes' API extension system, and to integrate with Prometheus and other core components of the Kubernetes ecosystem. In version 2, Flux supports multi-tenancy and support for syncing an arbitrary number of Git repositories, among other long-requested features. Flux v2 is constructed with the gitops-toolkit, a set of composable APIs and specialized tools for building Continuous Delivery on top of Kubernetes.",
-        "headings": [
-          "Flux version 2",
-          "Quickstart and documentation",
-          "GitOps Toolkit",
-          "Components",
-          "Community",
-          "Events"
-        ],
-        "commands": [],
-        "keywords": [
-          "tool",
-          "flux version 2",
-          "quickstart and documentation",
-          "gitops toolkit",
-          "components"
-        ],
-        "score": 90
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/fluxcd/flux2/main/docs/diagrams/fluxcd-controllers.png",
-        "thumbUrl": "https://raw.githubusercontent.com/fluxcd/flux2/main/docs/diagrams/fluxcd-controllers.png",
-        "alt": "overview",
-        "sourceUrl": "https://raw.githubusercontent.com/fluxcd/flux2/main/docs/diagrams/fluxcd-controllers.png",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "tools",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched tool"
-        ],
-        "signals": [
-          "tool"
-        ]
-      },
-      "rank": {
-        "globalRank": 6,
-        "categoryRank": 6,
-        "score": 93.8
-      }
-    },
-    {
-      "id": "rohitg00-ai-engineering-from-scratch",
-      "owner": "rohitg00",
-      "name": "ai-engineering-from-scratch",
-      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "avatarUrl": "https://github.com/rohitg00.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 7,
-        "starsGained": 219
-      },
-      "metadata": {
-        "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-        "language": "Python",
-        "topics": [],
-        "stars": 82329,
-        "forks": 14885,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/rohitg00/ai-engineering-from-scratch/main/README.md"
-      },
-      "readmeSignals": {
-        "title": null,
-        "summary": "Implement model internals, retrieval pipelines, and agent runtimes. Test them, inspect failures, and keep the code and evaluation results. Free, open source, MIT. Learn on the website, with a coding agent, or by running local code. 542 lessons. 20 phases. Python, TypeScript, Rust, Julia, Go. Turn your coding agent into a tutor with one command: Your support keeps every lesson free and open source. See all supporters · Become a sponsor A framework call hides the part that breaks. When a loss turns into NaN or an agent repeats the same tool call, the person who wrote the small version knows where to look. Most lessons have you write that small version first and run it, then show where producti",
-        "headings": [
-          "Sponsors",
-          "Why build it from scratch",
-          "Learning paths",
-          "Gradient descent",
-          "Projects",
-          "Choose how to learn",
-          "On the website",
-          "With an AI tutor"
-        ],
-        "commands": [],
-        "keywords": [
-          "ai",
-          "sponsors",
-          "why build it from scratch",
-          "learning paths",
-          "gradient descent"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/rohitg00/ai-engineering-from-scratch/main/assets/readme/header-light.svg",
-        "thumbUrl": "https://raw.githubusercontent.com/rohitg00/ai-engineering-from-scratch/main/assets/readme/header-light.svg",
-        "alt": "AI Engineering from Scratch",
-        "sourceUrl": "https://raw.githubusercontent.com/rohitg00/ai-engineering-from-scratch/main/assets/readme/header-light.svg",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched ai"
-        ],
-        "signals": [
-          "ai"
-        ]
-      },
-      "rank": {
-        "globalRank": 7,
-        "categoryRank": 7,
-        "score": 106
-      }
-    },
-    {
-      "id": "thesysdev-openui",
-      "owner": "thesysdev",
-      "name": "openui",
-      "url": "https://github.com/thesysdev/openui",
-      "avatarUrl": "https://github.com/thesysdev.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 8,
-        "starsGained": 1182
-      },
-      "metadata": {
-        "description": "The Open Standard for Generative UI",
-        "language": "TypeScript",
-        "topics": [],
-        "stars": 21417,
-        "forks": 1679,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "TypeScript"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/thesysdev/openui/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "OpenUI - The Open Standard for Generative UI",
-        "summary": "OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels renders the same output as native, interactive messages in Slack, Microsoft Teams, Discord, Telegram, and WhatsApp. React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON. Important: OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI name is unaffiliated with this project and is not",
-        "headings": [
-          "OpenUI - The Open Standard for Generative UI",
-          "What is OpenUI",
-          "Quick Start",
-          "How it works",
-          "Packages",
-          "React app with OpenUI rendering and prebuilt components",
-          "Framework-agnostic backend or Edge prompt generation",
-          "LangChain/LangGraph agent and server integration"
-        ],
-        "commands": [
-          "npm install @openuidev/react-lang @openuidev/react-ui",
-          "npm install @openuidev/lang-core",
-          "npm install @openuidev/langchain @langchain/langgraph",
-          "npm install @openuidev/vue-lang",
-          "npm install @openuidev/svelte-lang",
-          "npm install @openuidev/angular-lang"
-        ],
-        "keywords": [
-          "ui",
-          "openui - the open standard for generative ui",
-          "what is openui",
-          "quick start",
-          "how it works"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/demo.gif",
-        "thumbUrl": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/demo.gif",
-        "alt": "OpenUI Demo",
-        "sourceUrl": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/demo.gif",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "frontend",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched ui"
-        ],
-        "signals": [
-          "ui"
-        ]
-      },
-      "rank": {
-        "globalRank": 8,
-        "categoryRank": 8,
-        "score": 104
-      }
-    },
-    {
-      "id": "elastic-elasticsearch",
-      "owner": "elastic",
-      "name": "elasticsearch",
-      "url": "https://github.com/elastic/elasticsearch",
-      "avatarUrl": "https://github.com/elastic.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 9,
-        "starsGained": 71
-      },
-      "metadata": {
-        "description": "Free and Open Source, Distributed, RESTful Search Engine",
-        "language": "Java",
-        "topics": [],
-        "stars": 79066,
-        "forks": 26173,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Java"
-        ]
-      },
-      "readmeRef": {
-        "status": "missing",
-        "path": null,
-        "sha": null,
-        "rawUrl": null
-      },
-      "readmeSignals": {
-        "title": "elasticsearch",
-        "summary": "Free and Open Source, Distributed, RESTful Search Engine",
-        "headings": [],
-        "commands": [],
-        "keywords": [],
-        "score": 40
-      },
-      "visual": {
-        "kind": "repository_open_graph",
-        "url": "https://opengraph.githubassets.com/daily-tech-radar/elastic/elasticsearch",
-        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/elastic/elasticsearch",
-        "alt": "elastic/elasticsearch",
-        "sourceUrl": "https://github.com/elastic/elasticsearch",
-        "promptHash": "sha256:cc9c2fcb98fa"
-      },
-      "classification": {
-        "primaryCategoryId": "unclassified",
-        "secondaryCategoryIds": [],
-        "confidence": 0.4,
-        "method": "rules",
-        "reasons": [
-          "No taxonomy rule matched with enough confidence"
-        ],
-        "signals": []
-      },
-      "rank": {
-        "globalRank": 9,
-        "categoryRank": 9,
-        "score": 89.1
-      }
-    },
-    {
-      "id": "nodejs-node",
-      "owner": "nodejs",
-      "name": "node",
-      "url": "https://github.com/nodejs/node",
-      "avatarUrl": "https://github.com/nodejs.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 10,
-        "starsGained": 79
-      },
-      "metadata": {
-        "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-        "language": "JavaScript",
-        "topics": [],
-        "stars": 123723,
-        "forks": 37995,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "JavaScript"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/nodejs/node/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Node.js",
-        "summary": "Node.js is an open-source, cross-platform JavaScript runtime environment. For information on using Node.js, see the Node.js website. The Node.js project uses an ./GOVERNANCE.md. The OpenJS Foundation provides support for the project. support release-types download lts-current-and-alpha-releases nightly-releases api-documentation verifying-binaries building-nodejs security contributing-to-nodejs current-project-team-members tsc-technical-steering-committee collaborators triagers release-keys license Looking for help? Check out the .github/SUPPORT.md. Alpha: Under active development where semver-major changes are allowed. Each October, a new release line for example, Node.js 27 branches off ma",
-        "headings": [
-          "Node.js",
-          "Table of contents",
-          "Support",
-          "Release types",
-          "Download",
-          "Verifying binaries",
-          "Building Node.js",
-          "Security"
-        ],
-        "commands": [],
-        "keywords": [
-          "node.js",
-          "table of contents",
-          "support",
-          "release types"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "repository_open_graph",
-        "url": "https://opengraph.githubassets.com/daily-tech-radar/nodejs/node",
-        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/nodejs/node",
-        "alt": "nodejs/node",
-        "sourceUrl": "https://github.com/nodejs/node",
-        "promptHash": "sha256:52b7d21bf01f"
-      },
-      "classification": {
-        "primaryCategoryId": "unclassified",
-        "secondaryCategoryIds": [],
-        "confidence": 0.4,
-        "method": "rules",
-        "reasons": [
-          "No taxonomy rule matched with enough confidence"
-        ],
-        "signals": []
-      },
-      "rank": {
-        "globalRank": 10,
-        "categoryRank": 10,
-        "score": 87.9
-      }
-    },
-    {
       "id": "magnitudedev-magnitude",
       "owner": "magnitudedev",
       "name": "magnitude",
@@ -848,15 +68,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 11,
-        "starsGained": 1416
+        "sourceRank": 1,
+        "starsGained": 1585
       },
       "metadata": {
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "language": "Rust",
         "topics": [],
-        "stars": 12894,
-        "forks": 1087,
+        "stars": 14563,
+        "forks": 1230,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -914,9 +134,9 @@
         ]
       },
       "rank": {
-        "globalRank": 11,
-        "categoryRank": 11,
-        "score": 98
+        "globalRank": 1,
+        "categoryRank": 1,
+        "score": 118
       }
     },
     {
@@ -928,15 +148,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 12,
-        "starsGained": 713
+        "sourceRank": 2,
+        "starsGained": 602
       },
       "metadata": {
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "topics": [],
-        "stars": 9114,
-        "forks": 1822,
+        "stars": 9796,
+        "forks": 1878,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -997,9 +217,9 @@
         ]
       },
       "rank": {
-        "globalRank": 12,
-        "categoryRank": 12,
-        "score": 96
+        "globalRank": 2,
+        "categoryRank": 2,
+        "score": 116
       }
     },
     {
@@ -1011,15 +231,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 13,
-        "starsGained": 464
+        "sourceRank": 3,
+        "starsGained": 344
       },
       "metadata": {
         "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
         "language": "Python",
         "topics": [],
-        "stars": 82485,
-        "forks": 7943,
+        "stars": 82807,
+        "forks": 7966,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1087,9 +307,511 @@
         ]
       },
       "rank": {
-        "globalRank": 13,
-        "categoryRank": 13,
-        "score": 94
+        "globalRank": 3,
+        "categoryRank": 3,
+        "score": 114
+      }
+    },
+    {
+      "id": "hindsightai-hindsight",
+      "owner": "hindsightai",
+      "name": "hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "avatarUrl": "https://github.com/hindsightai.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 4,
+        "starsGained": 1563
+      },
+      "metadata": {
+        "description": "Hindsight: Agent Memory That Learns",
+        "language": "Python",
+        "topics": [],
+        "stars": 68255,
+        "forks": 8206,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/hindsightai/hindsight/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Retain: Store information",
+        "summary": "Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember. It eliminates the shortcomings of alternative techniques such as RAG and knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 https://hindsight.ai/blog/vectorize-is-now-hindsight-ai: the company behind Hindsight now goes by its name, at https://hindsight.ai. The project stays MIT licensed, now at https://github.com/hindsightai. https://hindsight.ai/blog/vectorize-is-now-hindsight-ai",
+        "headings": [
+          "What is Hindsight?",
+          "Memory Performance & Accuracy",
+          "Quick Start",
+          "1. Start a server",
+          "2. Connect a client",
+          "Retain: Store information",
+          "Recall: Search memories",
+          "Reflect: Generate disposition-aware response"
+        ],
+        "commands": [
+          "pip install hindsight-api",
+          "pip install hindsight-client -U                                  # Python",
+          "npm install @vectorize-io/hindsight-client                        # Node.js / TypeScript",
+          "pip install hindsight-all -U",
+          "pip install hindsight-litellm"
+        ],
+        "keywords": [
+          "agent",
+          "what is hindsight?",
+          "memory performance & accuracy",
+          "quick start",
+          "1. start a server"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/hindsight-docs/static/img/hindsight-benchmarks.png",
+        "thumbUrl": "https://raw.githubusercontent.com/hindsightai/hindsight/main/hindsight-docs/static/img/hindsight-benchmarks.png",
+        "alt": "Overview",
+        "sourceUrl": "https://raw.githubusercontent.com/hindsightai/hindsight/main/hindsight-docs/static/img/hindsight-benchmarks.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 4,
+        "categoryRank": 4,
+        "score": 112
+      }
+    },
+    {
+      "id": "ruvnet-ruflo",
+      "owner": "ruvnet",
+      "name": "ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "avatarUrl": "https://github.com/ruvnet.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 5,
+        "starsGained": 470
+      },
+      "metadata": {
+        "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 83751,
+        "forks": 9882,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/ruvnet/ruflo/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "One-line install (POSIX shells only — see Windows note below)",
+        "summary": "An agent meta-harness for Claude Code and Codex. Then open Claude Code in the same folder and give it a real task, for example: init adds ruflo's agents, hooks, memory and MCP server to the project, and Claude Code picks them up on its next start. Codex and other MCP clients work too: point them at npx -y ruflo@latest mcp start. Check the result. Ask the agent to name the module it chose, show the test it added, and report the test command and result. Review the diff in your project. docs/ruflo-explained.md · mission-control · install-options There are two different install paths with very different surface areas. Pick based on what you need 1744:",
+        "headings": [
+          "ruOS Desktop",
+          "Run your first task",
+          "<img src=\"docs/assets/readme/icons/terminal.svg\" width=\"28\" height=\"28\" alt=\"\"> CLI Install",
+          "One-line install (POSIX shells only — see Windows note below)",
+          "Interactive setup wizard — runs identically on every platform",
+          "Quick non-interactive init",
+          "npx ruflo@latest init",
+          "Or install globally"
+        ],
+        "commands": [
+          "npm install -g ruflo@latest"
+        ],
+        "keywords": [
+          "ai",
+          "agent",
+          "ruos desktop",
+          "run your first task",
+          "<img src=\"docs/assets/readme/icons/terminal.svg\" width=\"28\" height=\"28\" alt=\"\"> cli install",
+          "one-line install (posix shells only — see windows note below)"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/ruvnet/ruflo/main/ruflo/assets/ruflo-neon-flicker.gif",
+        "thumbUrl": "https://raw.githubusercontent.com/ruvnet/ruflo/main/ruflo/assets/ruflo-neon-flicker.gif",
+        "alt": "Ruflo animated neon sign",
+        "sourceUrl": "https://raw.githubusercontent.com/ruvnet/ruflo/main/ruflo/assets/ruflo-neon-flicker.gif",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 5,
+        "categoryRank": 5,
+        "score": 110
+      }
+    },
+    {
+      "id": "mksglu-context-mode",
+      "owner": "mksglu",
+      "name": "context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "avatarUrl": "https://github.com/mksglu.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 6,
+        "starsGained": 175
+      },
+      "metadata": {
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "topics": [],
+        "stars": 35330,
+        "forks": 2436,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "JavaScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/mksglu/context-mode/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Context Mode",
+        "summary": "A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 35K GitHub stars · 1.1M npm downloads read 2026-12-09, stats.json · on the Hacker News front page and GitHub Trending: adoption-stars-and-npm-downloads The Context Mode plugin is free and local, with its source open on GitHub. Context Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. https://contextmode.ai/do",
+        "headings": [
+          "Context Mode",
+          "Why",
+          "Adoption: stars and npm downloads",
+          "Install",
+          "update",
+          "check",
+          "remove",
+          "one-time step: trust the plugin hooks"
+        ],
+        "commands": [
+          "npm install --loglevel http"
+        ],
+        "keywords": [
+          "agent",
+          "context mode",
+          "why",
+          "adoption: stars and npm downloads",
+          "install"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-light.png",
+        "thumbUrl": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-light.png",
+        "alt": "Context Mode plugin: free and local, zero telemetry, the plugin keeps your data on your machine. Bench of 2026-11-01: 99.4% of output bytes saved (median of 36 rows with 10 KB or more of raw output). A full debugging session (row g-session-total): 281,261 B raw to 3,266 B in context, about 70K to 817 tokens (an estimate at 4 B per token). Resume after compaction (row e-long-session): a 442,893 B transcript to a 2,019 B block, about 111K to 505 tokens (an estimate). Runs in 10 coding agents with 9 MCP tools.",
+        "sourceUrl": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-light.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 6,
+        "categoryRank": 6,
+        "score": 105.5
+      }
+    },
+    {
+      "id": "purpledoubled-locally-uncensored",
+      "owner": "PurpleDoubleD",
+      "name": "locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "avatarUrl": "https://github.com/PurpleDoubleD.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 7,
+        "starsGained": 463
+      },
+      "metadata": {
+        "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 6168,
+        "forks": 940,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/README.md"
+      },
+      "readmeSignals": {
+        "title": "Locally Uncensored",
+        "summary": "The all-in-one local AI studio for your desktop. Chat, images, video and a coding agent in one app. Install it, pick a model, go. Free and open source. In local mode everything runs on your own machine. No Docker, no terminal, no config files. The platforms are listed under download. download · three-steps · what-is-in-the-box · how-it-compares · models-that-run-well · faq | Chat that draws your images | Images and video in the same window | | The coding agent shows the diff first | Agent mode does the legwork | What it is: one desktop app for AI on your own machine: chat, a coding agent, images and video. Free and open source AGPL-3.0, no account needed for local use. Who it is for: anyone ",
+        "headings": [
+          "Locally Uncensored",
+          "In short",
+          "Download",
+          "Mobile app (Android, iPhone)",
+          "Three steps",
+          "What is in the box",
+          "Optional: LU Labs Cloud",
+          "How it compares"
+        ],
+        "commands": [
+          "npm install\nnpm run dev          # browser dev mode"
+        ],
+        "keywords": [
+          "ai",
+          "agent",
+          "locally uncensored",
+          "in short",
+          "download",
+          "mobile app (android, iphone)"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/screenshots/chat_generate_dark.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/screenshots/chat_generate_dark.webp",
+        "alt": "Chat",
+        "sourceUrl": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/screenshots/chat_generate_dark.webp",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 7,
+        "categoryRank": 7,
+        "score": 106
+      }
+    },
+    {
+      "id": "langbot-app-langbot",
+      "owner": "langbot-app",
+      "name": "LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "avatarUrl": "https://github.com/langbot-app.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 8,
+        "starsGained": 387
+      },
+      "metadata": {
+        "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+        "language": "Python",
+        "topics": [],
+        "stars": 20529,
+        "forks": 1940,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/langbot-app/LangBot/master/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / READMECN.md / READMETW.md / READMEJP.md / READMEES.md / READMEFR.md / READMEKO.md / READMERU.md / READMEVI.md Website ｜ Features ｜ Docs ｜ API ｜ Cloud ｜ Plugin Market ｜ Roadmap LangBot is an open-source, production-grade platform for building AI-powered instant messaging bots. It connects Large Language Models LLMs to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows.",
+        "headings": [
+          "What is LangBot?",
+          "Key Capabilities",
+          "😎 Stay Updated",
+          "Quick Start",
+          "☁️ LangBot Cloud (Recommended)",
+          "One-Line Install (Recommended for Self-Hosting)",
+          "Docker Compose",
+          "One-Click Cloud Deploy"
+        ],
+        "commands": [],
+        "keywords": [
+          "agent",
+          "what is langbot?",
+          "key capabilities",
+          "😎 stay updated",
+          "quick start"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://langbot.app/star.gif",
+        "thumbUrl": "https://langbot.app/star.gif",
+        "alt": "star gif",
+        "sourceUrl": "https://langbot.app/star.gif",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 8,
+        "categoryRank": 8,
+        "score": 104
+      }
+    },
+    {
+      "id": "ethanplusai-sellbird",
+      "owner": "ethanplusai",
+      "name": "sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "avatarUrl": "https://github.com/ethanplusai.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 9,
+        "starsGained": 241
+      },
+      "metadata": {
+        "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+        "language": "Python",
+        "topics": [],
+        "stars": 9660,
+        "forks": 2002,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "1. Install. Use python3.13, not python3: on macOS bare python3 is 3.9.",
+        "summary": "The open-source outreach platform that lives inside your agent, on your Claude or ChatGPT plan. Sellbird finds companies that need what you sell, finds the person who decides, checks their email address, writes each one a personal cold email, sends it and handles the replies. It runs on your own machine, and by default nothing goes out until you approve it. New releases, features and the roadmap go out first on X: https://x.com/sellbirdagent. Coming soon: a hosted version of Sellbird, at sellbird.ai. New in 0.5: Sellbird lives where you already work, in Claude Code, Claude desktop and Codex. Run sellbird connect once or press Connect in the dashboard, then ask your agent \"What needs me?\" or ",
+        "headings": [
+          "Inside your agent",
+          "The app",
+          "What it does",
+          "No model API bill",
+          "Quick start",
+          "Let Claude set it up",
+          "Or do it yourself",
+          "1. Install. Use python3.13, not python3: on macOS bare python3 is 3.9."
+        ],
+        "commands": [
+          "pip install -e .",
+          "pip install -e .",
+          "pip install -e .        # once, to get the new"
+        ],
+        "keywords": [
+          "ai",
+          "inside your agent",
+          "the app",
+          "what it does",
+          "no model api bill"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/docs/screenshots/in-claude-light.png",
+        "thumbUrl": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/docs/screenshots/in-claude-light.png",
+        "alt": "Claude desktop: you ask &quot;What needs me today?&quot;, Claude answers with Sellbird",
+        "sourceUrl": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/docs/screenshots/in-claude-light.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 9,
+        "categoryRank": 9,
+        "score": 102
       }
     },
     {
@@ -1101,15 +823,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 14,
-        "starsGained": 58
+        "sourceRank": 10,
+        "starsGained": 168
       },
       "metadata": {
         "description": "Complete container management platform",
         "language": "Go",
         "topics": [],
-        "stars": 26186,
-        "forks": 3277,
+        "stars": 26350,
+        "forks": 3276,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1167,72 +889,72 @@
         ]
       },
       "rank": {
-        "globalRank": 14,
-        "categoryRank": 14,
-        "score": 77.8
+        "globalRank": 10,
+        "categoryRank": 10,
+        "score": 96.8
       }
     },
     {
-      "id": "goharbor-harbor",
-      "owner": "goharbor",
-      "name": "harbor",
-      "url": "https://github.com/goharbor/harbor",
-      "avatarUrl": "https://github.com/goharbor.png",
+      "id": "xiaomingx-ai-money-maker-handbook",
+      "owner": "XiaomingX",
+      "name": "ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "avatarUrl": "https://github.com/XiaomingX.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 15,
-        "starsGained": 22
+        "sourceRank": 11,
+        "starsGained": 217
       },
       "metadata": {
-        "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
-        "language": "Go",
+        "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+        "language": "CSS",
         "topics": [],
-        "stars": 29987,
-        "forks": 5495,
+        "stars": 9602,
+        "forks": 892,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
         "topLanguages": [
-          "Go"
+          "CSS"
         ]
       },
       "readmeRef": {
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/goharbor/harbor/main/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/XiaomingX/ai-money-maker-handbook/main/README.md"
       },
       "readmeSignals": {
-        "title": "Harbor",
-        "summary": "Community Meeting| |The Harbor Project holds bi-weekly community calls in two different timezones. To join the community calls or to watch previous meeting notes and recordings, please visit the https://github.com/goharbor/community/blob/master/MEETINGSCHEDULE.md.| Note: The main branch may be in an unstable or even broken state during development. Please use https://github.com/goharbor/harbor/releases instead of the main branch in order to get a stable set of binaries. Harbor is an open source trusted cloud native registry project that stores, signs, and scans content. Harbor extends the open source Docker Distribution by adding the functionalities usually required by users such as security",
+        "title": "兼职赚钱方案博物馆",
+        "summary": "贡献方式 欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。 贡献方法 欢迎投稿，推荐或自荐文章/软件/资源，请https://github.com/XiaomingX/ai-money-maker-handbook/issues/new 。 AI副业赚钱资讯合集 这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。 如何开始副业最稳妥 四条建议 做内容搞流量：通过搞流量找到需要产品的用户，与别人合作促成交易。 卖铲子而非挖金子：挖金子风险大，卖工具更容易。 不想花钱就花时间：通过时间不断试错找到赚钱的方法。 做资产而不是卖时间：积累可以持续收益的资产，而不是一次性卖时间。 一条策略 自媒体流量是当下用AI做副业的最亲民路径。 常用资源清单 🌍 https://github.com/XiaomingX/indie-hacker-tools-plus 🤖 https://github.com/XiaomingX/ai-money-maker-handbook 🛠️ https://github.com/XiaomingX/build-your-own-xxx 📋 https://github.com/XiaomingX/1000-chinese-independent-developer-plus",
         "headings": [
-          "Harbor",
-          "Features",
-          "Architecture",
-          "API",
-          "Install & Run",
-          "Verifying Release Signatures",
-          "Install Cosign (v2.0+)",
-          "Verify signature"
+          "兼职赚钱方案博物馆",
+          "贡献方式",
+          "贡献方法",
+          "AI副业赚钱资讯合集",
+          "如何开始副业最稳妥",
+          "四条建议",
+          "一条策略",
+          "常用资源清单"
         ],
         "commands": [],
         "keywords": [
           "ai",
-          "harbor",
-          "features",
-          "architecture",
-          "api"
+          "兼职赚钱方案博物馆",
+          "贡献方式",
+          "贡献方法",
+          "ai副业赚钱资讯合集"
         ],
         "score": 100
       },
       "visual": {
-        "kind": "readme_image",
-        "url": "https://app.fossa.com/api/projects/git%2Bgithub.com%2Fgoharbor%2Fharbor.svg?type=large",
-        "thumbUrl": "https://app.fossa.com/api/projects/git%2Bgithub.com%2Fgoharbor%2Fharbor.svg?type=large",
-        "alt": "FOSSA Status",
-        "sourceUrl": "https://app.fossa.com/api/projects/git%2Bgithub.com%2Fgoharbor%2Fharbor.svg?type=large",
-        "promptHash": null
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/XiaomingX/ai-money-maker-handbook",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/XiaomingX/ai-money-maker-handbook",
+        "alt": "XiaomingX/ai-money-maker-handbook",
+        "sourceUrl": "https://github.com/XiaomingX/ai-money-maker-handbook",
+        "promptHash": "sha256:1692ffc5cf13"
       },
       "classification": {
         "primaryCategoryId": "ai",
@@ -1247,71 +969,57 @@
         ]
       },
       "rank": {
-        "globalRank": 15,
-        "categoryRank": 15,
-        "score": 72.2
+        "globalRank": 11,
+        "categoryRank": 11,
+        "score": 98
       }
     },
     {
-      "id": "zeux-meshoptimizer",
-      "owner": "zeux",
-      "name": "meshoptimizer",
-      "url": "https://github.com/zeux/meshoptimizer",
-      "avatarUrl": "https://github.com/zeux.png",
+      "id": "elastic-elasticsearch",
+      "owner": "elastic",
+      "name": "elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "avatarUrl": "https://github.com/elastic.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 16,
-        "starsGained": 54
+        "sourceRank": 12,
+        "starsGained": 196
       },
       "metadata": {
-        "description": "Mesh optimization library that makes meshes smaller and faster to render",
-        "language": "C++",
+        "description": "Free and Open Source, Distributed, RESTful Search Engine",
+        "language": "Java",
         "topics": [],
-        "stars": 9280,
-        "forks": 823,
+        "stars": 79193,
+        "forks": 26183,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
         "topLanguages": [
-          "C++"
+          "Java"
         ]
       },
       "readmeRef": {
-        "status": "available",
-        "path": "README.md",
+        "status": "missing",
+        "path": null,
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/zeux/meshoptimizer/master/README.md"
+        "rawUrl": null
       },
       "readmeSignals": {
-        "title": "🐇 meshoptimizer [![Actions Status](https://github.com/zeux/meshoptimizer/workflows/build/badge.svg)](https://github.com/zeux/meshoptimizer/actions) [![codecov.io](https://codecov.io/github/zeux/meshoptimizer/coverage.svg?branch=master)](https://codecov.io/github/zeux/meshoptimizer?branch=master) [![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md) [![GitHub](https://img.shields.io/badge/repo-github-green.svg)](https://github.com/zeux/meshoptimizer)",
-        "summary": "🐇 meshoptimizer https://github.com/zeux/meshoptimizer/actions https://codecov.io/github/zeux/meshoptimizer?branch=master LICENSE.md https://github.com/zeux/meshoptimizer When a GPU renders triangle meshes, various stages of the GPU pipeline have to process vertex and index data. The efficiency of these stages depends on the data you feed to them; this library provides algorithms to help optimize meshes for these stages, as well as algorithms to reduce the mesh complexity and storage overhead. The library provides a C and C++ interface for all algorithms; you can use it from C/C++ or from other languages via FFI such as P/Invoke. If you want to use this library from Rust, you should use http",
-        "headings": [
-          "🐇 meshoptimizer [![Actions Status](https://github.com/zeux/meshoptimizer/workflows/build/badge.svg)](https://github.com/zeux/meshoptimizer/actions) [![codecov.io](https://codecov.io/github/zeux/meshoptimizer/coverage.svg?branch=master)](https://codecov.io/github/zeux/meshoptimizer?branch=master) [![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md) [![GitHub](https://img.shields.io/badge/repo-github-green.svg)](https://github.com/zeux/meshoptimizer)",
-          "Purpose",
-          "Installing",
-          "Building",
-          "Core pipeline",
-          "Indexing",
-          "Vertex cache optimization",
-          "Overdraw optimization"
-        ],
+        "title": "elasticsearch",
+        "summary": "Free and Open Source, Distributed, RESTful Search Engine",
+        "headings": [],
         "commands": [],
-        "keywords": [
-          "🐇 meshoptimizer [![actions status](https://github.com/zeux/meshoptimizer/workflows/build/badge.svg)](https://github.com/zeux/meshoptimizer/actions) [![codecov.io](https://codecov.io/github/zeux/meshoptimizer/coverage.svg?branch=master)](https://codecov.io/github/zeux/meshoptimizer?branch=master) [![mit](https://img.shields.io/badge/license-mit-blue.svg)](license.md) [![github](https://img.shields.io/badge/repo-github-green.svg)](https://github.com/zeux/meshoptimizer)",
-          "purpose",
-          "installing",
-          "building"
-        ],
-        "score": 100
+        "keywords": [],
+        "score": 40
       },
       "visual": {
         "kind": "repository_open_graph",
-        "url": "https://opengraph.githubassets.com/daily-tech-radar/zeux/meshoptimizer",
-        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/zeux/meshoptimizer",
-        "alt": "zeux/meshoptimizer",
-        "sourceUrl": "https://github.com/zeux/meshoptimizer",
-        "promptHash": "sha256:b921c73be83e"
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/elastic/elasticsearch",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/elastic/elasticsearch",
+        "alt": "elastic/elasticsearch",
+        "sourceUrl": "https://github.com/elastic/elasticsearch",
+        "promptHash": "sha256:cc9c2fcb98fa"
       },
       "classification": {
         "primaryCategoryId": "unclassified",
@@ -1324,413 +1032,9 @@
         "signals": []
       },
       "rank": {
-        "globalRank": 16,
-        "categoryRank": 16,
-        "score": 73.4
-      }
-    },
-    {
-      "id": "jesdga95-basalt",
-      "owner": "jesdga95",
-      "name": "basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "avatarUrl": "https://github.com/jesdga95.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 17,
-        "starsGained": 616
-      },
-      "metadata": {
-        "description": "Local inference engine optimized for NVIDIA Blackwell",
-        "language": "C++",
-        "topics": [],
-        "stars": 4529,
-        "forks": 906,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "C++"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/jesdga95/basalt/main/README.md"
-      },
-      "readmeSignals": {
-        "title": null,
-        "summary": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on an NVIDIA Blackwell GPU sm120 on Linux and Windows x64, and on the DGX Spark GB10, Arm64, with what does not fit in VRAM the experts of a mixture-of-experts model in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: https://basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See CONTRIBUTING.mdother-ways-to-help.",
-        "headings": [
-          "Requirements",
-          "Quick start",
-          "Models",
-          "Video",
-          "Documentation",
-          "Credits",
-          "License"
-        ],
-        "commands": [
-          "pip install -r requirements.txt"
-        ],
-        "keywords": [
-          "requirements",
-          "quick start",
-          "models",
-          "video"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
-        "thumbUrl": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
-        "alt": "Basalt",
-        "sourceUrl": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "unclassified",
-        "secondaryCategoryIds": [],
-        "confidence": 0.4,
-        "method": "rules",
-        "reasons": [
-          "No taxonomy rule matched with enough confidence"
-        ],
-        "signals": []
-      },
-      "rank": {
-        "globalRank": 17,
-        "categoryRank": 17,
-        "score": 86
-      }
-    },
-    {
-      "id": "prometheus-prometheus",
-      "owner": "prometheus",
-      "name": "prometheus",
-      "url": "https://github.com/prometheus/prometheus",
-      "avatarUrl": "https://github.com/prometheus.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 18,
-        "starsGained": 42
-      },
-      "metadata": {
-        "description": "The Prometheus monitoring system and time series database.",
-        "language": "Go",
-        "topics": [],
-        "stars": 68370,
-        "forks": 11153,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Go"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/prometheus/prometheus/main/README.md"
-      },
-      "readmeSignals": {
-        "title": null,
-        "summary": "Visit prometheus.io for the full documentation, examples and guides. Prometheus, a https://cncf.io/ project, is a systems and service monitoring system. It collects metrics from configured targets at given intervals, evaluates rule expressions, displays the results, and can trigger alerts when specified conditions are observed. The features that distinguish Prometheus from other metrics and monitoring systems are: A multi-dimensional data model time series defined by metric name and set of key/value dimensions PromQL, a powerful and flexible query language to leverage this dimensionality No dependency on distributed storage; single server nodes are autonomous An HTTP pull model for time seri",
-        "headings": [
-          "Architecture overview",
-          "Install",
-          "Precompiled binaries",
-          "Docker images",
-          "Building from source",
-          "Service discovery plugins",
-          "Building the Docker image",
-          "Using Prometheus as a Go Library"
-        ],
-        "commands": [],
-        "keywords": [
-          "database",
-          "architecture overview",
-          "install",
-          "precompiled binaries",
-          "docker images"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://quay.io/repository/prometheus/prometheus/status",
-        "thumbUrl": "https://quay.io/repository/prometheus/prometheus/status",
-        "alt": "Docker Repository on Quay",
-        "sourceUrl": "https://quay.io/repository/prometheus/prometheus/status",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "backend",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched database"
-        ],
-        "signals": [
-          "database"
-        ]
-      },
-      "rank": {
-        "globalRank": 18,
-        "categoryRank": 18,
-        "score": 68.2
-      }
-    },
-    {
-      "id": "grafana-loki",
-      "owner": "grafana",
-      "name": "loki",
-      "url": "https://github.com/grafana/loki",
-      "avatarUrl": "https://github.com/grafana.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 19,
-        "starsGained": 28
-      },
-      "metadata": {
-        "description": "Like Prometheus, but for logs.",
-        "language": "Go",
-        "topics": [],
-        "stars": 29480,
-        "forks": 4265,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Go"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/grafana/loki/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Loki: like Prometheus, but for logs.",
-        "summary": "Loki is a horizontally-scalable, highly-available, multi-tenant log aggregation system inspired by https://prometheus.io/. It is designed to be very cost effective and easy to operate. It does not index the contents of the logs, but rather a set of labels for each log stream. Compared to other log aggregation systems, Loki: does not do full text indexing on logs. By storing compressed, unstructured logs and only indexing metadata, Loki is simpler to operate and cheaper to run. indexes and groups log streams using the same labels you’re already using with Prometheus, enabling you to seamlessly switch between metrics and logs using the same labels that you’re already using with Prometheus. is ",
-        "headings": [
-          "Loki: like Prometheus, but for logs.",
-          "Getting started",
-          "⚠️ Helm Chart Migration",
-          "Upgrading",
-          "Documentation",
-          "Getting Help",
-          "Further Reading",
-          "Contributing"
-        ],
-        "commands": [],
-        "keywords": [
-          "loki: like prometheus, but for logs.",
-          "getting started",
-          "⚠️ helm chart migration",
-          "upgrading"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "repository_open_graph",
-        "url": "https://opengraph.githubassets.com/daily-tech-radar/grafana/loki",
-        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/grafana/loki",
-        "alt": "grafana/loki",
-        "sourceUrl": "https://github.com/grafana/loki",
-        "promptHash": "sha256:2dcf81672925"
-      },
-      "classification": {
-        "primaryCategoryId": "unclassified",
-        "secondaryCategoryIds": [],
-        "confidence": 0.4,
-        "method": "rules",
-        "reasons": [
-          "No taxonomy rule matched with enough confidence"
-        ],
-        "signals": []
-      },
-      "rank": {
-        "globalRank": 19,
-        "categoryRank": 19,
-        "score": 64.8
-      }
-    },
-    {
-      "id": "jackwener-opencli",
-      "owner": "jackwener",
-      "name": "OpenCLI",
-      "url": "https://github.com/jackwener/OpenCLI",
-      "avatarUrl": "https://github.com/jackwener.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 20,
-        "starsGained": 576
-      },
-      "metadata": {
-        "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-        "language": "JavaScript",
-        "topics": [],
-        "stars": 32701,
-        "forks": 3294,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "JavaScript"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/jackwener/OpenCLI/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "OpenCLI",
-        "summary": "Convert any website into a CLI & run Browser Use on your logged-in Chrome. Turn websites and browser sessions into deterministic interfaces for humans and AI agents. Or run Browser Use against any page — navigate, fill forms, click, extract, automate. ./README.zh-CN.md https://www.npmjs.com/package/@jackwener/opencli https://chromewebstore.google.com/detail/opencli/ildkmabpimmkaediidaifkhjpohdnifk https://nodejs.org ./LICENSE Sponsored by NiuProxy — NiuProxy Plus: 100TB $0.20/GB, 10TB $0.25/GB. PAY2: 10% off recharges. Promo: Nov 19–Dec 19, 2026. OpenCLI is a general-purpose browser automation CLI for AI agents and an agent-browser alternative Apache-2.0, 170+ built-in site adapters. Navigat",
-        "headings": [
-          "OpenCLI",
-          "Agent command contract",
-          "Quick Start",
-          "1. Install OpenCLI",
-          "2. Install the Browser Bridge Extension",
-          "3. Verify the setup",
-          "4. Optional: name your Chrome profile",
-          "5. Run your first commands"
-        ],
-        "commands": [
-          "npm install -g @jackwener/opencli",
-          "npm install -g @jackwener/opencli"
-        ],
-        "keywords": [
-          "ai",
-          "agent",
-          "mcp",
-          "opencli",
-          "agent command contract",
-          "quick start",
-          "1. install opencli"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "repository_open_graph",
-        "url": "https://opengraph.githubassets.com/daily-tech-radar/jackwener/OpenCLI",
-        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/jackwener/OpenCLI",
-        "alt": "jackwener/OpenCLI",
-        "sourceUrl": "https://github.com/jackwener/OpenCLI",
-        "promptHash": "sha256:084ab314dfd3"
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.9,
-        "method": "rules",
-        "reasons": [
-          "Matched ai",
-          "Matched agent",
-          "Matched mcp"
-        ],
-        "signals": [
-          "ai",
-          "agent",
-          "mcp"
-        ]
-      },
-      "rank": {
-        "globalRank": 20,
-        "categoryRank": 20,
-        "score": 80
-      }
-    },
-    {
-      "id": "andrewyng-openworker",
-      "owner": "andrewyng",
-      "name": "openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "avatarUrl": "https://github.com/andrewyng.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 21,
-        "starsGained": 241
-      },
-      "metadata": {
-        "description": "",
-        "language": "Python",
-        "topics": [],
-        "stars": 22115,
-        "forks": 3280,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/andrewyng/openworker/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "1. One-time bootstrap - creates the Python venv at .venv",
-        "summary": "A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the OpenWorker Harness SDK. Bring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval. This README mainly covers the OpenWorker Desktop App. For SDK setup, examples and architecture, see the harness/README.md.",
-        "headings": [
-          "Use the OpenWorker Desktop App",
-          "Build agentic apps using OpenWorker Harness SDK",
-          "What you can do with the Desktop App",
-          "Try your first task",
-          "Governed by design",
-          "Bring your own model",
-          "Desktop App privacy",
-          "Documentation"
-        ],
-        "commands": [
-          "npm install @openworkerai/harness-sdk",
-          "npm install\nnpm run dev        # browser UI on the Vite dev port"
-        ],
-        "keywords": [
-          "use the openworker desktop app",
-          "build agentic apps using openworker harness sdk",
-          "what you can do with the desktop app",
-          "try your first task"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/how-it-works.png",
-        "thumbUrl": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/how-it-works.png",
-        "alt": "How the OpenWorker Desktop App works",
-        "sourceUrl": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/how-it-works.png",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "unclassified",
-        "secondaryCategoryIds": [],
-        "confidence": 0.4,
-        "method": "rules",
-        "reasons": [
-          "No taxonomy rule matched with enough confidence"
-        ],
-        "signals": []
-      },
-      "rank": {
-        "globalRank": 21,
-        "categoryRank": 21,
-        "score": 78
+        "globalRank": 12,
+        "categoryRank": 12,
+        "score": 95.6
       }
     }
   ],
@@ -1741,46 +1045,17 @@
       "label": "AI",
       "categoryId": "ai",
       "repoIds": [
-        "chromedevtools-chrome-devtools-mcp",
-        "rindig-icm-architect",
-        "ruvnet-ruflo",
-        "rohitg00-ai-engineering-from-scratch",
         "magnitudedev-magnitude",
         "bittersecurity-decepticon",
         "unslothai-unsloth",
-        "jackwener-opencli",
-        "rancher-rancher",
-        "goharbor-harbor"
-      ],
-      "sort": "score"
-    },
-    {
-      "id": "tools",
-      "type": "category",
-      "label": "工具",
-      "categoryId": "tools",
-      "repoIds": [
-        "fluxcd-flux2"
-      ],
-      "sort": "score"
-    },
-    {
-      "id": "frontend",
-      "type": "category",
-      "label": "前端",
-      "categoryId": "frontend",
-      "repoIds": [
-        "thesysdev-openui"
-      ],
-      "sort": "score"
-    },
-    {
-      "id": "backend",
-      "type": "category",
-      "label": "后端",
-      "categoryId": "backend",
-      "repoIds": [
-        "prometheus-prometheus"
+        "hindsightai-hindsight",
+        "ruvnet-ruflo",
+        "purpledoubled-locally-uncensored",
+        "mksglu-context-mode",
+        "langbot-app-langbot",
+        "ethanplusai-sellbird",
+        "xiaomingx-ai-money-maker-handbook",
+        "rancher-rancher"
       ],
       "sort": "score"
     },
@@ -1790,25 +1065,18 @@
       "label": "Needs Review",
       "categoryId": "unclassified",
       "repoIds": [
-        "helm-helm",
-        "prettier-prettier",
-        "elastic-elasticsearch",
-        "nodejs-node",
-        "jesdga95-basalt",
-        "andrewyng-openworker",
-        "zeux-meshoptimizer",
-        "grafana-loki"
+        "elastic-elasticsearch"
       ],
       "sort": "score"
     }
   ],
   "health": {
     "status": "ok",
-    "candidateCount": 21,
-    "enrichedRepoCount": 20,
-    "unclassifiedRepoCount": 8,
+    "candidateCount": 12,
+    "enrichedRepoCount": 11,
+    "unclassifiedRepoCount": 1,
     "warnings": [
-      "12 repos used README images, 0 used Agnes images, 9 fell back to repository Open Graph covers"
+      "10 repos used README images, 0 used Agnes images, 2 fell back to repository Open Graph covers"
     ]
   }
 }
