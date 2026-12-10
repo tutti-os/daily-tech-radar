@@ -1,0 +1,1079 @@
+{
+  "schemaVersion": "trendreader.daily.v1",
+  "packageId": "github-daily-All-2026-12-10",
+  "locale": "zh-CN",
+  "generatedAt": "2026-12-10T20:19:06.110Z",
+  "expiresAt": "2026-12-11T20:19:06.110Z",
+  "sourceWindow": {
+    "since": "daily",
+    "language": "All",
+    "spokenLanguageCode": null
+  },
+  "sources": [
+    {
+      "id": "github_trending_html",
+      "role": "candidate",
+      "status": "ok",
+      "itemCount": 12
+    }
+  ],
+  "taxonomy": {
+    "version": "2026-12-10",
+    "generatedAt": "2026-12-10T20:19:06.110Z",
+    "categories": [
+      {
+        "id": "ai",
+        "label": "AI",
+        "labelEn": "AI",
+        "icon": "bot",
+        "order": 20
+      },
+      {
+        "id": "tools",
+        "label": "工具",
+        "labelEn": "Tools",
+        "icon": "wrench",
+        "order": 100
+      },
+      {
+        "id": "frontend",
+        "label": "前端",
+        "labelEn": "Frontend",
+        "icon": "layout",
+        "order": 140
+      },
+      {
+        "id": "backend",
+        "label": "后端",
+        "labelEn": "Backend",
+        "icon": "server",
+        "order": 110
+      },
+      {
+        "id": "unclassified",
+        "label": "Needs Review",
+        "labelEn": "Needs Review",
+        "icon": "circle-help",
+        "order": 999
+      }
+    ]
+  },
+  "repos": [
+    {
+      "id": "langbot-app-langbot",
+      "owner": "langbot-app",
+      "name": "LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "avatarUrl": "https://github.com/langbot-app.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 1,
+        "starsGained": 845
+      },
+      "metadata": {
+        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "language": "Python",
+        "topics": [],
+        "stars": 21588,
+        "forks": 2019,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/langbot-app/LangBot/master/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "AI agents that work in your chats. Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions. Open source: host it yourself or use it online. English / READMECN.md / READMETW.md / READMEJP.md / READMEES.md / READMEFR.md / READMEKO.md / READMERU.md / READMEVI.md Website ｜ Docs ｜ Use Online ｜ Extension Marketplace ｜ Roadmap Look after your community: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new members ask where to begin, the bot replies using your community docs. See https://langbot.app/en/blog/deploy-ai-bot-in-5-minute",
+        "headings": [
+          "What LangBot Can Do",
+          "Quick Start",
+          "LangBot Cloud (Recommended)",
+          "One-Line Self-Hosting",
+          "Docker Compose",
+          "More Deployment Options",
+          "Stay Updated",
+          "Supported Chat Apps"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "agent",
+          "what langbot can do",
+          "quick start",
+          "langbot cloud (recommended)",
+          "one-line self-hosting"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-cloud.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-cloud.svg",
+        "alt": "Deploy on LangBot Cloud",
+        "sourceUrl": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-cloud.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 1,
+        "categoryRank": 1,
+        "score": 118
+      }
+    },
+    {
+      "id": "magnitudedev-magnitude",
+      "owner": "magnitudedev",
+      "name": "magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "avatarUrl": "https://github.com/magnitudedev.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 2,
+        "starsGained": 1750
+      },
+      "metadata": {
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "language": "Rust",
+        "topics": [],
+        "stars": 16219,
+        "forks": 1355,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Rust"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use Pi, OpenCode, Hermes, Codex, and more. ⭐ Help us reach more developers and grow the Magnitude community. Star this repo! macOS: https://magnitude.dev/api/installer?os=darwin&arch=arm64&package=dmg · https://magnitude.dev/api/installer?os=darwin&arch=x64&package=dmg Windows: https://magnitude.dev/api/installer?os=windows&arch=x64&package=windows-exe Linux x64: https://magnitude.dev/api/installer",
+        "headings": [
+          "Get started",
+          "Why Magnitude?",
+          "How it runs on everyday hardware",
+          "FAQ",
+          "How does it run models bigger than my memory?",
+          "Why is it faster than other local engines?",
+          "What hardware do I need?",
+          "Which models can I run?"
+        ],
+        "commands": [],
+        "keywords": [
+          "model",
+          "get started",
+          "why magnitude?",
+          "how it runs on everyday hardware",
+          "faq"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/assets/brand/icon-light.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/assets/brand/icon-light.svg",
+        "alt": "Magnitude icon",
+        "sourceUrl": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/assets/brand/icon-light.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched model"
+        ],
+        "signals": [
+          "model"
+        ]
+      },
+      "rank": {
+        "globalRank": 2,
+        "categoryRank": 2,
+        "score": 116
+      }
+    },
+    {
+      "id": "mksglu-context-mode",
+      "owner": "mksglu",
+      "name": "context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "avatarUrl": "https://github.com/mksglu.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 3,
+        "starsGained": 438
+      },
+      "metadata": {
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "topics": [],
+        "stars": 35800,
+        "forks": 2450,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "JavaScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/mksglu/context-mode/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Context Mode",
+        "summary": "A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 35K GitHub stars · 1.1M npm downloads read 2026-12-10, stats.json · on the Hacker News front page and GitHub Trending: adoption-stars-and-npm-downloads The Context Mode plugin is free and local, with its source open on GitHub. Context Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. https://contextmode.ai/do",
+        "headings": [
+          "Context Mode",
+          "Why",
+          "Adoption: stars and npm downloads",
+          "Install",
+          "update",
+          "check",
+          "remove",
+          "one-time step: trust the plugin hooks"
+        ],
+        "commands": [
+          "npm install --loglevel http"
+        ],
+        "keywords": [
+          "agent",
+          "context mode",
+          "why",
+          "adoption: stars and npm downloads",
+          "install"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-light.png",
+        "thumbUrl": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-light.png",
+        "alt": "Context Mode plugin: free and local, zero telemetry, the plugin keeps your data on your machine. Bench of 2026-11-01: 99.4% of output bytes saved (median of 36 rows with 10 KB or more of raw output). A full debugging session (row g-session-total): 281,261 B raw to 3,266 B in context, about 70K to 817 tokens (an estimate at 4 B per token). Resume after compaction (row e-long-session): a 442,893 B transcript to a 2,019 B block, about 111K to 505 tokens (an estimate). Runs in 10 coding agents with 9 MCP tools.",
+        "sourceUrl": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-light.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 3,
+        "categoryRank": 3,
+        "score": 114
+      }
+    },
+    {
+      "id": "forcedotcom-sf-skills",
+      "owner": "forcedotcom",
+      "name": "sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "avatarUrl": "https://github.com/forcedotcom.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 4,
+        "starsGained": 4
+      },
+      "metadata": {
+        "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "language": "Python",
+        "topics": [],
+        "stars": 1312,
+        "forks": 444,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/forcedotcom/sf-skills/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Salesforce Skills and Plugins Library",
+        "summary": "This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web Components LWC, UI bundles, objects and fields, permission sets, and related areas. The plugins/builder/ package skills with additional capabilities such as agents, hooks, commands, and Model Context Protocol MCP servers. Each client loads the components supported by that plugin's manifest. The skills are contributed by Salesforce and the broader community. The skills library is optimized for Agentforce Vibes and can be used with any AI tool that supports skills. For guided Salesforce development, start",
+        "headings": [
+          "Salesforce Skills and Plugins Library",
+          "See the development workflow",
+          "Codex CLI: Lightning app",
+          "Claude Code: internal React app",
+          "🗂️ Structure",
+          "🚀 Usage",
+          "🔌 Plugins",
+          "📦 Samples"
+        ],
+        "commands": [
+          "npm install\nnpm run sync-react-b2e-sample"
+        ],
+        "keywords": [
+          "ai",
+          "agent",
+          "salesforce skills and plugins library",
+          "see the development workflow",
+          "codex cli: lightning app",
+          "claude code: internal react app"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/forcedotcom/sf-skills/main/docs/media/development-demos/claude-salesforce-development-2.5.0.gif",
+        "thumbUrl": "https://raw.githubusercontent.com/forcedotcom/sf-skills/main/docs/media/development-demos/claude-salesforce-development-2.5.0.gif",
+        "alt": "Claude Code building and deploying a Salesforce Lightning app",
+        "sourceUrl": "https://raw.githubusercontent.com/forcedotcom/sf-skills/main/docs/media/development-demos/claude-salesforce-development-2.5.0.gif",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 4,
+        "categoryRank": 4,
+        "score": 92.4
+      }
+    },
+    {
+      "id": "nousresearch-hermes-agent",
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "avatarUrl": "https://github.com/NousResearch.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 5,
+        "starsGained": 376
+      },
+      "metadata": {
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "topics": [],
+        "stars": 270137,
+        "forks": 61685,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Hermes Agent ☤",
+        "summary": "Hermes Agent ☤ Hermes Agent | Hermes Desktop The self-improving AI agent built by https://nousresearch.com. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — https://portal.nousresearch.com, OpenRouter, OpenAI, your own endpoint, and https://hermes-agent.nousresearch.com/docs/integrations/p",
+        "headings": [
+          "Hermes Agent ☤",
+          "Quick Install",
+          "Linux, macOS, WSL2",
+          "Windows (native, PowerShell)",
+          "Troubleshooting",
+          "Install GitHub CLI if needed",
+          "Login to GitHub",
+          "Run verification"
+        ],
+        "commands": [],
+        "keywords": [
+          "agent",
+          "hermes agent ☤",
+          "quick install",
+          "linux, macos, wsl2",
+          "windows (native, powershell)"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/NousResearch/hermes-agent",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/NousResearch/hermes-agent",
+        "alt": "NousResearch/hermes-agent",
+        "sourceUrl": "https://github.com/NousResearch/hermes-agent",
+        "promptHash": "sha256:cf2cce4a9ff3"
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 5,
+        "categoryRank": 5,
+        "score": 110
+      }
+    },
+    {
+      "id": "hindsightai-hindsight",
+      "owner": "hindsightai",
+      "name": "hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "avatarUrl": "https://github.com/hindsightai.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 6,
+        "starsGained": 2236
+      },
+      "metadata": {
+        "description": "Hindsight: Agent Memory That Learns",
+        "language": "Python",
+        "topics": [],
+        "stars": 69565,
+        "forks": 8423,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/hindsightai/hindsight/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Retain: Store information",
+        "summary": "Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember. It eliminates the shortcomings of alternative techniques such as RAG and knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 https://hindsight.ai/blog/vectorize-is-now-hindsight-ai: the company behind Hindsight now goes by its name, at https://hindsight.ai. The project stays MIT licensed, now at https://github.com/hindsightai. https://hindsight.ai/blog/vectorize-is-now-hindsight-ai",
+        "headings": [
+          "What is Hindsight?",
+          "Memory Performance & Accuracy",
+          "Quick Start",
+          "1. Start a server",
+          "2. Connect a client",
+          "Retain: Store information",
+          "Recall: Search memories",
+          "Reflect: Generate disposition-aware response"
+        ],
+        "commands": [
+          "pip install hindsight-api",
+          "pip install hindsight-client -U                                  # Python",
+          "npm install @vectorize-io/hindsight-client                        # Node.js / TypeScript",
+          "pip install hindsight-all -U",
+          "pip install hindsight-litellm"
+        ],
+        "keywords": [
+          "agent",
+          "what is hindsight?",
+          "memory performance & accuracy",
+          "quick start",
+          "1. start a server"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/hindsight-docs/static/img/hindsight-benchmarks.png",
+        "thumbUrl": "https://raw.githubusercontent.com/hindsightai/hindsight/main/hindsight-docs/static/img/hindsight-benchmarks.png",
+        "alt": "Overview",
+        "sourceUrl": "https://raw.githubusercontent.com/hindsightai/hindsight/main/hindsight-docs/static/img/hindsight-benchmarks.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 6,
+        "categoryRank": 6,
+        "score": 108
+      }
+    },
+    {
+      "id": "xiaomingx-ai-money-maker-handbook",
+      "owner": "XiaomingX",
+      "name": "ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "avatarUrl": "https://github.com/XiaomingX.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 7,
+        "starsGained": 1193
+      },
+      "metadata": {
+        "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+        "language": "CSS",
+        "topics": [],
+        "stars": 10861,
+        "forks": 987,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "CSS"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/XiaomingX/ai-money-maker-handbook/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "兼职赚钱方案博物馆",
+        "summary": "贡献方式 欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。 贡献方法 欢迎投稿，推荐或自荐文章/软件/资源，请https://github.com/XiaomingX/ai-money-maker-handbook/issues/new 。 AI副业赚钱资讯合集 这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。 如何开始副业最稳妥 四条建议 做内容搞流量：通过搞流量找到需要产品的用户，与别人合作促成交易。 卖铲子而非挖金子：挖金子风险大，卖工具更容易。 不想花钱就花时间：通过时间不断试错找到赚钱的方法。 做资产而不是卖时间：积累可以持续收益的资产，而不是一次性卖时间。 一条策略 自媒体流量是当下用AI做副业的最亲民路径。 常用资源清单 🌍 https://github.com/XiaomingX/indie-hacker-tools-plus 🤖 https://github.com/XiaomingX/ai-money-maker-handbook 🛠️ https://github.com/XiaomingX/build-your-own-xxx 📋 https://github.com/XiaomingX/1000-chinese-independent-developer-plus",
+        "headings": [
+          "兼职赚钱方案博物馆",
+          "贡献方式",
+          "贡献方法",
+          "AI副业赚钱资讯合集",
+          "如何开始副业最稳妥",
+          "四条建议",
+          "一条策略",
+          "常用资源清单"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "兼职赚钱方案博物馆",
+          "贡献方式",
+          "贡献方法",
+          "ai副业赚钱资讯合集"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/XiaomingX/ai-money-maker-handbook",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/XiaomingX/ai-money-maker-handbook",
+        "alt": "XiaomingX/ai-money-maker-handbook",
+        "sourceUrl": "https://github.com/XiaomingX/ai-money-maker-handbook",
+        "promptHash": "sha256:1692ffc5cf13"
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 7,
+        "categoryRank": 7,
+        "score": 106
+      }
+    },
+    {
+      "id": "zed-industries-gpui",
+      "owner": "zed-industries",
+      "name": "gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "avatarUrl": "https://github.com/zed-industries.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 8,
+        "starsGained": 918
+      },
+      "metadata": {
+        "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "language": "Rust",
+        "topics": [],
+        "stars": 4411,
+        "forks": 133,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Rust"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/zed-industries/gpui/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "GPUI",
+        "summary": "GPUI is a GPU-accelerated UI framework for Rust from the creators of https://zed.dev and https://delta.dev. It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly with experimental iOS support, and is free and open source under Apache-2.0. GPUI is pre-1.0 and evolves actively alongside Zed and Delta, so releases can include breaking API changes. Rust version: GPUI makes no guarantees about a minimum supported Rust version MSRV and tracks the latest stable release rustup update stable. Fast: Draws directly on each platform's graphics API Metal, DirectX 11, wgpu, WebAssembly at 120fps. Familiar layout & styling: Flexbox layout alongside spacing, colors, borders, and hove",
+        "headings": [
+          "GPUI",
+          "What is GPUI?",
+          "Pre-1.0 Status",
+          "Design Goals",
+          "Docs",
+          "Optional Dependency Patches",
+          "Linux: limits idle callbacks to about 10 ms per event-loop dispatch, so a flood",
+          "of them can't starve input and display events. Not in any calloop release."
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "gpui",
+          "what is gpui?",
+          "pre-1.0 status",
+          "design goals"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/zed-industries/gpui",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/zed-industries/gpui",
+        "alt": "zed-industries/gpui",
+        "sourceUrl": "https://github.com/zed-industries/gpui",
+        "promptHash": "sha256:ccd6cb875e07"
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 8,
+        "categoryRank": 8,
+        "score": 104
+      }
+    },
+    {
+      "id": "koala73-worldmonitor",
+      "owner": "koala73",
+      "name": "worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "avatarUrl": "https://github.com/koala73.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 9,
+        "starsGained": 357
+      },
+      "metadata": {
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 92188,
+        "forks": 14450,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/koala73/worldmonitor/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "World Monitor",
+        "summary": "README.zh-CN.md | README.ja-JP.md | README.ru.md Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wordmark identify the official site at https://www.worldmonitor.app, so please don't present a fork as the official site. Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing | Surface | Get it | Docs | | Web app | https://www.worldmonitor.app and the tech, finance, commodity, happy and energy variants | https://www.worldmonitor.app/docs/getting-started | | Desktop app Tauri | Windows, macOS and Linux downloads above | https://www.worldmon",
+        "headings": [
+          "World Monitor",
+          "Ways to Use It",
+          "What It Does",
+          "Support Status",
+          "Quick Start",
+          "Tech Stack",
+          "Programmatic Access",
+          "Flight Data"
+        ],
+        "commands": [
+          "pip install worldmonitor-sdk\"></a>&nbsp;",
+          "npm install -g worldmonitor",
+          "pip install worldmonitor-sdk",
+          "npm install worldmonitor",
+          "npm install\nnpm run dev",
+          "npm install -g worldmonitor     # or install the"
+        ],
+        "keywords": [
+          "mcp",
+          "world monitor",
+          "ways to use it",
+          "what it does",
+          "support status"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://skills.sh/b/koala73/worldmonitor",
+        "thumbUrl": "https://skills.sh/b/koala73/worldmonitor",
+        "alt": "skills.sh",
+        "sourceUrl": "https://skills.sh/b/koala73/worldmonitor",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched mcp"
+        ],
+        "signals": [
+          "mcp"
+        ]
+      },
+      "rank": {
+        "globalRank": 9,
+        "categoryRank": 9,
+        "score": 102
+      }
+    },
+    {
+      "id": "minimax-ai-minimax-code",
+      "owner": "MiniMax-AI",
+      "name": "minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "avatarUrl": "https://github.com/MiniMax-AI.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 10,
+        "starsGained": 200
+      },
+      "metadata": {
+        "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 2931,
+        "forks": 371,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/MiniMax-AI/minimax-code/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Headless JSON streaming or schema-constrained output in CI",
+        "summary": "MiniMax Code Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript &amp; Python SDKs, ACP server, and the Bunny multi-workline coordinator. Download MCode · Install CLI · Technical Report · Capabilities · SDKs &amp; ACP · Bunny Preview · Documentation · Contributing English · 简体中文 MiniMax Code mcode, v0.8.5 pairs an interactive terminal coding agent with an in-process agentic runtime. Use it with a MiniMax account / Token Plan or bring your own API key across OpenAI, Anthropic, and Google Gemini protocols—from an interactive terminal, CI pipelines, Node.js and Python applications, or Agent Client Protocol ACP editors.",
+        "headings": [
+          "Technical Report",
+          "Core capabilities",
+          "Agentic harness & Programmatic Tool Calling (PTC)",
+          "Multi-agent execution, side questions & Bunny coordinator",
+          "Open model ecosystem, multimodal inputs & extensibility",
+          "Programmatic surfaces: CLI, SDKs, and ACP",
+          "Headless JSON streaming or schema-constrained output in CI",
+          "Automated review of uncommitted workspace changes"
+        ],
+        "commands": [
+          "npm install @minimax-ai/code-sdk</code>)</summary>",
+          "pip install minimax-code-sdk</code> or <code>uv add minimax-code-sdk</code>)</summary>",
+          "npm install -g @minimax-ai/code@latest --registry=https://registry.npmjs.org/ --ignore-scripts=false --include=optional --allow-scripts=@minimax-ai/code,better-sqlite3"
+        ],
+        "keywords": [
+          "ai",
+          "technical report",
+          "core capabilities",
+          "agentic harness & programmatic tool calling (ptc)",
+          "multi-agent execution, side questions & bunny coordinator"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/MiniMax-AI/minimax-code/main/docs/assets/technical-report-overview.png",
+        "thumbUrl": "https://raw.githubusercontent.com/MiniMax-AI/minimax-code/main/docs/assets/technical-report-overview.png",
+        "alt": "Whole-system efficiency in MiniMax Code: three-layer agent efficiency and eight-harness Pareto frontier on 230 tasks",
+        "sourceUrl": "https://raw.githubusercontent.com/MiniMax-AI/minimax-code/main/docs/assets/technical-report-overview.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 10,
+        "categoryRank": 10,
+        "score": 100
+      }
+    },
+    {
+      "id": "elastic-elasticsearch",
+      "owner": "elastic",
+      "name": "elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "avatarUrl": "https://github.com/elastic.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 11,
+        "starsGained": 233
+      },
+      "metadata": {
+        "description": "Free and Open Source, Distributed, RESTful Search Engine",
+        "language": "Java",
+        "topics": [],
+        "stars": 79395,
+        "forks": 26206,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Java"
+        ]
+      },
+      "readmeRef": {
+        "status": "missing",
+        "path": null,
+        "sha": null,
+        "rawUrl": null
+      },
+      "readmeSignals": {
+        "title": "elasticsearch",
+        "summary": "Free and Open Source, Distributed, RESTful Search Engine",
+        "headings": [],
+        "commands": [],
+        "keywords": [],
+        "score": 40
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/elastic/elasticsearch",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/elastic/elasticsearch",
+        "alt": "elastic/elasticsearch",
+        "sourceUrl": "https://github.com/elastic/elasticsearch",
+        "promptHash": "sha256:cc9c2fcb98fa"
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 11,
+        "categoryRank": 11,
+        "score": 98
+      }
+    },
+    {
+      "id": "purpledoubled-locally-uncensored",
+      "owner": "PurpleDoubleD",
+      "name": "locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "avatarUrl": "https://github.com/PurpleDoubleD.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 12,
+        "starsGained": 1094
+      },
+      "metadata": {
+        "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 7160,
+        "forks": 1025,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/README.md"
+      },
+      "readmeSignals": {
+        "title": "Locally Uncensored",
+        "summary": "The all-in-one local AI studio for your desktop. Chat, images, video and a coding agent in one app. Install it, pick a model, go. Free and open source. In local mode everything runs on your own machine. No Docker, no terminal, no config files. The platforms are listed under download. download · three-steps · what-is-in-the-box · how-it-compares · models-that-run-well · faq | Chat that draws your images | Images and video in the same window | | The coding agent shows the diff first | Agent mode does the legwork | What it is: one desktop app for AI on your own machine: chat, a coding agent, images and video. Free and open source AGPL-3.0, no account needed for local use. Who it is for: anyone ",
+        "headings": [
+          "Locally Uncensored",
+          "In short",
+          "Download",
+          "Mobile app (Android, iPhone)",
+          "Three steps",
+          "What is in the box",
+          "Optional: LU Labs Cloud",
+          "How it compares"
+        ],
+        "commands": [
+          "npm install\nnpm run dev          # browser dev mode"
+        ],
+        "keywords": [
+          "ai",
+          "agent",
+          "locally uncensored",
+          "in short",
+          "download",
+          "mobile app (android, iphone)"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/screenshots/chat_generate_dark.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/screenshots/chat_generate_dark.webp",
+        "alt": "Chat",
+        "sourceUrl": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/screenshots/chat_generate_dark.webp",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 12,
+        "categoryRank": 12,
+        "score": 96
+      }
+    }
+  ],
+  "views": [
+    {
+      "id": "ai",
+      "type": "category",
+      "label": "AI",
+      "categoryId": "ai",
+      "repoIds": [
+        "langbot-app-langbot",
+        "magnitudedev-magnitude",
+        "mksglu-context-mode",
+        "nousresearch-hermes-agent",
+        "hindsightai-hindsight",
+        "xiaomingx-ai-money-maker-handbook",
+        "zed-industries-gpui",
+        "koala73-worldmonitor",
+        "minimax-ai-minimax-code",
+        "purpledoubled-locally-uncensored",
+        "forcedotcom-sf-skills"
+      ],
+      "sort": "score"
+    },
+    {
+      "id": "unclassified",
+      "type": "review",
+      "label": "Needs Review",
+      "categoryId": "unclassified",
+      "repoIds": [
+        "elastic-elasticsearch"
+      ],
+      "sort": "score"
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "candidateCount": 12,
+    "enrichedRepoCount": 11,
+    "unclassifiedRepoCount": 1,
+    "warnings": [
+      "8 repos used README images, 0 used Agnes images, 4 fell back to repository Open Graph covers"
+    ]
+  }
+}
