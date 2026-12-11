@@ -2,1388 +2,1358 @@
   "schemaVersion": "daily-tech-radar.v1",
   "source": "producthunt",
   "locale": "zh-CN",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "sourceTimezone": "Asia/Shanghai",
-  "generatedAt": "2026-12-10T20:18:37.675Z",
+  "generatedAt": "2026-12-11T20:19:34.639Z",
   "items": [
     {
       "rank": 1,
-      "id": "1305582",
-      "name": "Kilo Desktop",
-      "tagline": "Run coding agents side by side in one window",
-      "description": "The agent behind 10T+ tokens a month, now a desktop app for code and data. 500+ models at provider rates, or one running on your laptop. Plus, native access to Anaconda's 19,000 vetted packages and model catalog.",
+      "id": "1338612",
+      "name": "Altertable.ai",
+      "tagline": "The agentic platform that puts your company data to work",
+      "description": "Altertable is an AI-native data platform built on DuckDB for agents, apps, and humans. Ingest records and files through SQL, APIs, or existing pipelines. Capture product events with SDKs, and send logs, traces, and metrics through OpenTelemetry. Federate queries across your databases, warehouses, and S3 buckets, leaving the data where it lives. Join ingested and external data with the same SQL engine. Add metrics, semantic models, and docs as shared context for agents and humans.",
       "keywords": [
-        "Run",
-        "coding",
-        "agents",
-        "side"
+        "The",
+        "agentic",
+        "platform",
+        "that"
       ],
       "metrics": {
-        "votes": 319,
-        "comments": 59
+        "votes": 285,
+        "comments": 77
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/CSKUZKRD7DA4VC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/KW7LJOPS65CTLO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/altertable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/7466b864-4496-4946-bad4-02b59a64a39d.jpeg?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/7466b864-4496-4946-bad4-02b59a64a39d.jpeg?auto=format",
+        "icon": "https://ph-files.imgix.net/2b80dae2-e86d-42d2-b3d4-3c1207edf4e1.jpeg?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/2b80dae2-e86d-42d2-b3d4-3c1207edf4e1.jpeg?auto=format",
         "media": [
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/e8276d4d-a863-49f7-ab1a-411002b64374/2ac43c389dcc98cb645b2106bbff64d7587b96413ea2afe38f444f038f62855c.png?auto=format",
+            "url": "https://ph-files.imgix.net/ddbd6c94-a467-4b4a-a700-521ac7c22841.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/831f6477-4b81-4553-ab21-2e8ed978f38e/a262908e85099c3ed1663fcd1c239524bea4e12ad6d3a75385382cabb73b3614.png?auto=format",
+            "url": "https://ph-files.imgix.net/192471c9-d61f-41c5-858f-668279d7cf37.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/e0aa06a9-130c-4d83-981e-73f53395f01c/c8829a6893247331d9399bfece6b07dc3b13bb3a4b45d35af66d666f424d764d.png?auto=format",
+            "url": "https://ph-files.imgix.net/60f0986b-cfcb-4cbe-b848-6c24597b4c8b.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/2528cf2a-4bef-4fb7-b379-76de855b3e29/485303d6c8fca2573bc907e749415b25c000b77bf091e79a5869442bb9808ad2.png?auto=format",
+            "url": "https://ph-files.imgix.net/6ef81c39-da15-4a5d-aa8e-f231baf4a612.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/e539ad58-8ee5-4434-bd4e-03b861b09654/b08700bcaf148b35bc04cdf10d5b7dc145810298eca8e67ef44e3bce289331e7.png?auto=format",
+            "url": "https://ph-files.imgix.net/3b11af0c-8e99-4a54-a3cb-aeed93f11e28.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/5032eb5e-1784-4910-a187-0a4c8eeb1f32/20b25a4f32b947533ac1699bc35f25bdfeb74e10ee6cc7f6bd462aa5b003f219.png?auto=format",
+            "url": "https://ph-files.imgix.net/129cf04e-e8d6-481c-b8c1-d12baf6dec45.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/06ccb3f5-6a98-46ce-bab9-a9aeafa274b8/861a5bf104df648b3c48aff1b7a64bf2ae3f1b7c835b3dc4eac73663ff4870bd.png?auto=format",
+            "url": "https://ph-files.imgix.net/c6936b11-5a39-4765-a546-02630f6a7e57.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/14baddac-94b0-4f43-bcae-35b3c53a6cff.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "video",
-            "url": "https://ph-files.imgix.net/b9303ae9-294b-4b0b-8826-0a614d90b256.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/35ea62d6-ea49-4635-99ef-1d290a351c06.jpeg?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "kilo-desktop",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "altertable-ai",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 2,
-      "id": "1351243",
-      "name": "Bond",
-      "tagline": "The AI manager for your work",
-      "description": "Never worry about forgetting something at work again. Bond automatically turns your emails, Slack messages, and meeting notes into one prioritized to-do list that updates itself throughout the day. From preparing you for meetings to drafting follow-ups and delegating tasks to AI agents or team members, Bond takes the mental load of managing work off your plate.",
+      "id": "1355028",
+      "name": "Claude Duet",
+      "tagline": "Proactive AI agent for work",
+      "description": "Make room for your best work with Claude Duet. It's a proactive agent that comes to you first. Throughout the day, it checks connected tools like your email and calendar and picks up tasks before you ask. It has its own computer in the cloud, so it can keep working while you're away. Now out of research preview and available as a standalone app in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.",
       "keywords": [
-        "The",
+        "Proactive",
         "AI",
-        "manager",
+        "agent",
         "for"
       ],
       "metrics": {
-        "votes": 275,
-        "comments": 24
+        "votes": 257,
+        "comments": 15
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/7YMQ3OX44BLXCB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/VCVVGHYYKJ5L4S?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/9549c2a7-a9ae-4f01-aca2-0d295601434b.png?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/9549c2a7-a9ae-4f01-aca2-0d295601434b.png?auto=format",
+        "icon": "https://ph-files.imgix.net/f50920dc-bf34-4cde-af8c-b5d5eed8eca8.png?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/f50920dc-bf34-4cde-af8c-b5d5eed8eca8.png?auto=format",
         "media": [
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/4dcdf059-c009-40b1-97f6-8b6bab55af54.png?auto=format",
+            "url": "https://ph-files.imgix.net/616f69a5-486c-475d-9330-ef7bbf0ed29c.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/9352c9f8-92aa-45d3-8674-0364c8fb77df.png?auto=format",
+            "url": "https://ph-files.imgix.net/90f8b8d7-35fc-44b2-b623-a9eab3eb23e4.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/e6a6b07d-4054-4dd7-9758-52a47c956b4c.png?auto=format",
+            "url": "https://ph-files.imgix.net/2650e740-2c4e-4ce2-82c3-9613f47c1582.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/562a4457-bf3d-46a0-98ef-12ed11e73ea3.png?auto=format",
+            "url": "https://ph-files.imgix.net/919e445c-cfd7-45fb-a0af-59065dac58f7.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/48fc4098-e21b-41c0-8749-f820439cbbbf.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/b6f989b1-f208-4390-a310-63cb4399bf5a.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/4446ef57-61fc-442a-b20c-9b4f7ddfca49.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/fe58d182-8eb1-410b-9fb8-e35b6e81040c.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/266578f4-347e-4976-8ea7-f79412adb60c.png?auto=format",
+            "url": "https://ph-files.imgix.net/978d00ee-ed78-424e-86c0-774e6b5386f0.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "video",
-            "url": "https://ph-files.imgix.net/2c71fc7c-4ab2-4dda-96be-bca7faeb97b9.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/fafafa5f-f313-4772-a6f5-66304ef7463b.jpeg?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "bond-721",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "claude-duet-3",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 3,
-      "id": "1353406",
-      "name": "AI Search Console by Writesonic",
-      "tagline": "Search Console for ChatGPT: from mention to conversion",
-      "description": "Visibility is nice. Conversions pay the bills. AI Search Console puts your ChatGPT mentions and clicks from Business Hub next to your Writesonic AI visibility, then follows them to GA4 visits and conversions. One funnel, on every Writesonic plan.",
+      "id": "1353274",
+      "name": "Nico",
+      "tagline": "AI desktop buddy. Share your screen, talk about anything.",
+      "description": "Nico is your AI desktop buddy on Mac. Share your screen, talk about anything. She sees what you're working on, points things out, and is always up for a chat. Hold a key and ask, circle what you mean, or drop a file on her. No copy-pasting, no explaining, no prompts to write.",
       "keywords": [
-        "Search",
-        "Console",
-        "for",
-        "ChatGPT:"
+        "AI",
+        "desktop",
+        "buddy.",
+        "Share"
       ],
       "metrics": {
-        "votes": 178,
-        "comments": 39
+        "votes": 219,
+        "comments": 36
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/PDVM74DG3FRKBD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/writesonic-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/63KX5EEVCLFJSL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/nico-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/launch-image-uploads/162de898-53e7-4e27-b436-3842fe7c3c50/dbe43130bba97c099eed0157cbd2d45ba63c29201f5b7d97158b661ac61dc966.png?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/162de898-53e7-4e27-b436-3842fe7c3c50/dbe43130bba97c099eed0157cbd2d45ba63c29201f5b7d97158b661ac61dc966.png?auto=format",
+        "icon": "https://ph-files.imgix.net/4e47864c-c21b-4011-9105-d27bf0435362.png?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/4e47864c-c21b-4011-9105-d27bf0435362.png?auto=format",
         "media": [
           {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/21ef8836-81c2-4533-b120-62799ab600cd/962019dc34147ac1dba619fc8f578c10ca9753b962fd9cbccf63601958fe6076.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/0914eae0-58ef-4f1b-9ac0-affe5953322f/3dd0805719af08d8d146bff4042e400764de4a6e3242ce3c2f3b239ff4314a31.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/9e301821-12b9-47dd-9b51-ab7f19edfe04/2bde20874512b9784cecb0670a321ff75e6ccce91e13827f08791d6e4ecc4bd1.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/1b44487f-c532-4806-818e-a7f40c83138c/255eef4c34c8061fcb6a8116424e354495b52f4f9b6d3dbdadc236f696106fce.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/876dfdf7-9595-4e21-82f7-64990f63a250/3f932ab4fb3efcd9ba48dd9884bba3b1899cbde4b9d56c00df58d5a28ac177af.png?auto=format",
-            "videoUrl": null
-          },
-          {
             "type": "video",
-            "url": "https://ph-files.imgix.net/mcp-draft-media/73e62201-cbc9-4a88-8f88-ff35c3c08078.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/6bf421b4-7635-45d0-9bcc-2f19735fdd60.jpeg?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/fc07cb09-0d64-4240-84a2-023376908d50.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/1ac23cb8-d4f1-45d4-b033-4794033d8e18.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/5cdef8a2-d50c-4f9b-beb7-f1823bff6c4c.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/347daba7-7cd4-4467-b1ae-3262d9a660af.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/094011fc-ecb6-4594-816f-527df60d76d3.png?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "ai-search-console-by-writesonic",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "nico-2",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 4,
-      "id": "1352597",
-      "name": "Ideogram 4.6 Dev",
-      "tagline": "Open-weights image editing model you can run on 24 GB",
-      "description": "Ideogram 4.6 Dev is an open-weights, 9.3B-parameter image editing model. Describe a change in one sentence and it edits the image while keeping the rest as it was. It also generates images from text at up to 4096 x 4096. Quantized fp8 and nf4 versions fit on a 24 GB GPU. Free to run yourself if annual revenue is under US$1 million; hosted or API services need a separate agreement.",
+      "id": "1352871",
+      "name": "Claude Explore",
+      "tagline": "Find, remix, and share what people make with Claude",
+      "description": "Explore is a new home for artifacts: the dashboards, calculators, trackers and mini-apps people build just by describing them to Claude. Browse what coworkers have shared on your company's page, or a hand-picked public gallery from Anthropic staff and invited creators. Found something close to what you need? Hit \"Make your own\" for a private copy, then tell Claude what to change. No code required. In beta on web and desktop.",
       "keywords": [
-        "Open-weights",
-        "image",
-        "editing",
-        "model"
+        "Find,",
+        "remix,",
+        "and",
+        "share"
       ],
       "metrics": {
-        "votes": 146,
-        "comments": 2
+        "votes": 156,
+        "comments": 3
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/ZJKZZBYMP3DGOS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/ideogram?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/PQ45YCZZK4BK3E?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/claude-explore?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/f9f4ccaa-df30-4c59-bf35-ba1332176dd5.png?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/f9f4ccaa-df30-4c59-bf35-ba1332176dd5.png?auto=format",
+        "icon": "https://ph-files.imgix.net/1c667d75-78a8-4ed8-81a0-7a340df7f069.png?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/1c667d75-78a8-4ed8-81a0-7a340df7f069.png?auto=format",
         "media": [
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/4eb78eb8-e32e-47f5-b49f-aaf0ef817b42.png?auto=format",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/7aaabd96-e3a1-4d19-bac5-04a7f0733e6c/e83611ef18641eec07d415ebaa7f09095e0d60d7d59435a21e7d3b00b954cdcb.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/1c8c0dc9-037f-47dc-aba8-f30e7ca873d0/8a6fb6db08c43efc62d6152472f24dcf8feee5dce28678c7ebdf38282b652116.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/05d14648-c0d1-4d2a-a1bb-4650fa1c316c/4dd0d812f853fdd84b16768fdf57523866583751c32f23eeee9ee7cf52389879.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "video",
-            "url": "https://ph-files.imgix.net/974d8051-490b-4a54-b10b-84cf2d9ce755.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/5cbe4d79-93a5-41d0-96fd-a56a8feb3a78.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/28732fc0-617b-4528-9257-0d33f768b4ff.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/e0a6af40-3614-41d0-b7fd-7c6afec9d4c0.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/628659a9-0771-4d69-a6c1-b3eebafc4bd1.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/4d6ddeab-4137-4b61-aeb2-15a733b58846.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/b453a149-8f97-4553-8660-95cfc9e041d1.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/2d931946-4d25-4316-8348-9183f375c79d.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/2161fd58-ee56-443d-93a1-93f28537de84.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/mcp-draft-media/a027ee50-dc22-4c21-ab5b-e92566e0da9f.jpeg?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "ideogram-4-6-dev",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "claude-explore",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 5,
-      "id": "1352678",
-      "name": "Tavus PAL Portal",
-      "tagline": "In-person AI kiosk that talks, listens and takes orders",
-      "description": "PAL Portal is an in-person AI kiosk from Tavus. A customizable AI character appears on a 30-inch transparent touchscreen and talks with guests in 42+ languages, answering questions from your products and policies, taking orders, and checking people in. Directional microphones and a depth camera help it follow who is speaking. It works with any point of sale. No pricing is published, and Tavus quotes after a call.",
+      "id": "1354133",
+      "name": "Qwen-SVG",
+      "tagline": "Unified Vision, Language & Audio Generation Through Code",
+      "description": "Qwen-SVG unifies image, video, and audio generation through readable, editable, and executable code for more controllable multimodal creation.",
       "keywords": [
-        "In-person",
-        "AI",
-        "kiosk",
-        "that"
+        "Unified",
+        "Vision,",
+        "Language",
+        "&"
       ],
       "metrics": {
-        "votes": 127,
-        "comments": 5
+        "votes": 119,
+        "comments": 2
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/TQLWXKRD6ISJLJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/tavus?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/2I7IKGBBIZTGMH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/qwen4-max-preview?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/c2bb18a4-f587-45b8-b785-84a113beeb3f.png?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/c2bb18a4-f587-45b8-b785-84a113beeb3f.png?auto=format",
+        "icon": "https://ph-files.imgix.net/25a326e0-5e48-4dba-99db-2701372a5233.vnd.microsoft.icon?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/25a326e0-5e48-4dba-99db-2701372a5233.vnd.microsoft.icon?auto=format",
         "media": [
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/865be444-7037-4552-83d5-8e2a2981f268.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/3515c5df-cbd3-438b-91c1-2b2f8226eed0.jpeg?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/b8489f3b-da14-4bb7-aed9-1a0de50986bb.png?auto=format",
+            "url": "https://ph-files.imgix.net/b1346717-46db-44ab-b5e1-1f9fbda120b6.jpeg?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/f53ca60d-1d7b-4afb-b29d-9040bf0b9b5c.png?auto=format",
+            "url": "https://ph-files.imgix.net/469c5410-23a0-4cdb-a7fe-f38baedb87d7.jpeg?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/ea05a4f8-dfe7-488c-83af-58029eada71a.png?auto=format",
+            "url": "https://ph-files.imgix.net/8cab5d9a-8e67-4cfa-98a5-7a2bd4506856.jpeg?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/8077c482-4070-4302-b75f-28b6c28cd8a1.png?auto=format",
+            "url": "https://ph-files.imgix.net/8d84b12d-ae1e-4cd3-944a-013b7aa4ca5f.jpeg?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/d6d3e5b2-7894-4479-af71-9ab9ae74c736.jpeg?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/daa40130-3f85-47ad-b5d7-33eb04eecdbb.jpeg?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/b93bf29a-3cd2-4e0d-82e7-d2cd76fa9086.jpeg?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/1cf76e82-8680-4611-b078-0f79a9798062.jpeg?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/830820e8-5c9c-4e39-8ed9-a18ff5c52f1e.jpeg?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "tavus-pal-portal",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "qwen-svg-2",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 6,
-      "id": "1352551",
-      "name": "Encore",
-      "tagline": "Let your agent ship to production in your own cloud",
-      "description": "For teams shipping to AWS and GCP that want to move fast without losing control. Encore lets your coding agent add infrastructure in code, test it on real infrastructure locally, and deploy it to your own cloud, with no Terraform to write.",
+      "id": "1347295",
+      "name": "Hronika",
+      "tagline": "Version control for AI agents",
+      "description": "Hronika saves every inference and tool call as a checkpoint. If your agent’s context gets messy or too long, you can step back to an earlier checkpoint.",
       "keywords": [
-        "Let",
-        "your",
-        "agent",
-        "ship"
+        "Version",
+        "control",
+        "for",
+        "AI"
       ],
       "metrics": {
-        "votes": 118,
-        "comments": 9
+        "votes": 109,
+        "comments": 20
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/3UUKJWTJ2WHWDM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/encore-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/R7S5QPOTD6Y67T?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/hronika?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/b9d15816-850c-440e-a223-6038a6508711.png?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/b9d15816-850c-440e-a223-6038a6508711.png?auto=format",
+        "icon": "https://ph-files.imgix.net/d69656b2-287f-4d81-b357-cab939ac1f74.png?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/d69656b2-287f-4d81-b357-cab939ac1f74.png?auto=format",
         "media": [
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/4681644b-fa8e-4dd0-a3c0-d1a08fbb5cde.png?auto=format",
+            "url": "https://ph-files.imgix.net/89fae719-563d-498d-be82-c68091b049c3.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/b9dd8648-d658-4914-a0b7-7bf9c36545c3.png?auto=format",
+            "url": "https://ph-files.imgix.net/5f7db5c4-7d3b-47f7-8305-895759c68516.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/468b21b5-4ee4-4ceb-9263-74e46b9e8e46.png?auto=format",
+            "url": "https://ph-files.imgix.net/c0611a92-9ff1-4122-a1e7-d94bf49f05e7.jpeg?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/9563dbec-b892-48ab-a287-2841fea80dea.png?auto=format",
+            "url": "https://ph-files.imgix.net/4feed136-cc4d-4cff-8221-c5bab27ffdc8.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/377af059-8616-4eca-a990-4a34c066a84d.png?auto=format",
+            "url": "https://ph-files.imgix.net/585af780-8a10-4ba6-88e5-59ce7c49891f.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/486bbb87-d345-44a0-b5c3-bd21009837b7.png?auto=format",
+            "url": "https://ph-files.imgix.net/5d5135bf-dfad-4c84-a681-c81115bd78bf.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/c9f1f2b6-34a7-4ba0-a1fd-53df45de4af7.png?auto=format",
+            "url": "https://ph-files.imgix.net/1d3140e8-2333-415b-ab39-6532aaf39196.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/300a79a5-9da6-4e86-9e4a-d0fc47cf0c14.png?auto=format",
+            "url": "https://ph-files.imgix.net/cfdbd911-d451-4807-8c3a-045bc9aa2a4a.png?auto=format",
             "videoUrl": null
           },
           {
-            "type": "video",
-            "url": "https://ph-files.imgix.net/e56a207c-0802-4285-ab2a-9299ad2bc8e6.jpeg?auto=format",
+            "type": "image",
+            "url": "https://ph-files.imgix.net/757b77ae-e30f-40d0-bf89-4e446a8ab3d3.png?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "encore-ec071a84-72f5-4911-bb8a-55196bedabc7",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "hronika",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 7,
-      "id": "1350657",
-      "name": "Ink",
-      "tagline": "Remove AI slop from text while keeping facts and meaning.",
-      "description": "Your ideas deserve better than AI slop. Ink rewrites emails, posts and reports in clear, natural language, cutting filler and stock phrases while checking for missing names, numbers, dates, quotes, citations and links. Choose how much to change and review the edits. Use Ink on the web, iOS, ChatGPT or Claude.",
+      "id": "1338920",
+      "name": "Tacit Headphones",
+      "tagline": "Headphones that turn silently mouthed words into AI prompts",
+      "description": "Tacit makes over-ear headphones with Silent Speech: you mouth words without sound, and radio sensors in each earcup detect lip, tongue and jaw movement and turn it into text, an AI prompt or a command. They also have ANC, transparency mode, 38 mm drivers and Bluetooth 5.4. The Founder Edition is $499, with a $99 refundable deposit. Shipping is planned for fall 2027, to the continental U.S. only.",
       "keywords": [
-        "Remove",
-        "AI",
-        "slop",
-        "from"
+        "Headphones",
+        "that",
+        "turn",
+        "silently"
       ],
       "metrics": {
-        "votes": 113,
-        "comments": 18
+        "votes": 100,
+        "comments": 3
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/PWQJ43VJXJAZHI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/ink-9?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/R54MEV47CTM7DC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/tacit-headphones?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/launch-image-uploads/973d6244-e2b1-424a-a658-0de47345feee/146d360ab07f6075ad9159be5226111d0cdbc7ec4b0d2d3cd5b5e660be803e80.png?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/973d6244-e2b1-424a-a658-0de47345feee/146d360ab07f6075ad9159be5226111d0cdbc7ec4b0d2d3cd5b5e660be803e80.png?auto=format",
+        "icon": "https://ph-files.imgix.net/13fcdbe1-144b-40b9-bca8-c2e7aa6cd1de.jpeg?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/13fcdbe1-144b-40b9-bca8-c2e7aa6cd1de.jpeg?auto=format",
         "media": [
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/bf66a6a8-5137-4458-bd77-56966f4d47a8/b43f42d5dc1e5cf1b7a2d9cd05408df154f3ed86187a176d34e394de436e8077.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/f60030c3-a265-468a-aba8-ac151a2872e8.jpeg?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/4ede49e1-ff31-41e8-a52c-006a876ddebe/c9e451ac1d5f5e69f840b2d41d2a76a8248ce79ab8a65f2123bb2906cb831232.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/a30ea89d-6736-40ca-a0f3-ec60c14b087b.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/db80cef2-c943-4615-8a4c-49e6b00ccda9/e0f7bc81168ebc445622bdb1fce17bc4278daaba5caddf9d5fcc247b73a6aded.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/1cfdbe23-48bd-46e5-b56b-d893c8f116a6.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/455361d5-3746-4b3e-a43e-54162c98003f/bb6f4f15e486c539ff728c44cf550feefcca1fe9a4171dc06d5eed77c5e0c7f2.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/dddfdaec-747d-47e9-847a-93986d65e40b.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/ba36de86-c3c8-4828-95de-15850c57a955/eb2407768dcc1e4ad3870399343a64b31cccb33976b063b0ed1b1ac004f6dbee.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/11cb997f-2fe2-42c7-825d-289c76f39baf.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/12675975-c44b-4fc9-8b1a-4705ce52280a/a069de69f7ea6437c61f5523fe8ae36cecf1ed0cded1c993abc7267a4e14573a.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/0426af72-d8df-48f7-a8cb-0fbe104d84a7.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/979800b9-7dab-425f-ad27-f427b7aaabc9/26f1c8d570df600f49ab4ed82422bbc05a0dd4fd7812df8fb22b74ac2a0a6a94.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/7c4b9fe2-5f82-4f07-bfda-51de65e68ab0.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/f33ce270-6772-4409-956e-1d889ea2361d/00ff6497fd1d4b98cfc048f17c97e8978cde80dbfd9ee86d8e0ccc8259cc1e30.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/576d8958-99d3-4f76-aa70-702024125e1e.webp?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/c29bd2bd-e90e-4041-8f03-5550c54acc35.webp?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/b8798bfb-cf1c-4d8d-a068-8463ff3b2836.webp?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "video",
+            "url": "https://ph-files.imgix.net/225b564b-b232-4c23-9002-83912fc475f8.jpeg?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "ink-12",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "tacit-headphones",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 8,
-      "id": "1313526",
-      "name": "Smooth AI",
-      "tagline": "Real-time AI for global professionals",
-      "description": "Smooth AI instantly supercharges how global professionals communicate in meetings. Trusted by 20,000+ professionals across 100+ companies, including Meta, Amazon, Netflix, and MongoDB. Get up to 200 free minutes. No credit card required.",
+      "id": "1354719",
+      "name": "Exa 3.1",
+      "tagline": "Faster search for AI agents, with a bigger structured index",
+      "description": "Exa 3.1 upgrades Exa's search API for AI agents with a new embedding model, lower latency and more token-efficient highlights. Per Exa, Exa Lite median latency drops from 408 to 134 ms and Exa Auto from 1,378 to 843 ms. Its structured index now holds over 13.9 billion entities, including SEC filings and economic indicators. Available today through the API at no extra cost, with no code changes.",
       "keywords": [
-        "Real-time",
-        "AI",
+        "Faster",
+        "search",
         "for",
-        "global"
+        "AI"
       ],
       "metrics": {
-        "votes": 103,
-        "comments": 14
+        "votes": 97,
+        "comments": 5
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/WMUPSA3T7M3Z5S?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/smooth-ai-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/DKB7QOFKHQSU7X?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/exa-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/880d7b3d-1b61-4eeb-a03a-c64e06299f2f.png?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/880d7b3d-1b61-4eeb-a03a-c64e06299f2f.png?auto=format",
+        "icon": "https://ph-files.imgix.net/1317b6f2-4db6-40ea-ba5b-8ed288ec4b11.jpeg?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/1317b6f2-4db6-40ea-ba5b-8ed288ec4b11.jpeg?auto=format",
         "media": [
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/8771e4de-08c9-4ee6-8de5-1ea3222eb438/991516bf049b8acbfeb3d53dae59496698a8c63c4a8086fe4e1736c923c931ef.png?auto=format",
+            "url": "https://ph-files.imgix.net/b5dc58bd-d948-4811-826f-90bf4401a876.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/8731771f-e66f-426f-9bc6-5c319a7e59a1/a49b8bf574ca5fd353b9a3efe97d88a58788a931c96cfbb1c0642f918192d419.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/7afc9443-0a14-42e4-851c-3cb5ab709879/e4577fa642fc940226e91de6d188fa651777b6dcce3f80d0e6be82094f418cae.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/dd36c050-aafa-46ce-83b0-cd5dfae9b51c/b3cb417f6bf557ec882a99574b7a39c72c7c2c0d85e1652e31ecb4a59a5aee1e.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/686787f8-60b2-418f-b88a-accbbd439db9/1126cde9b1da3a30201aa57815c9ce5f0b604a4a70095db501bd3b36d25f267f.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/fd2eacb5-1461-41f2-bb80-7854da4284d8/72a7d78fa5beec5ef5909727117a8f2dbd7f22535375c862ab086238764b92cd.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "video",
-            "url": "https://ph-files.imgix.net/b100f541-58ab-4f84-b756-2926f20474e8.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/ecc3d387-2a70-4487-97fa-e494c5b44b8b.png?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "smooth-ai-2",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "exa-3-1",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 9,
-      "id": "1351803",
-      "name": "MiniMax Code",
-      "tagline": "Coding harness and desktop agent built for token efficiency",
-      "description": "MiniMax Code pairs an MIT-licensed terminal harness (CLI, SDKs, ACP) with a desktop and mobile workspace. Use a MiniMax plan or your own OpenAI, Anthropic, or Gemini keys to run coding, browser, and media tasks while cutting token overhead.",
+      "id": "1354505",
+      "name": "Texthyper",
+      "tagline": "Open source read-it-later app built around highlights",
+      "description": "A free, open source Instapaper alternative. Save articles from anywhere, read without clutter, and highlight what matters. Every article is archived in full, and Claude or ChatGPT can search what you've read. Apps for iPhone, iPad, Android and every major browser. Free for the first 1,000 accounts.",
       "keywords": [
-        "Coding",
-        "harness",
-        "and",
-        "desktop"
+        "Open",
+        "source",
+        "read-it-later",
+        "app"
       ],
       "metrics": {
-        "votes": 98,
-        "comments": 3
+        "votes": 93,
+        "comments": 10
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/5MLXM3RVVFT65U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/minimax?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/TRHWCVA6DS4FJJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/texthyper?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/bc058428-75cd-4e38-92e9-c4e055bd1599.png?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/bc058428-75cd-4e38-92e9-c4e055bd1599.png?auto=format",
+        "icon": "https://ph-files.imgix.net/launch-image-uploads/fe5e9c50-cb37-497f-b6c4-b5dcf9f23f4e/210b99857cf81489b6ef37ba9a46a31a8cb97187c502f49328d04b322195a65a.png?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/fe5e9c50-cb37-497f-b6c4-b5dcf9f23f4e/210b99857cf81489b6ef37ba9a46a31a8cb97187c502f49328d04b322195a65a.png?auto=format",
         "media": [
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/d111400f-a9d9-46c8-847e-34673326d92d.png?auto=format",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/625e8496-6bd9-49fd-a86c-221bddac8499/edc40839205baa5797273b8ac3e8034b26350973ba8b0dbf58b6503df595018d.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/0e35e6e6-f10a-463b-bb8b-e7c74e93003e.png?auto=format",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/79021317-d228-4d0a-933e-6a7d5da71d90/3ab1ab8f591d582bab6de8f602fdfb094816827803411feef5ba1dd7862a8224.webp?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/e9658fd1-fd41-403d-ae29-cc8b1987fc33.png?auto=format",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/8629d6b9-c96e-4547-9bb5-67b0afc78577/d2f25370f48789fb61edf4328c85817b3b7708e83015db9616eb7f791ca0c761.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/42c8971d-226c-4d47-9d8a-7c5403f7e00d.png?auto=format",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/0a4d7152-6e1e-403a-a93a-8222bd829591/aade5c54d6e677ba95a663298e987db16f88534c64645a4e04ea844098eccfa9.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/13fdba2d-e733-4c23-b3fd-e64da1a1f975.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/417b9b45-7867-4a4c-889e-df1e964dce58.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/0b80d587-59ef-4d77-825d-e5a74a9003b5.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/0b339816-1d7f-468f-9fcf-eaa5eb4996d6.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/b621293e-27ef-476b-b1c8-f9f36c7af5a2.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/16f137d9-2cf2-4ae5-86c9-54fa247ab3a4.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/e7c25579-c34e-4d4b-a4cf-cecd9069b851.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/a42cb26a-abf8-445e-8c05-a04d06f12083.png?auto=format",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/3a7be6da-4f94-49bf-b4f4-e87eb1475f21/683034afa9ec8d9119ac3603c3895cb7045f51f3320b825a669279b24a010cb9.png?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "minimax-code",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "texthyper",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 10,
-      "id": "1342434",
-      "name": "Mantle | Funding Round Calculator",
-      "tagline": "Model your next round in real time.",
-      "description": "Model your next priced round in real time. Built for startup founders who want to see dilution before they say yes to a term sheet, the Round Calculator replaces the hand-built spreadsheets many founders use today. Import your cap table, see the pro forma update as you type, and compare up to five options per scenario. Every scenario recalculates as you go, so the numbers you bring to investors are ones you have already tested.",
+      "id": "1351358",
+      "name": "Koyal TTS by Plivo",
+      "tagline": "TTS for voice agents native in 14+ languages all <200ms",
+      "description": "Koyal is Plivo's own text-to-speech model for real-time voice agents. Built Indic-first: Hindi, Marathi, Gujarati, Bengali, Tamil, Telugu and Kannada, plus English in US, UK, Indian and Australian accents. It switches between English and another language mid-sentence, and reads names, amounts, phone numbers and order IDs right. First audio in under 200ms, hosted in the US and India. $0.0065/min (₹0.65/min). Spanish, Arabic, Mandarin, French and more coming soon.",
       "keywords": [
-        "Model",
-        "your",
-        "next",
-        "round"
+        "TTS",
+        "for",
+        "voice",
+        "agents"
       ],
       "metrics": {
-        "votes": 94,
-        "comments": 3
+        "votes": 92,
+        "comments": 30
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/7NT4TN4GFTCWJI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/withmantle?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/ZOFEKYU3EQWEE5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/plivo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/fdc88f68-8c37-4dc0-8d56-bd8185c818a6.png?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/fdc88f68-8c37-4dc0-8d56-bd8185c818a6.png?auto=format",
+        "icon": "https://ph-files.imgix.net/50cf4398-bab1-4f2a-bd09-f0ec93370a88.jpeg?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/50cf4398-bab1-4f2a-bd09-f0ec93370a88.jpeg?auto=format",
         "media": [
           {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/3eb8022d-79b6-4341-81a1-9e48139481b2.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/14373d96-c95a-45da-b45e-49548ad188a1.png?auto=format",
-            "videoUrl": null
-          },
-          {
             "type": "video",
-            "url": "https://ph-files.imgix.net/54d2d1b2-b1c8-4a2f-ad03-cafbc3397fe8.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/0b6d26df-5439-4aa8-afd4-4230a5df1902.jpeg?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/82ae02b2-648a-46ad-a575-4e9d4822c974.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/8aab04a5-fa89-438a-ba39-2e9519ec3fe6.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/ed214401-6949-4ecd-8a5e-8f06bc7f0ce7.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/5ef6e0aa-b431-4ad2-a65d-554ebf999f2b.jpeg?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "mantle-funding-round-calculator",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "koyal-tts-by-plivo",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 11,
-      "id": "1352652",
-      "name": "Gemini Minis",
-      "tagline": "An agent model built for privacy and teamwork",
-      "description": "Minis in Google Workspace are specialized AI agents built for focused tasks, working either privately for you (personal minis) or alongside your team in real time (team minis).",
+      "id": "1355434",
+      "name": "Lumo Code",
+      "tagline": "Private AI coding for your terminal",
+      "description": "Lumo Code works on your project in your terminal. Write code, run tests, and review changes with an open-source coding agent built for privacy.",
       "keywords": [
-        "An",
-        "agent",
-        "model",
-        "built"
+        "Private",
+        "AI",
+        "coding",
+        "for"
       ],
       "metrics": {
-        "votes": 94,
-        "comments": 0
+        "votes": 92,
+        "comments": 5
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/TOPENJGCLKDTB3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/g-suite-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/UQGO47CXFELPZM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/proton-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/b3f4bbb9-8657-4eec-a120-9c6ab40a955f.jpeg?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/b3f4bbb9-8657-4eec-a120-9c6ab40a955f.jpeg?auto=format",
+        "icon": "https://ph-files.imgix.net/f8b1eec1-cbe5-4ce4-8359-cfc693a59080.png?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/f8b1eec1-cbe5-4ce4-8359-cfc693a59080.png?auto=format",
         "media": [
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/6dff1179-d7f6-4b39-b53b-d907706075bb.png?auto=format",
+            "url": "https://ph-files.imgix.net/9e122976-e365-4f7e-9b4b-f53efa82a184.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/1198b99d-af24-4b3a-8755-f380fda1bb48.png?auto=format",
+            "url": "https://ph-files.imgix.net/93ea6631-81c2-48f2-bccb-9b06d1cba0f8.png?auto=format",
             "videoUrl": null
           },
           {
-            "type": "video",
-            "url": "https://ph-files.imgix.net/e0de5103-a2b2-4e13-84d9-e32e30f88a3a.jpeg?auto=format",
+            "type": "image",
+            "url": "https://ph-files.imgix.net/334c62c1-5d34-4228-95f4-998a5b16408c.png?auto=format",
             "videoUrl": null
           },
           {
-            "type": "video",
-            "url": "https://ph-files.imgix.net/1f47f4a0-d427-4c4d-bda7-90fac666537d.jpeg?auto=format",
+            "type": "image",
+            "url": "https://ph-files.imgix.net/10647c35-d1f4-4a58-b286-7356f46d9b47.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/43a63c3b-e90a-49c3-8d9f-a9ae635c724e.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/48a197fe-5458-4d89-91e7-3ba51ddea599.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/01771a3a-2e48-4a5c-b102-a15561a9322d.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/7eb7d099-861b-43c9-9459-62237a3bfcbf.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/bac42800-c569-4a4a-86c4-f5b93ad78136.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/e3fbdd94-6f78-4287-8d54-374ea7f968da.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/f3c83d69-11c0-4d86-943c-dccd37c237cd.png?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "gemini-minis",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "lumo-code",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 12,
-      "id": "1338494",
-      "name": "Spark",
-      "tagline": "Visual library for Mac",
-      "description": "A native Mac app for the pictures, videos and links you collect. Save from your browser, X, Instagram, Pinterest or your iPhone, then find anything by what's in the picture or its colour. Files stay in a folder on your Mac. $29 once.",
+      "id": "1354818",
+      "name": "Vibe Kids",
+      "tagline": "Vibe coding for kids: make games & teach AI, 5-12 year olds",
+      "description": "Teach your kids AI! Vibe Kids is a vibe coding app and AI game maker where kids build 2D and 3D games by describing each one in plain words. Every request changes the same game, every version is saved, and the AI names the variable, loop or condition it edited, so a kid learns how the code works while building. Missions teach one coding idea at a time, with stars and no timers. Drawing and sound studios cover heroes, levels and music. Finished games run in the browser, share by link.",
       "keywords": [
-        "Visual",
-        "library",
+        "Vibe",
+        "coding",
         "for",
-        "Mac"
+        "kids:"
       ],
       "metrics": {
-        "votes": 92,
-        "comments": 9
+        "votes": 87,
+        "comments": 6
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/V5XX773QWVVQ2Z?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/spark-38f7809f-8353-4249-8ae1-fbce08eadf61?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/S7UJ7Q5LZS7F4Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/vibe-kids?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/af8cee93-8f33-479b-b8d9-3e7995070b48.png?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/af8cee93-8f33-479b-b8d9-3e7995070b48.png?auto=format",
+        "icon": "https://ph-files.imgix.net/e74cce3f-be82-467a-bbb9-de2f467443fe.png?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/e74cce3f-be82-467a-bbb9-de2f467443fe.png?auto=format",
         "media": [
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/afd406bb-3e07-49cc-8085-c23c30c3e5da.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/ffcecfc1-33dc-4517-a13d-bff6a35585ad.jpeg?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "video",
+            "url": "https://ph-files.imgix.net/feed5653-a8d4-43c4-898d-7d0dd898472c.jpeg?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "video",
+            "url": "https://ph-files.imgix.net/9fa8f740-4e5c-482e-808c-eedd542594cc.jpeg?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "video",
+            "url": "https://ph-files.imgix.net/569d01e0-151d-4cd6-80c9-bd636463830f.jpeg?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/f672ea6d-71e5-4960-bbe5-ce57d5ff608f.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/ed10c5c7-02fa-4b5e-8550-210bf5a17b12.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/a7412d3d-6436-4291-a89b-2c7b2beb5362.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/4ce1ff1d-ac90-4f80-bcb7-c1e964ac67ff.jpeg?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/d58ef365-2ad7-4533-ba47-f808651b5ae7.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/f524710e-1b60-4ddb-8ea0-70f45de234b0.jpeg?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/79f3fea9-dbfb-4564-b43d-f2d957195135.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/e142b639-b24f-4e6f-9cf7-aac648de0829.jpeg?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/70ab1417-1b4a-4513-90e7-00df51185942.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/e947a1ef-4a3b-40be-9937-84e344262f28.jpeg?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/77278948-cda6-4c57-9a14-7adede12099e.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/524877a4-caf3-492a-b221-f571c89ee02d.jpeg?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/c3365215-3d34-4b5c-963e-7b35c6879f3a.jpeg?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/5c3efdc4-29a1-4331-a159-d78cc6e3c307.jpeg?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "spark-4e8d644e-2e6d-4a17-b83c-a6cf6acdb290",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "vibe-kids",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 13,
-      "id": "1351922",
-      "name": "Dotmail by OpenAI",
-      "tagline": "Give your ChatGPT agent its own email address",
-      "description": "Give your ChatGPT dot its own email address. Delegate tasks, forward attachments, or CC your AI assistant on email threads. Your dot can do the work, reply to conversations, and proactively send you updates - without connecting your inbox to ChatGPT.",
+      "id": "1355295",
+      "name": "Pane",
+      "tagline": "Your data, as abstract art: a living wallpaper for Mac",
+      "description": "Pane turns the weather, the sun and your day into calm, moving abstract art on your Mac desktop. 16 scenes, plus endless new ones made from your photos' colours. Private, no account, barely uses your Mac. €25 once, 7 days free.",
       "keywords": [
-        "Give",
-        "your",
-        "ChatGPT",
-        "agent"
+        "Your",
+        "data,",
+        "as",
+        "abstract"
       ],
       "metrics": {
-        "votes": 92,
-        "comments": 2
+        "votes": 85,
+        "comments": 10
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/SF4WFSCLZVSYMY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/ETAZP55ZEKTINX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/pane-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/65dccfcc-fb08-4486-a64d-a56f0f239251.jpeg?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/65dccfcc-fb08-4486-a64d-a56f0f239251.jpeg?auto=format",
+        "icon": "https://ph-files.imgix.net/4de32e5d-d35e-4020-ade6-50897d6f9fda.png?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/4de32e5d-d35e-4020-ade6-50897d6f9fda.png?auto=format",
         "media": [
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/7bf07b0d-bf4b-438a-8017-4894f5b7ac41.png?auto=format",
+            "url": "https://ph-files.imgix.net/71758481-1cc5-4018-9555-b73b3c5be66e.jpeg?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/494c5296-01aa-479b-9d35-1d64fc4c07a2.png?auto=format",
+            "url": "https://ph-files.imgix.net/9ed89b16-cbd0-49a8-9771-56e65db46230.jpeg?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/87aed636-9aef-43f6-964c-896b76e96ed1.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/dccca702-9196-45e0-9e30-eb43e5a97aaf.jpeg?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/3bb54216-9799-469a-9f56-c2319972663f.jpeg?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/c401f64f-14d1-4d00-8f97-74fb65c3c9c9.jpeg?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "dotmail-by-openai-2",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "pane-4",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 14,
-      "id": "1351541",
-      "name": "Nothing Ear (note)",
-      "tagline": "Earbuds with a charging case that records meetings",
-      "description": "An AI notetaker and Nothing's best earbuds in one. Meeting briefs, summaries, and tasks in Essential, plus Hi-Res Audio and 24-hour battery.",
+      "id": "1354819",
+      "name": "Brandfetch for ChatGPT",
+      "tagline": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT",
+      "description": "Ask ChatGPT for any company's brand. Brandfetch returns the official logos, colors, fonts, and company context for 50M+ brands. Download the right file, build on-brand slides, docs, and mockups, or research a prospect without leaving the chat.",
       "keywords": [
-        "Earbuds",
-        "with",
-        "a",
-        "charging"
+        "Real",
+        "logos,",
+        "colors,",
+        "and"
       ],
       "metrics": {
-        "votes": 87,
-        "comments": 3
+        "votes": 85,
+        "comments": 5
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/SW3YTNIZX34TVI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/nothing-phone-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/OO6SC4OCPXN3F6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/brandfetch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/9b2e34f7-f48a-4a28-ba1a-462a4755ce29.jpeg?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/9b2e34f7-f48a-4a28-ba1a-462a4755ce29.jpeg?auto=format",
+        "icon": "https://ph-files.imgix.net/launch-image-uploads/fe61f625-ec0c-415d-80fc-69498a035a90/98df1c594f4f0215e680fc003091084fc779d7b94a8d2faedb5476e312e06066.gif?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/fe61f625-ec0c-415d-80fc-69498a035a90/98df1c594f4f0215e680fc003091084fc779d7b94a8d2faedb5476e312e06066.gif?auto=format",
         "media": [
           {
-            "type": "video",
-            "url": "https://ph-files.imgix.net/8243610d-f525-4787-b3e1-80379b397634.jpeg?auto=format",
+            "type": "image",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/0741c72f-925c-4a24-900e-fa8d03fe4c81/a3b3bc49b8e24437bff5bf26b0d79d19f1b89216a0b01e8e36715a99a0325e4d.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/62a0937d-ba1d-4d91-a61e-deffbfd9a1b8.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/bcc89783-6d2e-419a-9817-e80087672266/a7f9b6e66242001824c0dc214942568f8a6d46457b0513ed9f5a7df56e837ad9.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/ca9a3bae-c4c6-4fb2-ba0a-78fe3044afb7.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/65cb5466-4291-444b-ad43-33562cec8fde/7e3767c435c382d977ed50130e22d96d39ad37e96b032ef7aad2355cb683c41b.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/13ef5eb2-9c41-43fd-b650-aeabba3e7fdc.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/c30868ed-9a80-4986-92a3-71b2b5d36ccb/dd7446a329826cdfd49fa18f1ae8a8e8efb2e7f856466ac6beac3da93cf64983.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/27892ded-e99e-400c-97ce-ef884d6172ce.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/383ce851-fc00-4bf9-9883-94fe5694e7fb/812f6b9e3ebdbbd0c039073821ca04122008b51d30c2597fd1bba520003ab77b.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/8ac3420a-82dd-4439-8786-fb6770171064.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/557ad47c-5183-4f18-aae8-358ca6ce2c40.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/d3f0bc1a-e8e9-430d-b5bc-5120ad2f4bdb.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/7dc86a35-7df9-4801-91a6-8181bda60e29.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/b5377d38-23cf-4985-b67e-e4e31e3c3c65.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/81cb28f2-40a0-4aa8-aba9-ba7e903e50e2.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/66e7f0a4-8ff9-4d4a-a413-292696d324a1.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/9160f371-04e7-43df-9b64-c45b0c29a4cb.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/98bb0f49-2305-4f37-b364-9ff4867b547d.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/71d6b66b-18e1-417a-816f-eeb1c2f05300.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/43114949-60bd-44a7-ad13-675e79e4713a.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/f34bafa9-3693-40ba-87e0-080af193e57f.jpeg?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/5fbe9bb5-5672-49ba-ae18-b26e9dd32d45.png?auto=format",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/4c80436e-d047-4254-86bb-fbc806bb87a1/ebbcd3d8b19c882384580ae29478d2bd9ba0e7e211e07d9a8ef4288fefeb549c.png?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "nothing-ear-note",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "brandfetch-for-chatgpt",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 15,
-      "id": "1352607",
-      "name": "Paranormal Activity Monitor",
-      "tagline": "Kill what your agent left running on your Mac.",
-      "description": "A free macOS app that finds invisible simulators, Blender instances, and other background tasks your coding agents leave behind. Instantly see which project they belong to, check their CPU and RAM usage, and stop them if needed.",
+      "id": "1354313",
+      "name": "frugl",
+      "tagline": "Fine-tune a 1B LLM on your machine. No cloud GPU.",
+      "description": "Fine-tune all 1.2 billion weights of Llama 3.2 1B on a 16 GB laptop. No cloud GPU. frugl is an open-source language and compiler for LLMs. Set a memory budget and it plans every buffer of the training step before the run starts. If the step can't fit, it tells you by how much and what would help, instead of crashing mid-run. GPT-2 124M trains in 3.13 GiB, less than half of what eager PyTorch takes. Runs on Apple silicon and Linux, with Metal and CUDA. Try any Hugging Face model in your browser.",
       "keywords": [
-        "Kill",
-        "what",
-        "your",
-        "agent"
+        "Fine-tune",
+        "a",
+        "1B",
+        "LLM"
       ],
       "metrics": {
-        "votes": 84,
-        "comments": 9
+        "votes": 83,
+        "comments": 8
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/XKGB4H2PQWTBFQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/paranormal-activity-monitor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/5GNQOTSUDL3C7B?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/frugl-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/launch-image-uploads/9c986e48-98de-4193-98eb-152c5c9d1040/4ee2073f2dfb0cc6eb32392e65f682e8bdbcb60ff2e369121523bd020dfd0883.png?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/9c986e48-98de-4193-98eb-152c5c9d1040/4ee2073f2dfb0cc6eb32392e65f682e8bdbcb60ff2e369121523bd020dfd0883.png?auto=format",
+        "icon": "https://ph-files.imgix.net/launch-image-uploads/6a37078e-9e87-4f76-a11c-02ee85534a07/d83476204d1bfd64c9d53c75b48ee8bdcb61bb18d1e09b05b3dc69fdc316913f.gif?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/6a37078e-9e87-4f76-a11c-02ee85534a07/d83476204d1bfd64c9d53c75b48ee8bdcb61bb18d1e09b05b3dc69fdc316913f.gif?auto=format",
         "media": [
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/00c5921e-ebcf-433d-9596-7690341e2dc5/027e50745d9220d6d841c00dc266256aea2a4946794e4c6ea9e698f5a7e4bf22.png?auto=format",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/e7f30d55-dd7a-459f-81ad-3631efedd8f2/f4c25ff38db0d4a447149cea0b3b6033f7ea9b8517a0d0c8ca6849a0767f71c4.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/b6ad935b-8a35-4558-adb2-27d9272efed3/18ffa8ec6448eee16b20a9d23183648cc1d9569ab33b9c9daa888d1701ce2790.gif?auto=format",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/fa6c5fc2-6bf2-410d-9b17-edae8bc881d2/71b1deabf394e47407465ad7c41b6ee766da06b0980fed5435150f70997241c5.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/17ec0877-7c54-41ad-8145-ea9b3f034496/01d2f65db5d55aac0ef50cd779f58116ff2d23bcc1bad7e121c2560a76ace581.png?auto=format",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/753a83a3-7463-420d-a882-24a9f656ea00/308248578172f799d120971f08fc11007bc21cf178f96897176b59a25c585d51.gif?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/ea755787-ed7c-4e8e-a283-664236d04b4c/3495f3dad644fb9ad6b532dc42a5733c7d4b2c05aea0883f5773d7b73fb32dc3.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/88050713-0add-42e9-bc99-3169360db09d/d74152aafe69825aca76daa7d7587bf0b7d6c2dee75e55c5b9bd8862bcc7a768.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/launch-image-uploads/c33938e4-78d4-4aa9-b9aa-3433697b90b8/0e02a33571112cf973a0a66d0be9748e5740dc209d2f7ebeed04a1b0185451c8.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "video",
+            "url": "https://ph-files.imgix.net/mcp-draft-media/c0de9dfd-02cc-44c2-a7f7-c60c79013393.jpeg?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "paranormal-activity-monitor",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "frugl-3",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 16,
-      "id": "1352288",
-      "name": "Recap",
-      "tagline": "Open-source session replay that runs in your own Supabase",
-      "description": "See how people really use your website or React Native app, with replays, tap heatmaps, funnels and an AI-ready summary of any session. It runs in your own Supabase, so the data stays in your database. Free and MIT-licensed.",
+      "id": "1354577",
+      "name": "Clarify Signals",
+      "tagline": "Buying signals, right in your CRM.",
+      "description": "Clarify watches the web, LinkedIn and your website for moments worth acting on, like a funding round, a pricing-page visit, LinkedIn engagement, or a job change. It adds each one to the right contact or company and writes a first draft of outreach, ready to send by email or LinkedIn. Clarify's Agents can also act on Signals, opening up a universe of possibilities for automation builds.",
       "keywords": [
-        "Open-source",
-        "session",
-        "replay",
-        "that"
+        "Buying",
+        "signals,",
+        "right",
+        "in"
       ],
       "metrics": {
-        "votes": 84,
-        "comments": 9
+        "votes": 80,
+        "comments": 4
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/3DFUT6JCH67L4R?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/recap-10?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/UY5KXTYBN6HLPW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/clarify-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/36595d1b-bea7-4f2a-bae1-2113174ac95c.png?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/36595d1b-bea7-4f2a-bae1-2113174ac95c.png?auto=format",
+        "icon": "https://ph-files.imgix.net/bbc83610-4564-47a0-a670-8332f7eaaed0.png?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/bbc83610-4564-47a0-a670-8332f7eaaed0.png?auto=format",
         "media": [
           {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/2818920c-bb98-4494-82d0-1593115d6426.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/e479e826-5361-49af-98de-aae5fd39be9d.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/76a2bade-0f40-4511-a0b0-d283e11d6983.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/f10496b7-0e27-4ef6-ad97-dd701f1d33f9.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/fc9a9315-d22c-4b18-9997-a59443461b1d.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/97690035-9ef3-43fa-9954-c0fa7b06a127.png?auto=format",
-            "videoUrl": null
-          },
-          {
             "type": "video",
-            "url": "https://ph-files.imgix.net/1d73a5d9-b4b3-48db-b737-0092ae02fb67.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/949c8c67-df4a-47d2-93d4-2fee3c281110.jpeg?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/71239b3c-0db0-46c4-a3a5-c3d039df57d6.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/ae0b09be-d3b9-4556-83bc-a8928e2ade04.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/795715f7-130f-411d-86e7-8bb4248c0e29.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/1e663629-c727-4ff4-9d69-96e8a86c97c1.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/57740f9c-c995-4530-941d-76444d8b0bec.png?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "recap-e338699e-c822-493f-a12a-c2d53ec3f4dc",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "clarify-signals",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 17,
-      "id": "1353028",
-      "name": "Dicta",
-      "tagline": "Local dictation with voice triggers for custom actions",
-      "description": "Dicta is a dictation app for macOS that runs 100% on your Mac. Hold Option, speak, release: your words appear wherever the cursor is, in any app. Whisper transcribes locally, so your voice never leaves your computer. Voice triggers send a dictation somewhere else: \"note:\" saves to a Markdown file, \"task:\" goes to your webhook, \"cita:\" prefills a calendar event. Custom dictionary, 90+ languages. One-time payment, no subscription. Apple Silicon and Intel Macs.",
+      "id": "1353605",
+      "name": "TouchBar Layers",
+      "tagline": "Your Claude and Codex limits, live on the Touch Bar",
+      "description": "See how much of your Claude and ChatGPT Codex limits is left and when it resets, right on your MacBook Pro Touch Bar. Hold Fn for more layers: rates, system stats, an app dock and stock controls. Free, open source, no tokens touched.",
       "keywords": [
-        "Local",
-        "dictation",
-        "with",
-        "voice"
+        "Your",
+        "Claude",
+        "and",
+        "Codex"
       ],
       "metrics": {
-        "votes": 81,
+        "votes": 78,
         "comments": 11
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/DSKGEQFP7SBU4Y?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/dicta-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/BFQLHAOTVYDIMA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/touchbar-layers?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/launch-image-uploads/5d32cf62-b01d-4b23-977f-a6fc27c633eb/e72541ab5639bd68053d6ccb718dd66b53c911e558c7b9c2fe6dbaf8ea2728eb.png?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/5d32cf62-b01d-4b23-977f-a6fc27c633eb/e72541ab5639bd68053d6ccb718dd66b53c911e558c7b9c2fe6dbaf8ea2728eb.png?auto=format",
+        "icon": "https://ph-files.imgix.net/120a207b-7087-4a50-82dc-b604754ff9ed.png?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/120a207b-7087-4a50-82dc-b604754ff9ed.png?auto=format",
         "media": [
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/2fc9d3bd-3f12-4c60-97d0-30c2c2a5a8ef/21811f24b5492db4afd8256aa48be12e1ab0af4a504c7511237f0c690746dd88.gif?auto=format",
+            "url": "https://ph-files.imgix.net/779b0c98-fdaa-4deb-af41-0df4f43976d6.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/81a68fcc-d43c-4e22-98fb-2a3b3573a8ae/862f6c945e7de95657f11f463a66012ac604668a62b8709a17a9b9a733607b7e.png?auto=format",
+            "url": "https://ph-files.imgix.net/e6f9180f-049a-4c85-a7ef-4706a5d44e59.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/7cdce97b-6e7d-4500-8bc3-509211802c03/e9c1661c9c0ed2c42199fbf2d12c55f37df4a43e5551ae075f3b885230faac76.png?auto=format",
+            "url": "https://ph-files.imgix.net/34e56c77-c221-40e9-9d33-ee25c607f217.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/9727451e-4f7d-41ec-b654-3b0b09a2f5e9/dc1315e8545936ea1a19fd94d92386a711f138fb76cbeeb994f0d24f491906f2.png?auto=format",
+            "url": "https://ph-files.imgix.net/56c1cd0f-02d3-4cce-b649-820b60b48566.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/05c0add2-82ad-492c-b39d-3f5eff5f4cc1/aa0f2925b6729fc66358d7c6988be388e3104e8ded411e600aab90d995067474.png?auto=format",
+            "url": "https://ph-files.imgix.net/11b12887-710d-42bd-9088-828431b8b85a.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/535bfcf4-5808-42d7-8e06-8dd729f4d10a/6ae32d38cea2617ff97983f1286abbabc5cc0d50ac6d4d1fd509eb3bc2497fa3.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/25701fbe-f454-4c81-a82e-7939282ec36a/7b39bd902dd54c8dccfd041c67a1f2fc92825dab877eada0fb4318f5bfcc9174.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/2a0006a3-2aed-43f4-bdc2-9c271ae74cb8/b1ca14f395ec0ee430de4bfca20f82867bae3c68e01722a1844646d4376f09cb.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/f115ba81-4f2d-4764-a05b-3b85bc805925/2b0838258047c6cd38921192e7c786deaf339c56f99356270a8c7f78d7c1a9c3.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/057739b1-0bdd-4574-8e8f-f5a03e93c47e/c108dbfe016a1d5404356b15be542c4f415959ddd08bc9dacb187a07d9d787db.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/a477f6ec-bd44-4669-9a77-ff6d5582c608/ac6497d36ee752e1c65587a92bb9e64a26dcda4d3e9ce17651575d3ddf6f0d59.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "image",
-            "url": "https://ph-files.imgix.net/launch-image-uploads/8724e778-5896-41ca-b52e-afefea688724/c1f96c22299ebbc14be373d0c498e7519aed01ee2b3af571cb42dc69882645c8.png?auto=format",
+            "url": "https://ph-files.imgix.net/541a6a62-5a18-4f70-b72d-ace632304de4.png?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "dicta-2",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "touchbar-layers",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 18,
-      "id": "1352505",
-      "name": "SendMQ",
-      "tagline": "One API for background jobs and webhooks",
-      "description": "Build products, not infrastructure. SendMQ simplifies background jobs, webhook delivery, and scheduling through a single API. Execute asynchronous tasks, schedule HTTP requests, automatically retry failures, and monitor every execution from one dashboard. Less infrastructure to maintain, more time to ship.",
+      "id": "1349970",
+      "name": "Sarastus",
+      "tagline": "Time your light, meals and sleep to beat jet lag",
+      "description": "Sarastus turns your body clock into three plain answers: when to get light, when to eat, when to sleep. Before and after a long flight it moves them a little each day, so you land closer to local time. iPhone only, free to download.",
       "keywords": [
-        "One",
-        "API",
-        "for",
-        "background"
+        "Time",
+        "your",
+        "light,",
+        "meals"
       ],
       "metrics": {
-        "votes": 78,
-        "comments": 10
+        "votes": 73,
+        "comments": 7
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/DEMPX5IELZZPMW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/sendmq?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/JORHDVT4ZPKUY5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/sarastus?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/8271c6ad-1937-492a-a7f5-a3b89d9aca8c.png?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/8271c6ad-1937-492a-a7f5-a3b89d9aca8c.png?auto=format",
+        "icon": "https://ph-files.imgix.net/f12c5f8b-0b32-4a86-9e2e-b98fc9a71312.png?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/f12c5f8b-0b32-4a86-9e2e-b98fc9a71312.png?auto=format",
         "media": [
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/85c9366d-4703-4ac8-9a6e-0f3f7ce17faf.png?auto=format",
+            "url": "https://ph-files.imgix.net/77fdaeff-f1fb-4390-9e92-83cfeb17ab0f.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/47b11fda-d8d6-4877-9431-2aaa24a1ebc3.png?auto=format",
+            "url": "https://ph-files.imgix.net/1bf604cf-8668-4008-ba7f-346ea1a35476.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/eb57a48d-7907-4bd7-8df5-465c86b8d57e.png?auto=format",
+            "url": "https://ph-files.imgix.net/c55d166f-bf23-4208-9621-bced1a9fa66b.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/039f4d55-d127-4435-ba4f-4506914c4dcf.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/29069184-55cb-4454-b474-b70608bd08b8.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/675fc663-0bb3-4a64-867b-bf6ae4dc241f.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/81663022-25d2-4fb9-aa7e-8ab1612c51dd.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/431c7f01-bc9b-48ac-99e7-7dec6ed748d1.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/973f475f-13d1-4cb1-bc55-0670e587a208.png?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "video",
+            "url": "https://ph-files.imgix.net/2e192007-17e0-451b-82b4-ec86f7815e71.jpeg?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "sendmq",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "sarastus",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 19,
-      "id": "1351273",
-      "name": "Global Weather Data",
-      "tagline": "precise weather data anytime via API or download buttons",
-      "description": "Global Weather Data provides high-spatial-temporal-resolution weather forecast data and ultra-long historical weather data worldwide. It delivers powerful data support for scientific research, resource exploration, energy mining, ecological protection, environmental maintenance, transportation, outdoor sports, and lifestyle services. Access the latest, most comprehensive, and precise weather data anytime via API or download buttons.",
+      "id": "1340252",
+      "name": "Upcycle",
+      "tagline": "Turn your Bluetooth exercise bike into a smart trainer",
+      "description": "Upcycle connects to your Bluetooth spin bike and shows live watts, cadence and Apple Watch heart rate, runs workouts, and lets Zwift, MyWhoosh or Rouvy use your bike as a smart trainer. No account, no subscription, no ads – and it's open source.",
       "keywords": [
-        "precise",
-        "weather",
-        "data",
-        "anytime"
+        "Turn",
+        "your",
+        "Bluetooth",
+        "exercise"
       ],
       "metrics": {
-        "votes": 77,
-        "comments": 2
+        "votes": 73,
+        "comments": 4
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/GGMHXHDE7LTMHH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/global-weather-data?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/AYK6NEO2Z7PE66?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/upcycle?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/5fce6d46-4192-4b1f-ad96-89007f365f86.x-icon?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/5fce6d46-4192-4b1f-ad96-89007f365f86.x-icon?auto=format",
+        "icon": "https://ph-files.imgix.net/3a6617e6-7014-4725-89c2-215d096873b2.png?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/3a6617e6-7014-4725-89c2-215d096873b2.png?auto=format",
         "media": [
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/6fc5cd4f-3043-4da1-bae9-ff7d05b4b07e.png?auto=format",
-            "videoUrl": null
-          },
-          {
-            "type": "video",
-            "url": "https://ph-files.imgix.net/ef3ef80f-194c-422d-b37f-61e1d5cfc28a.jpeg?auto=format",
+            "url": "https://ph-files.imgix.net/aed0b729-b2ba-4c5f-adab-9d7fc0803353.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/604d5b41-d673-44b5-8a37-798fec7851e8.png?auto=format",
+            "url": "https://ph-files.imgix.net/f32693cb-6fac-4a5f-b5d2-565ce9e11950.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/a61e0d5f-b53c-4f2c-8e37-152548d2c72a.png?auto=format",
+            "url": "https://ph-files.imgix.net/495ff38a-3079-402e-9d9b-22c29b0b8a37.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/78ac8345-3b52-4a92-a5fd-e92c63d6ddb8.png?auto=format",
+            "url": "https://ph-files.imgix.net/da2b2463-68e8-4b87-9adb-2ce4067544ac.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/35b0bc45-5f32-4cba-8b9e-cae9f2e0875f.png?auto=format",
+            "url": "https://ph-files.imgix.net/e4c122b1-5c23-4155-b47b-fa486d0efe4e.png?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/53ee965e-cf15-4939-b560-df0d65f42dd4.png?auto=format",
+            "url": "https://ph-files.imgix.net/0e9a0c65-a0d0-4194-be50-e02ebcf1e555.png?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "global-weather-data",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "upcycle",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     },
     {
       "rank": 20,
-      "id": "1350730",
-      "name": "AI Race 2026",
-      "tagline": "Relive AI evolving in 2026 & call the winner for 2027",
-      "description": "AI in 2026 was a race. Zoom through the milestones that shaped the year, the data behind them, and the moments where one release reshuffled the whole frontier. Then it's your turn. Pick the lab you think will win in 2027.",
+      "id": "1353187",
+      "name": "Nitrobase",
+      "tagline": "Self-host Supabase, n8n and your apps on your own VPS",
+      "description": "Self-hosted PaaS & BaaS control panel. Connect any VPS over SSH, bootstrap Docker & Traefik v3, and deploy Supabase, Appwrite, PocketBase, databases, or Git apps with AES-256-GCM secrets, verified backups, Cloud Sync, and MCP server.",
       "keywords": [
-        "Relive",
-        "AI",
-        "evolving",
-        "in"
+        "Self-host",
+        "Supabase,",
+        "n8n",
+        "and"
       ],
       "metrics": {
-        "votes": 75,
-        "comments": 3
+        "votes": 71,
+        "comments": 2
       },
       "links": {
-        "homepage": "https://www.producthunt.com/r/74MR5ZUSH3A43X?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
-        "source": "https://www.producthunt.com/products/arena-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
+        "homepage": "https://www.producthunt.com/r/4IA24DCAHL6IVG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29",
+        "source": "https://www.producthunt.com/products/nitrobase-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29"
       },
       "assets": {
-        "icon": "https://ph-files.imgix.net/919a0177-f226-49c7-9c53-938359a28677.jpeg?auto=format",
-        "thumbnail": "https://ph-files.imgix.net/919a0177-f226-49c7-9c53-938359a28677.jpeg?auto=format",
+        "icon": "https://ph-files.imgix.net/20cc13c6-fbf3-44b7-b538-21b331f61254.png?auto=format",
+        "thumbnail": "https://ph-files.imgix.net/20cc13c6-fbf3-44b7-b538-21b331f61254.png?auto=format",
         "media": [
           {
-            "type": "video",
-            "url": "https://ph-files.imgix.net/51758b38-fc1d-4527-b501-e13e32a1e053.jpeg?auto=format",
+            "type": "image",
+            "url": "https://ph-files.imgix.net/719966e3-b6fc-4755-8624-eb11191a2d12.jpeg?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/bc5dbd4b-2d44-4d1a-8bf3-a8c3edb007aa.png?auto=format",
+            "url": "https://ph-files.imgix.net/e4705e37-80af-4607-ab0a-3c08caad2d93.jpeg?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/8aba85ea-4fab-4237-bfae-61a5feced2fb.png?auto=format",
+            "url": "https://ph-files.imgix.net/8e48ffa2-acc3-4d14-b278-318b229f70f8.jpeg?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/48ff8d34-d323-4ca3-859b-f2595ed2cfb2.png?auto=format",
+            "url": "https://ph-files.imgix.net/45c8b9eb-274b-4bc4-8d32-4f5a844b3b28.jpeg?auto=format",
             "videoUrl": null
           },
           {
             "type": "image",
-            "url": "https://ph-files.imgix.net/1774c5ed-b6ba-441a-bcda-2ca88d23e6d2.png?auto=format",
+            "url": "https://ph-files.imgix.net/3ec2c1ce-afcf-45b4-bcb9-d36e2833927a.jpeg?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/723aab9b-f916-4c7f-9ecc-4e09fa3f3bbe.jpeg?auto=format",
+            "videoUrl": null
+          },
+          {
+            "type": "image",
+            "url": "https://ph-files.imgix.net/b1127d21-987d-4f86-bc6c-16aba2250d63.jpeg?auto=format",
             "videoUrl": null
           }
         ]
       },
       "raw": {
-        "slug": "ai-race-2026",
-        "featuredAt": "2026-12-10T08:01:00Z",
-        "createdAt": "2026-12-10T08:01:00Z"
+        "slug": "nitrobase-2",
+        "featuredAt": "2026-12-11T08:01:00Z",
+        "createdAt": "2026-12-11T08:01:00Z"
       }
     }
   ]
