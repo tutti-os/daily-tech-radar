@@ -1,9 +1,9 @@
 {
   "schemaVersion": "trendreader.daily.v1",
-  "packageId": "github-daily-All-2026-12-13",
+  "packageId": "github-daily-All-2026-12-14",
   "locale": "zh-CN",
-  "generatedAt": "2026-12-13T20:20:00.644Z",
-  "expiresAt": "2026-12-14T20:20:00.644Z",
+  "generatedAt": "2026-12-14T20:19:11.699Z",
+  "expiresAt": "2026-12-15T20:19:11.699Z",
   "sourceWindow": {
     "since": "daily",
     "language": "All",
@@ -14,12 +14,12 @@
       "id": "github_trending_html",
       "role": "candidate",
       "status": "ok",
-      "itemCount": 12
+      "itemCount": 13
     }
   ],
   "taxonomy": {
-    "version": "2026-12-13",
-    "generatedAt": "2026-12-13T20:20:00.644Z",
+    "version": "2026-12-14",
+    "generatedAt": "2026-12-14T20:19:11.699Z",
     "categories": [
       {
         "id": "ai",
@@ -60,6 +60,86 @@
   },
   "repos": [
     {
+      "id": "heygen-com-hyperframes",
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "avatarUrl": "https://github.com/heygen-com.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 1,
+        "starsGained": 1923
+      },
+      "metadata": {
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 103820,
+        "forks": 9874,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "or, with no picker (scripts, CI):",
+        "summary": "The open-source AI video editor: create, edit, remake. Write HTML. Render video. Built for agents. Quickstart · Showcase · Catalog · Docs · Discord · X · YouTube HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a faster cut or new captions, and it changes just that. Underneath, HyperFrames is a free, open-source framework Apache 2.0 for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor with skills, or as",
+        "headings": [
+          "Four ways to use it",
+          "Made with HyperFrames",
+          "What you can make",
+          "Quick start for developers",
+          "Give your coding agent the skills (recommended)",
+          "or, with no picker (scripts, CI):",
+          "Agent skills marketplace",
+          "Agents that use .agents/plugins/marketplace.json:"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "four ways to use it",
+          "made with hyperframes",
+          "what you can make",
+          "quick start for developers"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/docs/readme/try-in-browser.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/docs/readme/try-in-browser.svg",
+        "alt": "Try it free in your browser",
+        "sourceUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/docs/readme/try-in-browser.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 1,
+        "categoryRank": 1,
+        "score": 118
+      }
+    },
+    {
       "id": "mksglu-context-mode",
       "owner": "mksglu",
       "name": "context-mode",
@@ -68,15 +148,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 1,
-        "starsGained": 1067
+        "sourceRank": 2,
+        "starsGained": 1524
       },
       "metadata": {
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "topics": [],
-        "stars": 38854,
-        "forks": 2769,
+        "stars": 40188,
+        "forks": 2728,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -92,7 +172,7 @@
       },
       "readmeSignals": {
         "title": "Context Mode",
-        "summary": "A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 38K GitHub stars · 1.1M npm downloads read 2026-12-13, stats.json · on the Hacker News front page and GitHub Trending: adoption-stars-and-npm-downloads The Context Mode plugin is free and local, with its source open on GitHub. Context Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. https://contextmode.ai/do",
+        "summary": "A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 39K GitHub stars · 1.1M npm downloads read 2026-12-14, stats.json · on the Hacker News front page and GitHub Trending: adoption-stars-and-npm-downloads The Context Mode plugin is free and local, with its source open on GitHub. Context Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. https://contextmode.ai/do",
         "headings": [
           "Context Mode",
           "Why",
@@ -136,155 +216,283 @@
         ]
       },
       "rank": {
-        "globalRank": 1,
-        "categoryRank": 1,
-        "score": 118
-      }
-    },
-    {
-      "id": "dietrichgebert-ponytail",
-      "owner": "DietrichGebert",
-      "name": "ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "avatarUrl": "https://github.com/DietrichGebert.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 2,
-        "starsGained": 1323
-      },
-      "metadata": {
-        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "language": "JavaScript",
-        "topics": [],
-        "stars": 211739,
-        "forks": 12714,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "JavaScript"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/README.md"
-      },
-      "readmeSignals": {
-        "title": null,
-        "summary": "He says nothing. He writes one line. It works. Ponytail 5: rebuilt from the ground up. -53% code &middot; -41% time &middot; -26% cost &middot; -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail: 68%. Benchmarked in Claude Code, the same agent with and without the skill: 39 tasks including a real FastAPI + React repo, Opus 5.5, 5 runs each. Details . Español &middot; 한국어 &middot; 简体中文 &middot; 日本語 You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, and replaces them with one.",
-        "headings": [
-          "Already built with Ponytail",
-          "Numbers",
-          "Before / after",
-          "The review, rebuilt",
-          "The audit, rebuilt",
-          "New in 5.4: task to PR",
-          "New in 5.3: the band",
-          "How it works"
-        ],
-        "commands": [],
-        "keywords": [
-          "ai",
-          "agent",
-          "already built with ponytail",
-          "numbers",
-          "before / after",
-          "the review, rebuilt"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/assets/v5/hero.jpg",
-        "thumbUrl": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/assets/v5/hero.jpg",
-        "alt": "Ponytail 5, rebuilt from the ground up: -53% code, -41% time, -26% cost, -45% tokens. And yet 98% of risky logic ships with a test, without Ponytail 68%.",
-        "sourceUrl": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/assets/v5/hero.jpg",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.8,
-        "method": "rules",
-        "reasons": [
-          "Matched ai",
-          "Matched agent"
-        ],
-        "signals": [
-          "ai",
-          "agent"
-        ]
-      },
-      "rank": {
         "globalRank": 2,
         "categoryRank": 2,
         "score": 116
       }
     },
     {
-      "id": "cloudflare-security-audit-skill",
-      "owner": "cloudflare",
-      "name": "security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "avatarUrl": "https://github.com/cloudflare.png",
+      "id": "abhinavxd-libredesk",
+      "owner": "abhinavxd",
+      "name": "libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "avatarUrl": "https://github.com/abhinavxd.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 3,
-        "starsGained": 835
+        "starsGained": 773
       },
       "metadata": {
-        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-        "language": "JavaScript",
+        "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "language": "Go",
         "topics": [],
-        "stars": 86898,
-        "forks": 6319,
+        "stars": 4859,
+        "forks": 668,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
         "topLanguages": [
-          "JavaScript"
+          "Go"
         ]
       },
       "readmeRef": {
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/main/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/abhinavxd/libredesk/main/README.md"
       },
       "readmeSignals": {
-        "title": "security-audit",
-        "summary": "A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox. This is the skill that seeded Cloudflare's vulnerability discovery harness, described in https://blog.cloudflare.com/build-your-own-vulnerability-harness. The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from. The first part is for the people who use the skill. The second part is for the agent that installs and runs it, and for anyone who wants the details.",
+        "title": "Download the compose file and sample config file in the current directory.",
+        "summary": "Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary. Visit https://libredesk.io for more info. Check out the https://demo.libredesk.io/. Shared inbox: Handle email, live chat, and WhatsApp conversations in one place. Live chat: Add a real-time chat widget to your website. WhatsApp: Connect a number through the Meta Cloud API. Inbox organization: Use teams, tags, custom statuses, custom attributes, snoozing, and search. Help center: Publish a searchable, multilingual knowledge base. AI assistant: Answer live chat questions using your knowledge base and hand conversations to an agent when needed. Agent copilot: Draft replies, su",
         "headings": [
-          "security-audit",
-          "For humans",
-          "For agents",
-          "Install",
-          "What it does",
-          "Which workflow finds what",
-          "Which setup to use",
-          "Usage"
+          "Features",
+          "Inbox and channels",
+          "Help center and AI",
+          "Workflow and reporting",
+          "Administration and integrations",
+          "Installation",
+          "Railway (1-click deploy)",
+          "Docker"
         ],
         "commands": [],
         "keywords": [
-          "agent",
-          "security-audit",
-          "for humans",
-          "for agents",
-          "install"
+          "features",
+          "inbox and channels",
+          "help center and ai",
+          "workflow and reporting"
         ],
         "score": 100
       },
       "visual": {
+        "kind": "readme_image",
+        "url": "https://libredesk.io/hero-dark.png?v=1",
+        "thumbUrl": "https://libredesk.io/hero-dark.png?v=1",
+        "alt": "image",
+        "sourceUrl": "https://libredesk.io/hero-dark.png?v=1",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 3,
+        "categoryRank": 3,
+        "score": 114
+      }
+    },
+    {
+      "id": "horizon-rust-horizon",
+      "owner": "horizon-rust",
+      "name": "horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "avatarUrl": "https://github.com/horizon-rust.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 4,
+        "starsGained": 131
+      },
+      "metadata": {
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "language": "Rust",
+        "topics": [],
+        "stars": 12733,
+        "forks": 2487,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Rust"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/horizon-rust/horizon/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are not Horizon. See official download sources . Against Java Edition with Sodium, Lithium, FerriteCore and ImmediatelyFast on a Ryzen 7 9800X3D with an RTX 5080. More computers on the benchmarks page . Vanilla Minecraft: survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they are. Multiplayer: play on vanilla and Horizon servers or over LAN, or share your world with friends by invite code. You can ",
+        "headings": [],
+        "commands": [],
+        "keywords": [],
+        "score": 60
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/horizon-rust/horizon/main/docs/media/readme/title-light.png",
+        "thumbUrl": "https://raw.githubusercontent.com/horizon-rust/horizon/main/docs/media/readme/title-light.png",
+        "alt": "Horizon",
+        "sourceUrl": "https://raw.githubusercontent.com/horizon-rust/horizon/main/docs/media/readme/title-light.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 4,
+        "categoryRank": 4,
+        "score": 105.1
+      }
+    },
+    {
+      "id": "openai-skills",
+      "owner": "openai",
+      "name": "skills",
+      "url": "https://github.com/openai/skills",
+      "avatarUrl": "https://github.com/openai.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 5,
+        "starsGained": 185
+      },
+      "metadata": {
+        "description": "Skills Catalog for Codex",
+        "language": "Python",
+        "topics": [],
+        "stars": 29794,
+        "forks": 2200,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/openai/skills/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Agent Skills",
+        "summary": "Agent Skills are folders of instructions, scripts, and resources that AI agents can discover and use to perform at specific tasks. Write once, use everywhere. Codex uses skills to help package capabilities that teams and individuals can use to complete specific tasks in a repeatable way. This repository catalogs skills for use and distribution with Codex. Learn more: https://developers.openai.com/codex/skills https://developers.openai.com/codex/skills/create-skill https://agentskills.io Skills in skills/.system/ are automatically installed in the latest version of Codex.",
+        "headings": [
+          "Agent Skills",
+          "Installing a skill",
+          "License"
+        ],
+        "commands": [],
+        "keywords": [
+          "agent skills",
+          "installing a skill",
+          "license"
+        ],
+        "score": 75
+      },
+      "visual": {
         "kind": "repository_open_graph",
-        "url": "https://opengraph.githubassets.com/daily-tech-radar/cloudflare/security-audit-skill",
-        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/cloudflare/security-audit-skill",
-        "alt": "cloudflare/security-audit-skill",
-        "sourceUrl": "https://github.com/cloudflare/security-audit-skill",
-        "promptHash": "sha256:e140fa3767ba"
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/openai/skills",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/openai/skills",
+        "alt": "openai/skills",
+        "sourceUrl": "https://github.com/openai/skills",
+        "promptHash": "sha256:1601b8a01644"
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 5,
+        "categoryRank": 5,
+        "score": 108.5
+      }
+    },
+    {
+      "id": "alishahryar1-free-claude-code",
+      "owner": "Alishahryar1",
+      "name": "free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "avatarUrl": "https://github.com/Alishahryar1.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 6,
+        "starsGained": 500
+      },
+      "metadata": {
+        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "language": "Python",
+        "topics": [],
+        "stars": 79915,
+        "forks": 12424,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "quick-start · choose-a-provider · integrations · use-the-api-directly · use-from-your-phone · manage-your-installation Independent open-source project. Not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic. Route any supported harness to models from any supported provider. 12 supported harnesses: https://code.claude.com/docs/en/overview, https://github.com/openai/codex, https://github.com/earendil-works/pi, https://github.com/anomalyco/opencode, https://github.com/cline/cline, https://github.com/NousResearch/hermes-agent, https://github.com/deepseek-ai/deepseek-harness, https://github.com/xai-org/grok-build, https://research.meta.ai/blog/introducing",
+        "headings": [
+          "Features",
+          "Quick Start",
+          "1. Install",
+          "2. Start FCC",
+          "3. Configure NVIDIA NIM",
+          "4. Run Your Coding Agent",
+          "Choose A Provider",
+          "LM Studio"
+        ],
+        "commands": [],
+        "keywords": [
+          "model",
+          "features",
+          "quick start",
+          "1. install",
+          "2. start fcc"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/assets/package-manager-uv.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/assets/package-manager-uv.svg",
+        "alt": "Package Manager: uv",
+        "sourceUrl": "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/assets/package-manager-uv.svg",
+        "promptHash": null
       },
       "classification": {
         "primaryCategoryId": "ai",
@@ -292,16 +500,16 @@
         "confidence": 0.7,
         "method": "rules",
         "reasons": [
-          "Matched agent"
+          "Matched model"
         ],
         "signals": [
-          "agent"
+          "model"
         ]
       },
       "rank": {
-        "globalRank": 3,
-        "categoryRank": 3,
-        "score": 114
+        "globalRank": 6,
+        "categoryRank": 6,
+        "score": 108
       }
     },
     {
@@ -313,15 +521,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 4,
-        "starsGained": 1651
+        "sourceRank": 7,
+        "starsGained": 3388
       },
       "metadata": {
         "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "language": "TypeScript",
         "topics": [],
-        "stars": 11480,
-        "forks": 1445,
+        "stars": 14811,
+        "forks": 1792,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -379,96 +587,92 @@
         ]
       },
       "rank": {
-        "globalRank": 4,
-        "categoryRank": 4,
-        "score": 112
+        "globalRank": 7,
+        "categoryRank": 7,
+        "score": 106
       }
     },
     {
-      "id": "koala73-worldmonitor",
-      "owner": "koala73",
-      "name": "worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "avatarUrl": "https://github.com/koala73.png",
+      "id": "alexsjones-llmfit",
+      "owner": "AlexsJones",
+      "name": "llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "avatarUrl": "https://github.com/AlexsJones.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 5,
-        "starsGained": 606
+        "sourceRank": 8,
+        "starsGained": 553
       },
       "metadata": {
-        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-        "language": "TypeScript",
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "language": "Rust",
         "topics": [],
-        "stars": 94052,
-        "forks": 14890,
+        "stars": 40689,
+        "forks": 2910,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
         "topLanguages": [
-          "TypeScript"
+          "Rust"
         ]
       },
       "readmeRef": {
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/koala73/worldmonitor/main/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/README.md"
       },
       "readmeSignals": {
-        "title": "World Monitor",
-        "summary": "README.zh-CN.md | README.ja-JP.md | README.ru.md Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wordmark identify the official site at https://www.worldmonitor.app, so please don't present a fork as the official site. Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing | Surface | Get it | Docs | | Web app | https://www.worldmonitor.app and the tech, finance, commodity, happy and energy variants | https://www.worldmonitor.app/docs/getting-started | | Desktop app Tauri | Windows, macOS and Linux downloads above | https://www.worldmon",
+        "title": "llmfit",
+        "summary": "Find out which open-source Large Language Models LLMs your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPUs, VRAM, and accelerator configuration to recommend models across popular quantizations. 🖧 New: cluster mode — plan what your GPU cluster serves, before you launch it. Point llmfit at a Kubernetes cluster llmfit cluster init --kubernetes, a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, lays one model out as replicas, or packs several different models onto the same nodes, and shows which GPUs each one takes with an estimate of concurrent sessions. Press K in the TUI, or run",
         "headings": [
-          "World Monitor",
-          "Ways to Use It",
-          "What It Does",
-          "Support Status",
-          "Quick Start",
-          "Tech Stack",
-          "Programmatic Access",
-          "Flight Data"
+          "llmfit",
+          "Features",
+          "Sister projects",
+          "Community",
+          "Documentation",
+          "Install",
+          "Windows",
+          "macOS / Linux"
         ],
-        "commands": [
-          "pip install worldmonitor-sdk\"></a>&nbsp;",
-          "npm install -g worldmonitor",
-          "pip install worldmonitor-sdk",
-          "npm install worldmonitor",
-          "npm install\nnpm run dev",
-          "npm install -g worldmonitor     # or install the"
-        ],
+        "commands": [],
         "keywords": [
-          "mcp",
-          "world monitor",
-          "ways to use it",
-          "what it does",
-          "support status"
+          "llm",
+          "model",
+          "llmfit",
+          "features",
+          "sister projects",
+          "community"
         ],
         "score": 100
       },
       "visual": {
         "kind": "readme_image",
-        "url": "https://skills.sh/b/koala73/worldmonitor",
-        "thumbUrl": "https://skills.sh/b/koala73/worldmonitor",
-        "alt": "skills.sh",
-        "sourceUrl": "https://skills.sh/b/koala73/worldmonitor",
+        "url": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/assets/demo.gif",
+        "thumbUrl": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/assets/demo.gif",
+        "alt": "llmfit demo: searching for a model, simulating different hardware, and planning a deployment",
+        "sourceUrl": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/assets/demo.gif",
         "promptHash": null
       },
       "classification": {
         "primaryCategoryId": "ai",
         "secondaryCategoryIds": [],
-        "confidence": 0.7,
+        "confidence": 0.8,
         "method": "rules",
         "reasons": [
-          "Matched mcp"
+          "Matched llm",
+          "Matched model"
         ],
         "signals": [
-          "mcp"
+          "llm",
+          "model"
         ]
       },
       "rank": {
-        "globalRank": 5,
-        "categoryRank": 5,
-        "score": 110
+        "globalRank": 8,
+        "categoryRank": 8,
+        "score": 104
       }
     },
     {
@@ -480,15 +684,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 6,
-        "starsGained": 78
+        "sourceRank": 9,
+        "starsGained": 672
       },
       "metadata": {
         "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
         "language": "TypeScript",
         "topics": [],
-        "stars": 53307,
-        "forks": 6372,
+        "stars": 53980,
+        "forks": 6605,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -546,92 +750,9 @@
         ]
       },
       "rank": {
-        "globalRank": 6,
-        "categoryRank": 6,
-        "score": 95.8
-      }
-    },
-    {
-      "id": "alexsjones-llmfit",
-      "owner": "AlexsJones",
-      "name": "llmfit",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "avatarUrl": "https://github.com/AlexsJones.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 7,
-        "starsGained": 193
-      },
-      "metadata": {
-        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-        "language": "Rust",
-        "topics": [],
-        "stars": 40120,
-        "forks": 2705,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Rust"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "llmfit",
-        "summary": "Find out which open-source Large Language Models LLMs your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPUs, VRAM, and accelerator configuration to recommend models across popular quantizations. 🖧 New: cluster mode — the biggest model your GPU cluster can serve. Point llmfit at a Kubernetes cluster llmfit cluster init --kubernetes, a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, shows which GPUs a tensor/pipeline-parallel layout would occupy, and estimates concurrent sessions. Press K in the TUI, or run llmfit cluster plan . docs/cluster.md",
-        "headings": [
-          "llmfit",
-          "Features",
-          "Sister projects",
-          "Community",
-          "Documentation",
-          "Install",
-          "Windows",
-          "macOS / Linux"
-        ],
-        "commands": [],
-        "keywords": [
-          "llm",
-          "model",
-          "llmfit",
-          "features",
-          "sister projects",
-          "community"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/assets/demo.gif",
-        "thumbUrl": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/assets/demo.gif",
-        "alt": "llmfit demo: searching for a model, simulating different hardware, and planning a deployment",
-        "sourceUrl": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/assets/demo.gif",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.8,
-        "method": "rules",
-        "reasons": [
-          "Matched llm",
-          "Matched model"
-        ],
-        "signals": [
-          "llm",
-          "model"
-        ]
-      },
-      "rank": {
-        "globalRank": 7,
-        "categoryRank": 7,
-        "score": 105.3
+        "globalRank": 9,
+        "categoryRank": 9,
+        "score": 102
       }
     },
     {
@@ -643,15 +764,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 8,
-        "starsGained": 579
+        "sourceRank": 10,
+        "starsGained": 676
       },
       "metadata": {
         "description": "The agent that grows with you",
         "language": "Python",
         "topics": [],
-        "stars": 271566,
-        "forks": 62352,
+        "stars": 272214,
+        "forks": 62486,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -709,247 +830,139 @@
         ]
       },
       "rank": {
-        "globalRank": 8,
-        "categoryRank": 8,
-        "score": 104
-      }
-    },
-    {
-      "id": "shiyu-coder-kronos",
-      "owner": "shiyu-coder",
-      "name": "Kronos",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "avatarUrl": "https://github.com/shiyu-coder.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 9,
-        "starsGained": 65
-      },
-      "metadata": {
-        "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-        "language": "Python",
-        "topics": [],
-        "stars": 49021,
-        "forks": 8143,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/shiyu-coder/Kronos/master/README.md"
-      },
-      "readmeSignals": {
-        "title": "Load from Hugging Face Hub",
-        "summary": "Kronos: A Foundation Model for the Language of Financial Markets Deutsch | Español | Français | 日本語 | 한국어 | Português | Русский | 中文 Kronos is the first open-source foundation model for financial candlesticks K-lines, trained on data from over 45 global exchanges. 📰 News 🚩 2025.11.10 Kronos has been accpeted by AAAI 2026. 🚩 2025.08.17 We have released the scripts for fine-tuning! Check them out to adapt Kronos to your own tasks. 🚩 2025.08.02 Our paper is now available on https://arxiv.org/abs/2508.02739! 📜 Introduction Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequences. Unlike general-purpose TSFMs, Kro",
-        "headings": [
-          "📰 News",
-          "📜 Introduction",
-          "✨ Live Demo",
-          "📦 Model Zoo",
-          "🚀 Getting Started",
-          "Installation",
-          "📈 Making Forecasts",
-          "Load from Hugging Face Hub"
-        ],
-        "commands": [
-          "pip install -r requirements.txt",
-          "pip install pyqlib"
-        ],
-        "keywords": [
-          "model",
-          "📰 news",
-          "📜 introduction",
-          "✨ live demo",
-          "📦 model zoo"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/shiyu-coder/Kronos/master/figures/overview.png",
-        "thumbUrl": "https://raw.githubusercontent.com/shiyu-coder/Kronos/master/figures/overview.png",
-        "alt": "shiyu-coder/Kronos",
-        "sourceUrl": "https://raw.githubusercontent.com/shiyu-coder/Kronos/master/figures/overview.png",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched model"
-        ],
-        "signals": [
-          "model"
-        ]
-      },
-      "rank": {
-        "globalRank": 9,
-        "categoryRank": 9,
-        "score": 88.5
-      }
-    },
-    {
-      "id": "mervinpraison-praisonai",
-      "owner": "MervinPraison",
-      "name": "PraisonAI",
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "avatarUrl": "https://github.com/MervinPraison.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 10,
-        "starsGained": 27
-      },
-      "metadata": {
-        "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-        "language": "Python",
-        "topics": [],
-        "stars": 10243,
-        "forks": 1847,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/MervinPraison/PraisonAI/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "PraisonAI",
-        "summary": "AI agents that run on your own computers, even fully offline. Private AI early access Private AI that earns trust one task at a time. Each task moves to your own AI only after it passes a test. If quality slips, it moves back automatically, and every step is recorded for regulators. For banks, insurers and hospitals. How the handover works · What's new Agents Python agent framework: teams, workflows, memory, tools. pip install praisonaiagents Your first agent Bot Your agent on Telegram, Discord, Slack and WhatsApp, 24/7. pip install \"praisonai-botgateway,bot\" praisonai-bot onboard Code An agent in your terminal that reads and edits your code. pip install praisonai-code praisonai-code code MC",
-        "headings": [
-          "PraisonAI",
-          "How it fits together",
-          "Quick start",
-          "Run fully offline",
-          "Start Ollama first (the app, or \"ollama serve\" in another terminal)",
-          "What you can build",
-          "The Five-Layer Agent Stack",
-          "Layer 1 · Prompt — *Did I say it clearly?*"
-        ],
-        "commands": [
-          "pip install praisonaiagents</code><br />",
-          "pip install \"praisonai-bot[gateway,bot]\"</code><br />",
-          "pip install praisonai-code</code><br />",
-          "pip install praisonai-mcp</code><br />",
-          "pip install \"praisonai-train[llm]\"</code><br />",
-          "pip install \"praisonai[dashboard]\"</code><br />"
-        ],
-        "keywords": [
-          "ai",
-          "agent",
-          "praisonai",
-          "how it fits together",
-          "quick start",
-          "run fully offline"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://img.youtube.com/vi/vLXobEN2Vc8/0.jpg",
-        "thumbUrl": "https://img.youtube.com/vi/vLXobEN2Vc8/0.jpg",
-        "alt": "Self Reflection",
-        "sourceUrl": "https://img.youtube.com/vi/vLXobEN2Vc8/0.jpg",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.8,
-        "method": "rules",
-        "reasons": [
-          "Matched ai",
-          "Matched agent"
-        ],
-        "signals": [
-          "ai",
-          "agent"
-        ]
-      },
-      "rank": {
         "globalRank": 10,
         "categoryRank": 10,
-        "score": 82.7
+        "score": 100
       }
     },
     {
-      "id": "antoniaci-blackbird",
-      "owner": "antoniaci",
-      "name": "blackbird",
-      "url": "https://github.com/antoniaci/blackbird",
-      "avatarUrl": "https://github.com/antoniaci.png",
+      "id": "qbittorrent-qbittorrent",
+      "owner": "qbittorrent",
+      "name": "qBittorrent",
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "avatarUrl": "https://github.com/qbittorrent.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 11,
-        "starsGained": 61
+        "starsGained": 110
       },
       "metadata": {
-        "description": "An OSINT tool to search for accounts by username and email in social networks.",
-        "language": "Python",
+        "description": "qBittorrent BitTorrent client",
+        "language": "C++",
         "topics": [],
-        "stars": 10763,
-        "forks": 1622,
+        "stars": 42562,
+        "forks": 5141,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
         "topLanguages": [
-          "Python"
+          "C++"
         ]
       },
       "readmeRef": {
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/antoniaci/blackbird/main/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/qbittorrent/qBittorrent/master/README.md"
       },
       "readmeSignals": {
-        "title": "Blackbird",
-        "summary": "Blackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low false positive rates and high-quality results. Features include smart filters, polished PDF/CSV exports, and fully automated analysis — all from a single CLI. You can also install Blackbird with https://github.com/OSINTVerseHQ/OTinstaller, a third-party installer. Report install problems on https://github.com/OSINTVerseHQ/OTinstaller/issues.",
+        "title": "qBittorrent - A BitTorrent client in Qt",
+        "summary": "qBittorrent is a BitTorrent client programmed in C++ / Qt that uses libtorrent sometimes called libtorrent-rasterbar by Arvid Norberg. It aims to be a good alternative to all other BitTorrent clients out there. qBittorrent is fast, stable and provides Unicode support as well as many features. The free IP to Country Lite database by DB-IP is used for resolving the countries of peers. The database is licensed under the Creative Commons Attribution 4.0 International License. Starting from v3.3.4 all source tarballs and binaries are signed. \\ The key currently used is 4096R/https://pgp.mit.edu/pks/lookup?op=get&search=0x6E4A2D025B7CC9A2 with fingerprint D8F3DA77AAC6741053599C136E4A2D025B7CC9A2. ",
         "headings": [
-          "Blackbird",
-          "Setup",
-          "OTinstaller (Linux)",
-          "Usage",
-          "✨ AI (Free)",
-          "More",
-          "Project Developer",
-          "WhatsMyName"
+          "qBittorrent - A BitTorrent client in Qt",
+          "Installation",
+          "License",
+          "PGP Public Key",
+          "Misc"
         ],
-        "commands": [
-          "pip install -r requirements.txt"
-        ],
+        "commands": [],
         "keywords": [
-          "ai",
-          "blackbird",
-          "setup",
-          "otinstaller (linux)",
-          "usage"
+          "cli",
+          "qbittorrent - a bittorrent client in qt",
+          "installation",
+          "license",
+          "pgp public key"
         ],
-        "score": 100
+        "score": 85
       },
       "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/antoniaci/blackbird/main/docs/.gitbook/assets/sherlockeye_cover.jpg",
-        "thumbUrl": "https://raw.githubusercontent.com/antoniaci/blackbird/main/docs/.gitbook/assets/sherlockeye_cover.jpg",
-        "alt": "SherlockEyeCover",
-        "sourceUrl": "https://raw.githubusercontent.com/antoniaci/blackbird/main/docs/.gitbook/assets/sherlockeye_cover.jpg",
-        "promptHash": null
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/qbittorrent/qBittorrent",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/qbittorrent/qBittorrent",
+        "alt": "qbittorrent/qBittorrent",
+        "sourceUrl": "https://github.com/qbittorrent/qBittorrent",
+        "promptHash": "sha256:eef0c70eaa8b"
+      },
+      "classification": {
+        "primaryCategoryId": "tools",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched cli"
+        ],
+        "signals": [
+          "cli"
+        ]
+      },
+      "rank": {
+        "globalRank": 11,
+        "categoryRank": 11,
+        "score": 89
+      }
+    },
+    {
+      "id": "openai-openai-cookbook",
+      "owner": "openai",
+      "name": "openai-cookbook",
+      "url": "https://github.com/openai/openai-cookbook",
+      "avatarUrl": "https://github.com/openai.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 12,
+        "starsGained": 70
+      },
+      "metadata": {
+        "description": "Examples and guides for using the OpenAI API",
+        "language": "Jupyter Notebook",
+        "topics": [],
+        "stars": 78064,
+        "forks": 13225,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Jupyter Notebook"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/openai/openai-cookbook/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "✨ Navigate at https://cookbook.openai.com Example code and guides for accomplishing common tasks with the https://platform.openai.com/docs/introduction. To run these examples, you'll need an OpenAI account and associated API key https://platform.openai.com/signup. Set an environment variable called OPENAIAPIKEY with your API key. Alternatively, in most IDEs such as Visual Studio Code, you can create an .env file at the root of your repo containing OPENAIAPIKEY= , which will be picked up by the notebooks. Most code examples are written in Python, though the concepts can be applied in any language.",
+        "headings": [
+          "License"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "license"
+        ],
+        "score": 65
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/openai/openai-cookbook",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/openai/openai-cookbook",
+        "alt": "openai/openai-cookbook",
+        "sourceUrl": "https://github.com/openai/openai-cookbook",
+        "promptHash": "sha256:3c86eef7a060"
       },
       "classification": {
         "primaryCategoryId": "ai",
@@ -964,70 +977,70 @@
         ]
       },
       "rank": {
-        "globalRank": 11,
-        "categoryRank": 11,
-        "score": 84.1
+        "globalRank": 12,
+        "categoryRank": 12,
+        "score": 83
       }
     },
     {
-      "id": "abhinavxd-libredesk",
-      "owner": "abhinavxd",
-      "name": "libredesk",
-      "url": "https://github.com/abhinavxd/libredesk",
-      "avatarUrl": "https://github.com/abhinavxd.png",
+      "id": "genymobile-scrcpy",
+      "owner": "Genymobile",
+      "name": "scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "avatarUrl": "https://github.com/Genymobile.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 12,
-        "starsGained": 247
+        "sourceRank": 13,
+        "starsGained": 310
       },
       "metadata": {
-        "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-        "language": "Go",
+        "description": "Display and control your Android device",
+        "language": "C",
         "topics": [],
-        "stars": 4076,
-        "forks": 491,
+        "stars": 157697,
+        "forks": 14481,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
         "topLanguages": [
-          "Go"
+          "C"
         ]
       },
       "readmeRef": {
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/abhinavxd/libredesk/main/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/Genymobile/scrcpy/master/README.md"
       },
       "readmeSignals": {
-        "title": "Download the compose file and sample config file in the current directory.",
-        "summary": "Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary. Visit https://libredesk.io for more info. Check out the https://demo.libredesk.io/. Shared inbox: Handle email, live chat, and WhatsApp conversations in one place. Live chat: Add a real-time chat widget to your website. WhatsApp: Connect a number through the Meta Cloud API. Inbox organization: Use teams, tags, custom statuses, custom attributes, snoozing, and search. Help center: Publish a searchable, multilingual knowledge base. AI assistant: Answer live chat questions using your knowledge base and hand conversations to an agent when needed. Agent copilot: Draft replies, su",
+        "title": "scrcpy (v5.1)",
+        "summary": "This application mirrors Android devices video and audio connected via USB or doc/connection.mdtcpip-wireless and allows control using the computer's keyboard and mouse. It does not require root access or an app installed on the device. It works on Linux, Windows, and macOS. doc/linux.md&nbsp; doc/windows.md&nbsp; doc/macos.md&nbsp; lightness: native, displays only the device screen performance: 30~120fps, depending on the device quality: 1920×1080 or above low latency: 35~70mslowlatency low startup time: ~1 second to display the first image non-intrusiveness: nothing is left installed on the Android device user benefits: no account, no ads, no internet required freedom: free and open source",
         "headings": [
-          "Features",
-          "Inbox and channels",
-          "Help center and AI",
-          "Workflow and reporting",
-          "Administration and integrations",
-          "Installation",
-          "Railway (1-click deploy)",
-          "Docker"
+          "scrcpy (v5.1)",
+          "Prerequisites",
+          "Get the app",
+          "Must-know tips",
+          "Usage examples",
+          "User documentation",
+          "Resources",
+          "Articles"
         ],
         "commands": [],
         "keywords": [
-          "features",
-          "inbox and channels",
-          "help center and ai",
-          "workflow and reporting"
+          "scrcpy (v5.1)",
+          "prerequisites",
+          "get the app",
+          "must-know tips"
         ],
         "score": 100
       },
       "visual": {
         "kind": "readme_image",
-        "url": "https://libredesk.io/hero-dark.png?v=1",
-        "thumbUrl": "https://libredesk.io/hero-dark.png?v=1",
-        "alt": "image",
-        "sourceUrl": "https://libredesk.io/hero-dark.png?v=1",
+        "url": "https://raw.githubusercontent.com/Genymobile/scrcpy/master/assets/screenshot-debian-600.jpg",
+        "thumbUrl": "https://raw.githubusercontent.com/Genymobile/scrcpy/master/assets/screenshot-debian-600.jpg",
+        "alt": "screenshot",
+        "sourceUrl": "https://raw.githubusercontent.com/Genymobile/scrcpy/master/assets/screenshot-debian-600.jpg",
         "promptHash": null
       },
       "classification": {
@@ -1041,9 +1054,9 @@
         "signals": []
       },
       "rank": {
-        "globalRank": 12,
-        "categoryRank": 12,
-        "score": 96
+        "globalRank": 13,
+        "categoryRank": 13,
+        "score": 94
       }
     }
   ],
@@ -1054,17 +1067,24 @@
       "label": "AI",
       "categoryId": "ai",
       "repoIds": [
+        "heygen-com-hyperframes",
         "mksglu-context-mode",
-        "dietrichgebert-ponytail",
-        "cloudflare-security-audit-skill",
+        "alishahryar1-free-claude-code",
         "twobirdsfly-hentai-park",
-        "koala73-worldmonitor",
         "alexsjones-llmfit",
-        "nousresearch-hermes-agent",
         "keygraphhq-shannon",
-        "shiyu-coder-kronos",
-        "antoniaci-blackbird",
-        "mervinpraison-praisonai"
+        "nousresearch-hermes-agent",
+        "openai-openai-cookbook"
+      ],
+      "sort": "score"
+    },
+    {
+      "id": "tools",
+      "type": "category",
+      "label": "工具",
+      "categoryId": "tools",
+      "repoIds": [
+        "qbittorrent-qbittorrent"
       ],
       "sort": "score"
     },
@@ -1074,18 +1094,21 @@
       "label": "Needs Review",
       "categoryId": "unclassified",
       "repoIds": [
-        "abhinavxd-libredesk"
+        "abhinavxd-libredesk",
+        "openai-skills",
+        "horizon-rust-horizon",
+        "genymobile-scrcpy"
       ],
       "sort": "score"
     }
   ],
   "health": {
     "status": "ok",
-    "candidateCount": 12,
-    "enrichedRepoCount": 12,
-    "unclassifiedRepoCount": 1,
+    "candidateCount": 13,
+    "enrichedRepoCount": 13,
+    "unclassifiedRepoCount": 4,
     "warnings": [
-      "9 repos used README images, 0 used Agnes images, 3 fell back to repository Open Graph covers"
+      "8 repos used README images, 0 used Agnes images, 5 fell back to repository Open Graph covers"
     ]
   }
 }
