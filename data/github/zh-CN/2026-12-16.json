@@ -1,0 +1,1055 @@
+{
+  "schemaVersion": "trendreader.daily.v1",
+  "packageId": "github-daily-All-2026-12-16",
+  "locale": "zh-CN",
+  "generatedAt": "2026-12-16T20:17:12.147Z",
+  "expiresAt": "2026-12-17T20:17:12.147Z",
+  "sourceWindow": {
+    "since": "daily",
+    "language": "All",
+    "spokenLanguageCode": null
+  },
+  "sources": [
+    {
+      "id": "github_trending_html",
+      "role": "candidate",
+      "status": "ok",
+      "itemCount": 12
+    }
+  ],
+  "taxonomy": {
+    "version": "2026-12-16",
+    "generatedAt": "2026-12-16T20:17:12.147Z",
+    "categories": [
+      {
+        "id": "ai",
+        "label": "AI",
+        "labelEn": "AI",
+        "icon": "bot",
+        "order": 20
+      },
+      {
+        "id": "tools",
+        "label": "工具",
+        "labelEn": "Tools",
+        "icon": "wrench",
+        "order": 100
+      },
+      {
+        "id": "frontend",
+        "label": "前端",
+        "labelEn": "Frontend",
+        "icon": "layout",
+        "order": 140
+      },
+      {
+        "id": "backend",
+        "label": "后端",
+        "labelEn": "Backend",
+        "icon": "server",
+        "order": 110
+      },
+      {
+        "id": "unclassified",
+        "label": "Needs Review",
+        "labelEn": "Needs Review",
+        "icon": "circle-help",
+        "order": 999
+      }
+    ]
+  },
+  "repos": [
+    {
+      "id": "openai-plugins",
+      "owner": "openai",
+      "name": "plugins",
+      "url": "https://github.com/openai/plugins",
+      "avatarUrl": "https://github.com/openai.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 1,
+        "starsGained": 621
+      },
+      "metadata": {
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "topics": [],
+        "stars": 9929,
+        "forks": 1253,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "JavaScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/openai/plugins/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Plugins",
+        "summary": "This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp.json, plugin-level agents/, commands/, hooks.json, assets/, and other supporting files. The default marketplace lives at .agents/plugins/marketplace.json and points at the standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include:",
+        "headings": [
+          "Plugins"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "plugins"
+        ],
+        "score": 65
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/openai/plugins",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/openai/plugins",
+        "alt": "openai/plugins",
+        "sourceUrl": "https://github.com/openai/plugins",
+        "promptHash": "sha256:c027108304fb"
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 1,
+        "categoryRank": 1,
+        "score": 118
+      }
+    },
+    {
+      "id": "danieldaeschle-rusty-teams",
+      "owner": "danieldaeschle",
+      "name": "rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "avatarUrl": "https://github.com/danieldaeschle.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 2,
+        "starsGained": 830
+      },
+      "metadata": {
+        "description": "A fast, native Microsoft Teams chat client.",
+        "language": "Rust",
+        "topics": [],
+        "stars": 2499,
+        "forks": 287,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Rust"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Rusty Teams",
+        "summary": "A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. install · features · how-it-works · ROADMAP.md · https://discord.gg/SPQQp3DCH Download the build for your platform from https://github.com/danieldaeschle/rusty-teams/releases and sign in with your work account. Works in company tenants: just sign in with your work account. Nothing to register, it uses the Teams web app your account may already use. Starts from a local cache, then syncs live over the Teams realtime socket. Never sees your password. The Microsoft session stays in the sign-in browser profile; Google Calendar refresh tokens go to the OS keyring.",
+        "headings": [
+          "Rusty Teams",
+          "Install",
+          "Features",
+          "Platforms",
+          "How it works",
+          "Build from source",
+          "Contributors",
+          "Maintainers"
+        ],
+        "commands": [],
+        "keywords": [
+          "cli",
+          "rusty teams",
+          "install",
+          "features",
+          "platforms"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/site/assets/img/promo-youtube.jpg",
+        "thumbUrl": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/site/assets/img/promo-youtube.jpg",
+        "alt": "Rusty Teams product tour on YouTube",
+        "sourceUrl": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/site/assets/img/promo-youtube.jpg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "tools",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched cli"
+        ],
+        "signals": [
+          "cli"
+        ]
+      },
+      "rank": {
+        "globalRank": 2,
+        "categoryRank": 2,
+        "score": 116
+      }
+    },
+    {
+      "id": "heygen-com-hyperframes",
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "avatarUrl": "https://github.com/heygen-com.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 3,
+        "starsGained": 2126
+      },
+      "metadata": {
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 108350,
+        "forks": 10203,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "or, with no picker (scripts, CI):",
+        "summary": "The open-source AI video editor: create, edit, remake. Write HTML. Render video. Built for agents. Quickstart · Showcase · Catalog · Docs · Discord · X · YouTube HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a faster cut or new captions, and it changes just that. Underneath, HyperFrames is a free, open-source framework Apache 2.0 for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor with skills, or as",
+        "headings": [
+          "Four ways to use it",
+          "Made with HyperFrames",
+          "What you can make",
+          "Quick start for developers",
+          "Give your coding agent the skills (recommended)",
+          "or, with no picker (scripts, CI):",
+          "Agent skills marketplace",
+          "Agents that use .agents/plugins/marketplace.json:"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "four ways to use it",
+          "made with hyperframes",
+          "what you can make",
+          "quick start for developers"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/docs/readme/try-in-browser.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/docs/readme/try-in-browser.svg",
+        "alt": "Try it free in your browser",
+        "sourceUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/docs/readme/try-in-browser.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 3,
+        "categoryRank": 3,
+        "score": 114
+      }
+    },
+    {
+      "id": "shanraisshan-claude-code-best-practice",
+      "owner": "shanraisshan",
+      "name": "claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "avatarUrl": "https://github.com/shanraisshan.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 4,
+        "starsGained": 899
+      },
+      "metadata": {
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "topics": [],
+        "stars": 71105,
+        "forks": 7015,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "HTML"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "claude-code-best-practice",
+        "summary": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect best-practice/ implementation/ orchestration-workflow/orchestration-workflow.md https://code.claude.com/docs -tips-and-tricks -subscribe Boris Cherny on X tweet 1 · tweet 2 · tweet 3 | Feature | Location | Description | https://code.claude.com/docs/en/sub-agents | .claude/agents/ .md | best-practice/claude-subagents.md implementation/claude-subagents-implementation.md | https://code.claude.com/docs/en/commands | .claude/commands/ .md | best-practice/claude-commands.md implementation/claude-commands-implementation.md | https://code.claude.com/docs/en/skills | .claude/skills/ /SKILL.md | best-prac",
+        "headings": [
+          "claude-code-best-practice",
+          "🧠 CONCEPTS",
+          "🔥 Hot",
+          "<a href=\"orchestration-workflow/orchestration-workflow.md\"><img src=\"!/tags/orchestration-workflow-hd.svg\" alt=\"Orchestration Workflow\"></a>",
+          "⚙️ DEVELOPMENT WORKFLOWS",
+          "Others",
+          "🔀 CROSS-MODEL WORKFLOWS",
+          "🧰 SKILL COLLECTIONS"
+        ],
+        "commands": [],
+        "keywords": [
+          "agent",
+          "claude-code-best-practice",
+          "🧠 concepts",
+          "🔥 hot",
+          "<a href=\"orchestration-workflow/orchestration-workflow.md\"><img src=\"!/tags/orchestration-workflow-hd.svg\" alt=\"orchestration workflow\"></a>"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/!/tags/best-practice.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/!/tags/best-practice.svg",
+        "alt": "Best Practice",
+        "sourceUrl": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/!/tags/best-practice.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 4,
+        "categoryRank": 4,
+        "score": 112
+      }
+    },
+    {
+      "id": "mattpocock-skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "url": "https://github.com/mattpocock/skills",
+      "avatarUrl": "https://github.com/mattpocock.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 5,
+        "starsGained": 1313
+      },
+      "metadata": {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "stars": 349440,
+        "forks": 29678,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Shell"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/mattpocock/skills/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Skills For Real Engineers",
+        "summary": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter:",
+        "headings": [
+          "Skills For Real Engineers",
+          "Installation (30-second setup)",
+          "1. Get the skills",
+          "2. Run `/setup-matt-pocock-skills`",
+          "3. Bam - you're ready to go.",
+          "Why These Skills Exist",
+          "#1: The Agent Didn't Do What I Want",
+          "#2: The Agent Is Way Too Verbose"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "agent",
+          "skills for real engineers",
+          "installation (30-second setup)",
+          "1. get the skills",
+          "2. run `/setup-matt-pocock-skills`"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://skills.sh/b/mattpocock/skills",
+        "thumbUrl": "https://skills.sh/b/mattpocock/skills",
+        "alt": "skills.sh",
+        "sourceUrl": "https://skills.sh/b/mattpocock/skills",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 5,
+        "categoryRank": 5,
+        "score": 110
+      }
+    },
+    {
+      "id": "bittersecurity-decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "avatarUrl": "https://github.com/BitterSecurity.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 6,
+        "starsGained": 2615
+      },
+      "metadata": {
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "topics": [],
+        "stars": 17666,
+        "forks": 3114,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Project status: We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image. The web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place. You can watch the agents use them live, right from your browser. These commands install the current OSS release. The launcher starts the services on your machine with Docker Compose and opens the terminal CLI.",
+        "headings": [
+          "Coming soon: Self-hosted web workspace",
+          "WEB DEMO",
+          "Install",
+          "Inside the interactive CLI",
+          "Use from Claude Code or Codex",
+          "Use as a library (pip)",
+          "Benchmark",
+          "What is Decepticon?"
+        ],
+        "commands": [
+          "pip install decepticon              # core SDK",
+          "pip install \"decepticon[neo4j]\"     # + the knowledge-graph attack-chain tools"
+        ],
+        "keywords": [
+          "agent",
+          "coming soon: self-hosted web workspace",
+          "web demo",
+          "install",
+          "inside the interactive cli"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/web-preview/01-workspace.png",
+        "thumbUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/web-preview/01-workspace.png",
+        "alt": "Decepticon workspace replay",
+        "sourceUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/web-preview/01-workspace.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 6,
+        "categoryRank": 6,
+        "score": 108
+      }
+    },
+    {
+      "id": "zaneris-passenger",
+      "owner": "Zaneris",
+      "name": "passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "avatarUrl": "https://github.com/Zaneris.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 7,
+        "starsGained": 521
+      },
+      "metadata": {
+        "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+        "language": "C#",
+        "topics": [],
+        "stars": 1822,
+        "forks": 133,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "C#"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/Zaneris/passenger/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Passenger",
+        "summary": "Debugger, profiler and Hot Reload, built in. The free IDE for C and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query and edit your databases, watch your XAML take shape as you type, and debug every service of a compose file or an Aspire app. Your coding agent can use all of it too. Built on .NET 11, it reads C 15 and steps runtime async as written net-11-and-c-15. Free and open source under MIT, for Windows, macOS and Linux installing, in English and ten more languages in-your-language.",
+        "headings": [
+          "Passenger",
+          "What it does",
+          ".NET 11 and C# 15",
+          "Debugging",
+          "Profiling",
+          "Designers and XAML",
+          "Containers and Aspire",
+          "Web apps and their data"
+        ],
+        "commands": [],
+        "keywords": [
+          "agent",
+          "mcp",
+          "passenger",
+          "what it does",
+          ".net 11 and c# 15",
+          "debugging"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/Zaneris/passenger/main/site/images/step-back-dark.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/Zaneris/passenger/main/site/images/step-back-dark.webp",
+        "alt": "Passenger stopped on an unhandled exception in a C# method: the exception",
+        "sourceUrl": "https://raw.githubusercontent.com/Zaneris/passenger/main/site/images/step-back-dark.webp",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched agent",
+          "Matched mcp"
+        ],
+        "signals": [
+          "agent",
+          "mcp"
+        ]
+      },
+      "rank": {
+        "globalRank": 7,
+        "categoryRank": 7,
+        "score": 106
+      }
+    },
+    {
+      "id": "horizon-rust-horizon",
+      "owner": "horizon-rust",
+      "name": "horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "avatarUrl": "https://github.com/horizon-rust.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 8,
+        "starsGained": 1040
+      },
+      "metadata": {
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "language": "Rust",
+        "topics": [],
+        "stars": 14718,
+        "forks": 2601,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Rust"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/horizon-rust/horizon/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are not Horizon. See official download sources . Install guide · Docs · Mods · SMP · Discord Official SMP: play.playhorizon.dev Running on Horizon's Rust server. Join with Horizon or any Minecraft: Java Edition 26.3 client. Against Java Edition with Sodium, Lithium, FerriteCore and ImmediatelyFast on a Ryzen 7 9800X3D with an RTX 5080. More computers on the benchmarks page .",
+        "headings": [],
+        "commands": [],
+        "keywords": [],
+        "score": 60
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/horizon-rust/horizon/main/docs/media/readme/title-light.png",
+        "thumbUrl": "https://raw.githubusercontent.com/horizon-rust/horizon/main/docs/media/readme/title-light.png",
+        "alt": "Horizon",
+        "sourceUrl": "https://raw.githubusercontent.com/horizon-rust/horizon/main/docs/media/readme/title-light.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 8,
+        "categoryRank": 8,
+        "score": 104
+      }
+    },
+    {
+      "id": "jamwithai-production-agentic-rag-course",
+      "owner": "jamwithai",
+      "name": "production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "avatarUrl": "https://github.com/jamwithai.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 9,
+        "starsGained": 170
+      },
+      "metadata": {
+        "description": "",
+        "language": "Python",
+        "topics": [],
+        "stars": 10836,
+        "forks": 2346,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/jamwithai/production-agentic-rag-course/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "The Mother of AI Project",
+        "summary": "The Mother of AI Project Phase 1 RAG Systems: arXiv Paper Curator A Learner-Focused Journey into Production RAG Systems Learn to build modern AI systems from the ground up through hands-on implementation Master the most in-demand AI engineering skills: RAG Retrieval-Augmented Generation This is a learner-focused project where you'll build a complete research assistant system that automatically fetches academic papers, understands their content, and answers your research questions using advanced RAG techniques. The arXiv Paper Curator will teach you to build a production-grade RAG system using industry best practices. Unlike tutorials that jump straight to vector search, we follow the profess",
+        "headings": [
+          "The Mother of AI Project",
+          "Phase 1 RAG Systems: arXiv Paper Curator",
+          "📖 About This Course",
+          "**🎓 What You'll Build**",
+          "🏗️ System Architecture Evolution",
+          "Week 7: Agentic RAG & Telegram Bot Integration",
+          "LangGraph Agentic RAG Workflow",
+          "🚀 Quick Start"
+        ],
+        "commands": [],
+        "keywords": [
+          "agent",
+          "the mother of ai project",
+          "phase 1 rag systems: arxiv paper curator",
+          "📖 about this course",
+          "**🎓 what you'll build**"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/jamwithai/production-agentic-rag-course/main/static/mother_of_ai_project_rag_architecture.gif",
+        "thumbUrl": "https://raw.githubusercontent.com/jamwithai/production-agentic-rag-course/main/static/mother_of_ai_project_rag_architecture.gif",
+        "alt": "RAG Architecture",
+        "sourceUrl": "https://raw.githubusercontent.com/jamwithai/production-agentic-rag-course/main/static/mother_of_ai_project_rag_architecture.gif",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 9,
+        "categoryRank": 9,
+        "score": 99
+      }
+    },
+    {
+      "id": "vllm-project-vllm-ascend",
+      "owner": "vllm-project",
+      "name": "vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "avatarUrl": "https://github.com/vllm-project.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 10,
+        "starsGained": 6
+      },
+      "metadata": {
+        "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+        "language": "Python",
+        "topics": [],
+        "stars": 3336,
+        "forks": 3054,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/vllm-project/vllm-ascend/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "| About Ascend | Documentation | Support Matrix | SIG-Ascend | Users Forum | Weekly Meeting | 2026/12 We released the new post release https://github.com/vllm-project/vllm-ascend/releases/tag/v0.30.0.post2! Please follow the https://docs.vllm.ai/projects/ascend/en/v0.30.0/ to start using vLLM Ascend Plugin on Ascend. 2026/10 We released the new official version https://github.com/vllm-project/vllm-ascend/releases/tag/v0.30.0! Please follow the https://docs.vllm.ai/projects/ascend/en/v0.30.0/ to start using vLLM Ascend Plugin on Ascend. 2026/08 We released the new official version https://github.com/vllm-project/vllm-ascend/releases/tag/v0.23.0! Please follow the https://docs.vllm.ai/projects",
+        "headings": [
+          "Overview",
+          "DeepWiki",
+          "Blog",
+          "Prerequisites",
+          "Accessing Ascend NPU",
+          "Getting Started",
+          "Branch",
+          "Contributing"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "llm",
+          "overview",
+          "deepwiki",
+          "blog",
+          "prerequisites"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/vllm-project/vllm-ascend",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/vllm-project/vllm-ascend",
+        "alt": "vllm-project/vllm-ascend",
+        "sourceUrl": "https://github.com/vllm-project/vllm-ascend",
+        "promptHash": "sha256:143a1b1e6711"
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched llm"
+        ],
+        "signals": [
+          "ai",
+          "llm"
+        ]
+      },
+      "rank": {
+        "globalRank": 10,
+        "categoryRank": 10,
+        "score": 80.6
+      }
+    },
+    {
+      "id": "aquasecurity-trivy",
+      "owner": "aquasecurity",
+      "name": "trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "avatarUrl": "https://github.com/aquasecurity.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 11,
+        "starsGained": 77
+      },
+      "metadata": {
+        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "language": "Go",
+        "topics": [],
+        "stars": 40421,
+        "forks": 1058,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Go"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/aquasecurity/trivy/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Trivy pronunciationpronunciation is a comprehensive and versatile security scanner. Trivy has scanners that look for security issues, and targets where it can find those issues. Container Image Filesystem Git Repository remote Virtual Machine Image Kubernetes OS packages and software dependencies in use SBOM Known vulnerabilities CVEs IaC issues and misconfigurations Sensitive information and secrets Software licenses Trivy supports most popular programming languages, operating systems, and platforms. For a complete list, see the Scanning Coverage page. To learn more, go to the Trivy homepagehomepage for feature highlights, or to the Documentation sitedocs for detailed information.",
+        "headings": [
+          "Quick Start",
+          "Get Trivy",
+          "Canary builds",
+          "General usage",
+          "FAQ",
+          "How to pronounce the name \"Trivy\"?",
+          "Want more? Check out Aqua",
+          "Community"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "quick start",
+          "get trivy",
+          "canary builds",
+          "general usage"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/aquasecurity/trivy/main/docs/imgs/trivy-k8s.png",
+        "thumbUrl": "https://raw.githubusercontent.com/aquasecurity/trivy/main/docs/imgs/trivy-k8s.png",
+        "alt": "k8s summary",
+        "sourceUrl": "https://raw.githubusercontent.com/aquasecurity/trivy/main/docs/imgs/trivy-k8s.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 11,
+        "categoryRank": 11,
+        "score": 85.7
+      }
+    },
+    {
+      "id": "gofiber-fiber",
+      "owner": "gofiber",
+      "name": "fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "avatarUrl": "https://github.com/gofiber.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 12,
+        "starsGained": 124
+      },
+      "metadata": {
+        "description": "⚡️ Express inspired web framework written in Go",
+        "language": "Go",
+        "topics": [],
+        "stars": 40619,
+        "forks": 2293,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Go"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/gofiber/fiber/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Fiber is an Express inspired web framework built on top of Fasthttp , the fastest HTTP engine for Go . Designed to ease things up for fast development with zero memory allocation and performance in mind. Tool Sponsors - supporting Fiber with free IDE licenses and AI credits &nbsp; &nbsp; Fiber requires Go version 1.26 or higher to run. If you need to install or upgrade Go, visit the https://go.dev/dl/. To start setting up your project, create a new directory for your project and navigate into it. Then, initialize your project with Go modules by executing the following command in your terminal:",
+        "headings": [
+          "⚙️ Installation",
+          "🚚 Migrate",
+          "⚡️ Quickstart",
+          "Zero Allocation",
+          "🤖 Benchmarks",
+          "🎯 Features",
+          "💡 Philosophy",
+          "⚠️ Limitations"
+        ],
+        "commands": [],
+        "keywords": [
+          "⚙️ installation",
+          "🚚 migrate",
+          "⚡️ quickstart",
+          "zero allocation"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/gofiber/.github/main/assets/sponsors/blacksmith.png",
+        "thumbUrl": "https://raw.githubusercontent.com/gofiber/.github/main/assets/sponsors/blacksmith.png",
+        "alt": "Blacksmith",
+        "sourceUrl": "https://raw.githubusercontent.com/gofiber/.github/main/assets/sponsors/blacksmith.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 12,
+        "categoryRank": 12,
+        "score": 88.4
+      }
+    }
+  ],
+  "views": [
+    {
+      "id": "ai",
+      "type": "category",
+      "label": "AI",
+      "categoryId": "ai",
+      "repoIds": [
+        "openai-plugins",
+        "heygen-com-hyperframes",
+        "shanraisshan-claude-code-best-practice",
+        "mattpocock-skills",
+        "bittersecurity-decepticon",
+        "zaneris-passenger",
+        "jamwithai-production-agentic-rag-course",
+        "aquasecurity-trivy",
+        "vllm-project-vllm-ascend"
+      ],
+      "sort": "score"
+    },
+    {
+      "id": "tools",
+      "type": "category",
+      "label": "工具",
+      "categoryId": "tools",
+      "repoIds": [
+        "danieldaeschle-rusty-teams"
+      ],
+      "sort": "score"
+    },
+    {
+      "id": "unclassified",
+      "type": "review",
+      "label": "Needs Review",
+      "categoryId": "unclassified",
+      "repoIds": [
+        "horizon-rust-horizon",
+        "gofiber-fiber"
+      ],
+      "sort": "score"
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "candidateCount": 12,
+    "enrichedRepoCount": 12,
+    "unclassifiedRepoCount": 2,
+    "warnings": [
+      "10 repos used README images, 0 used Agnes images, 2 fell back to repository Open Graph covers"
+    ]
+  }
+}
