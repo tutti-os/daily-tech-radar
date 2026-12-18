@@ -1,0 +1,1146 @@
+{
+  "schemaVersion": "trendreader.daily.v1",
+  "packageId": "github-daily-All-2026-12-18",
+  "locale": "zh-CN",
+  "generatedAt": "2026-12-18T20:16:38.963Z",
+  "expiresAt": "2026-12-19T20:16:38.963Z",
+  "sourceWindow": {
+    "since": "daily",
+    "language": "All",
+    "spokenLanguageCode": null
+  },
+  "sources": [
+    {
+      "id": "github_trending_html",
+      "role": "candidate",
+      "status": "ok",
+      "itemCount": 13
+    }
+  ],
+  "taxonomy": {
+    "version": "2026-12-18",
+    "generatedAt": "2026-12-18T20:16:38.963Z",
+    "categories": [
+      {
+        "id": "ai",
+        "label": "AI",
+        "labelEn": "AI",
+        "icon": "bot",
+        "order": 20
+      },
+      {
+        "id": "tools",
+        "label": "工具",
+        "labelEn": "Tools",
+        "icon": "wrench",
+        "order": 100
+      },
+      {
+        "id": "frontend",
+        "label": "前端",
+        "labelEn": "Frontend",
+        "icon": "layout",
+        "order": 140
+      },
+      {
+        "id": "backend",
+        "label": "后端",
+        "labelEn": "Backend",
+        "icon": "server",
+        "order": 110
+      },
+      {
+        "id": "unclassified",
+        "label": "Needs Review",
+        "labelEn": "Needs Review",
+        "icon": "circle-help",
+        "order": 999
+      }
+    ]
+  },
+  "repos": [
+    {
+      "id": "mattpocock-skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "url": "https://github.com/mattpocock/skills",
+      "avatarUrl": "https://github.com/mattpocock.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 1,
+        "starsGained": 1242
+      },
+      "metadata": {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "stars": 351914,
+        "forks": 29841,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Shell"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/mattpocock/skills/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Skills For Real Engineers",
+        "summary": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter:",
+        "headings": [
+          "Skills For Real Engineers",
+          "Installation (30-second setup)",
+          "1. Get the skills",
+          "2. Run `/setup-matt-pocock-skills`",
+          "3. Bam - you're ready to go.",
+          "Why These Skills Exist",
+          "#1: The Agent Didn't Do What I Want",
+          "#2: The Agent Is Way Too Verbose"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "agent",
+          "skills for real engineers",
+          "installation (30-second setup)",
+          "1. get the skills",
+          "2. run `/setup-matt-pocock-skills`"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://skills.sh/b/mattpocock/skills",
+        "thumbUrl": "https://skills.sh/b/mattpocock/skills",
+        "alt": "skills.sh",
+        "sourceUrl": "https://skills.sh/b/mattpocock/skills",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 1,
+        "categoryRank": 1,
+        "score": 118
+      }
+    },
+    {
+      "id": "leonxlnx-cinetic",
+      "owner": "Leonxlnx",
+      "name": "cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "avatarUrl": "https://github.com/Leonxlnx.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 2,
+        "starsGained": 768
+      },
+      "metadata": {
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 3822,
+        "forks": 262,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/Leonxlnx/cinetic/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it. This one-minute showcase was made with Studio. The clips are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Choose one installation method. For the standalone skill, run this in your terminal.",
+        "headings": [
+          "Install Studio",
+          "Codex and Claude Code plugins",
+          "Rendering locally",
+          "Inside the launch film",
+          "Try a brief",
+          "Inside v3",
+          "See the effects in motion",
+          "Contributing"
+        ],
+        "commands": [
+          "pip install numpy scipy skia-python uharfbuzz opencv-python-headless"
+        ],
+        "keywords": [
+          "agent",
+          "install studio",
+          "codex and claude code plugins",
+          "rendering locally",
+          "inside the launch film"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
+        "thumbUrl": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
+        "alt": "Cinetic v3 · Motion design for coding agents. A wall of moving pictures folds into the Cinetic mark.",
+        "sourceUrl": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 2,
+        "categoryRank": 2,
+        "score": 116
+      }
+    },
+    {
+      "id": "openai-plugins",
+      "owner": "openai",
+      "name": "plugins",
+      "url": "https://github.com/openai/plugins",
+      "avatarUrl": "https://github.com/openai.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 3,
+        "starsGained": 1117
+      },
+      "metadata": {
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "topics": [],
+        "stars": 11934,
+        "forks": 1400,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "JavaScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/openai/plugins/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Plugins",
+        "summary": "This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp.json, plugin-level agents/, commands/, hooks.json, assets/, and other supporting files. The default marketplace lives at .agents/plugins/marketplace.json and points at the standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include:",
+        "headings": [
+          "Plugins"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "plugins"
+        ],
+        "score": 65
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/openai/plugins",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/openai/plugins",
+        "alt": "openai/plugins",
+        "sourceUrl": "https://github.com/openai/plugins",
+        "promptHash": "sha256:c027108304fb"
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 3,
+        "categoryRank": 3,
+        "score": 114
+      }
+    },
+    {
+      "id": "php-php-src",
+      "owner": "php",
+      "name": "php-src",
+      "url": "https://github.com/php/php-src",
+      "avatarUrl": "https://github.com/php.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 4,
+        "starsGained": 41
+      },
+      "metadata": {
+        "description": "The PHP Interpreter",
+        "language": "C",
+        "topics": [],
+        "stars": 41971,
+        "forks": 8564,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "C"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/php/php-src/master/README.md"
+      },
+      "readmeSignals": {
+        "title": "The PHP Interpreter",
+        "summary": "PHP is a popular general-purpose scripting language that is especially suited to web development. Fast, flexible and pragmatic, PHP powers everything from your blog to the most popular websites in the world. PHP is distributed under the LICENSE SPDX-License-Identifier: BSD-3-Clause. The PHP manual is available at https://www.php.net/docs. Prebuilt packages and binaries can be used to get up and running fast with PHP. For Windows, the PHP binaries can be obtained from https://windows.php.net. After extracting the archive the .exe files are ready to use. For other systems, see the https://www.php.net/install.",
+        "headings": [
+          "The PHP Interpreter",
+          "Documentation",
+          "Installation",
+          "Prebuilt packages and binaries",
+          "Building PHP source code",
+          "For development",
+          "For production",
+          "Testing PHP source code"
+        ],
+        "commands": [],
+        "keywords": [
+          "the php interpreter",
+          "documentation",
+          "installation",
+          "prebuilt packages and binaries"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/php/php-src",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/php/php-src",
+        "alt": "php/php-src",
+        "sourceUrl": "https://github.com/php/php-src",
+        "promptHash": "sha256:1e2dc9030634"
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 4,
+        "categoryRank": 4,
+        "score": 96.1
+      }
+    },
+    {
+      "id": "google-gemini-gemini-skills",
+      "owner": "google-gemini",
+      "name": "gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "avatarUrl": "https://github.com/google-gemini.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 5,
+        "starsGained": 711
+      },
+      "metadata": {
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "language": "Python",
+        "topics": [],
+        "stars": 6516,
+        "forks": 673,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/google-gemini/gemini-skills/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Gemini API skills",
+        "summary": "A library of skills for the Gemini API, SDK and model interactions. LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best practices like https://aistudio.google.com/docs/thought-signatures.md or SDK changes. Our evaluations found that adding this skill improved an agent's ability to generate correct API code following best practices to 87% with Gemini 3",
+        "headings": [
+          "Gemini API skills",
+          "About",
+          "Performance",
+          "Skills in this repo",
+          "Installation",
+          "Using [Vercel skills CLI](https://skills.sh)",
+          "Interactively browse and install skills.",
+          "Install a specific skill (e.g., gemini-api-dev)."
+        ],
+        "commands": [],
+        "keywords": [
+          "agent",
+          "model",
+          "gemini api skills",
+          "about",
+          "performance",
+          "skills in this repo"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/google-gemini/gemini-skills",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/google-gemini/gemini-skills",
+        "alt": "google-gemini/gemini-skills",
+        "sourceUrl": "https://github.com/google-gemini/gemini-skills",
+        "promptHash": "sha256:6ed4a303509f"
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched agent",
+          "Matched model"
+        ],
+        "signals": [
+          "agent",
+          "model"
+        ]
+      },
+      "rank": {
+        "globalRank": 5,
+        "categoryRank": 5,
+        "score": 110
+      }
+    },
+    {
+      "id": "commaai-openpilot",
+      "owner": "commaai",
+      "name": "openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "avatarUrl": "https://github.com/commaai.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 6,
+        "starsGained": 715
+      },
+      "metadata": {
+        "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "language": "Python",
+        "topics": [],
+        "stars": 65776,
+        "forks": 11611,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/commaai/openpilot/master/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash <curl -fsSL openpilot.comma.ai To use openpilot in a car, you need four things: 1. Supported Device: a comma four, available at https://comma.ai/shop/comma-four. 2. Software: The setup procedure for the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of docs/CARS.md. 4. Car Harness: You will also need a https://comma.ai/shop/car-harness to connect your comma four to your ca",
+        "headings": [
+          "Using openpilot in a car",
+          "Branches",
+          "To start developing openpilot",
+          "Safety and Testing"
+        ],
+        "commands": [],
+        "keywords": [
+          "using openpilot in a car",
+          "branches",
+          "to start developing openpilot",
+          "safety and testing"
+        ],
+        "score": 80
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://github.com/commaai/openpilot/assets/8762862/2f7112ae-f748-4f39-b617-fabd689c3772",
+        "thumbUrl": "https://github.com/commaai/openpilot/assets/8762862/2f7112ae-f748-4f39-b617-fabd689c3772",
+        "alt": "commaai/openpilot",
+        "sourceUrl": "https://github.com/commaai/openpilot/assets/8762862/2f7112ae-f748-4f39-b617-fabd689c3772",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 6,
+        "categoryRank": 6,
+        "score": 108
+      }
+    },
+    {
+      "id": "shanraisshan-claude-code-best-practice",
+      "owner": "shanraisshan",
+      "name": "claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "avatarUrl": "https://github.com/shanraisshan.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 7,
+        "starsGained": 1179
+      },
+      "metadata": {
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "topics": [],
+        "stars": 73388,
+        "forks": 7137,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "HTML"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "claude-code-best-practice",
+        "summary": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect best-practice/ implementation/ orchestration-workflow/orchestration-workflow.md https://code.claude.com/docs -tips-and-tricks -subscribe Boris Cherny on X tweet 1 · tweet 2 · tweet 3 | Feature | Location | Description | https://code.claude.com/docs/en/sub-agents | .claude/agents/ .md | best-practice/claude-subagents.md implementation/claude-subagents-implementation.md | https://code.claude.com/docs/en/commands | .claude/commands/ .md | best-practice/claude-commands.md implementation/claude-commands-implementation.md | https://code.claude.com/docs/en/skills | .claude/skills/ /SKILL.md | best-prac",
+        "headings": [
+          "claude-code-best-practice",
+          "🧠 CONCEPTS",
+          "🔥 Hot",
+          "<a href=\"orchestration-workflow/orchestration-workflow.md\"><img src=\"!/tags/orchestration-workflow-hd.svg\" alt=\"Orchestration Workflow\"></a>",
+          "⚙️ DEVELOPMENT WORKFLOWS",
+          "Others",
+          "🔀 CROSS-MODEL WORKFLOWS",
+          "🧰 SKILL COLLECTIONS"
+        ],
+        "commands": [],
+        "keywords": [
+          "agent",
+          "claude-code-best-practice",
+          "🧠 concepts",
+          "🔥 hot",
+          "<a href=\"orchestration-workflow/orchestration-workflow.md\"><img src=\"!/tags/orchestration-workflow-hd.svg\" alt=\"orchestration workflow\"></a>"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/!/tags/best-practice.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/!/tags/best-practice.svg",
+        "alt": "Best Practice",
+        "sourceUrl": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/!/tags/best-practice.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 7,
+        "categoryRank": 7,
+        "score": 106
+      }
+    },
+    {
+      "id": "obra-superpowers",
+      "owner": "obra",
+      "name": "superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "avatarUrl": "https://github.com/obra.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 8,
+        "starsGained": 715
+      },
+      "metadata": {
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "topics": [],
+        "stars": 340359,
+        "forks": 30298,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Shell"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/obra/superpowers/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Superpowers",
+        "summary": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. how-it-works commercial-services installation claude-code antigravity codex-app codex-cli cursor devin-cli factory-droid gemini-cli github-copilot-cli grok-build-cli kimi-code opencode pi qwen-code hermes-agent muse the-basic-workflow when-something-goes-wrong community whats-inside philosophy contributing updating license visual-companion-telemetry It starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it doesn't just jump into trying to write code.",
+        "headings": [
+          "Superpowers",
+          "Table of Contents",
+          "How it works",
+          "Commercial Services",
+          "Installation",
+          "Claude Code",
+          "Antigravity",
+          "Codex App"
+        ],
+        "commands": [],
+        "keywords": [
+          "agent",
+          "superpowers",
+          "table of contents",
+          "how it works",
+          "commercial services"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/obra/superpowers",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/obra/superpowers",
+        "alt": "obra/superpowers",
+        "sourceUrl": "https://github.com/obra/superpowers",
+        "promptHash": "sha256:51b512daa18a"
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 8,
+        "categoryRank": 8,
+        "score": 104
+      }
+    },
+    {
+      "id": "unitycatalog-unitycatalog",
+      "owner": "unitycatalog",
+      "name": "unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "avatarUrl": "https://github.com/unitycatalog.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 9,
+        "starsGained": 112
+      },
+      "metadata": {
+        "description": "Open, Multi-modal Catalog for Data & AI",
+        "language": "Java",
+        "topics": [],
+        "stars": 3911,
+        "forks": 752,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Java"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/unitycatalog/unitycatalog/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Unity Catalog: Open, Multimodal Catalog for Data, AI & Context",
+        "summary": "Unity Catalog: Open, Multimodal Catalog for Data, AI & Context Unity Catalog is the industry’s only universal governance and ontology platform for data, AI, and agents. Unified catalog for data and AI - Govern, audit and secure tabular data, unstructured assets, agents, MCPs and AI assets with a single interface. Unity Ontology https://github.com/unitycatalog/unitycatalog/blob/ontology/docs/usage/ontology.md, coming in 1.0 - An open, governed context layer for AI agents and people—combining curated business definitions Pages, synced external knowledge Snippets, Domains, RDF/OWL interchange, and a built-in MCP endpoint. Open source API and implementation - OpenAPI spec and OSS implementation ",
+        "headings": [
+          "Unity Catalog: Open, Multimodal Catalog for Data, AI & Context",
+          "Vibrant ecosystem",
+          "Unity Ontology",
+          "Quickstart - Hello UC!",
+          "Prerequisites",
+          "Run the UC Server",
+          "Operate on Delta tables with the CLI",
+          "Operate on Delta tables with DuckDB"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "unity catalog: open, multimodal catalog for data, ai & context",
+          "vibrant ecosystem",
+          "unity ontology",
+          "quickstart - hello uc!"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/unitycatalog/unitycatalog/main/docs/assets/images/uc-hero-with-ontology.png",
+        "thumbUrl": "https://raw.githubusercontent.com/unitycatalog/unitycatalog/main/docs/assets/images/uc-hero-with-ontology.png",
+        "alt": "UC Hero Image",
+        "sourceUrl": "https://raw.githubusercontent.com/unitycatalog/unitycatalog/main/docs/assets/images/uc-hero-with-ontology.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 9,
+        "categoryRank": 9,
+        "score": 93.2
+      }
+    },
+    {
+      "id": "fastrepl-anarlog",
+      "owner": "fastrepl",
+      "name": "anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "avatarUrl": "https://github.com/fastrepl.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 10,
+        "starsGained": 16
+      },
+      "metadata": {
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "topics": [],
+        "stars": 10472,
+        "forks": 882,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Rust"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/fastrepl/anarlog/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "or",
+        "summary": "The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. Windows and Linux builds beta and the macOS DMG are on https://anarlog.so/download. Every option is under install.",
+        "headings": [
+          "Install",
+          "APT repository (Debian and Ubuntu)",
+          "Why anarlog",
+          "anarlog, Granola, and Otter",
+          "Anarlog 2.0: rebuilt in GPUI",
+          "What runs where",
+          "How AI works",
+          "CLI and MCP"
+        ],
+        "commands": [
+          "cargo install --locked --path apps/cli"
+        ],
+        "keywords": [
+          "ai",
+          "install",
+          "apt repository (debian and ubuntu)",
+          "why anarlog",
+          "anarlog, granola, and otter"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop-gpui/packaging/icons/stable/128x128@2x.png",
+        "thumbUrl": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop-gpui/packaging/icons/stable/128x128@2x.png",
+        "alt": "anarlog icon",
+        "sourceUrl": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop-gpui/packaging/icons/stable/128x128@2x.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 10,
+        "categoryRank": 10,
+        "score": 81.6
+      }
+    },
+    {
+      "id": "aquasecurity-trivy",
+      "owner": "aquasecurity",
+      "name": "trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "avatarUrl": "https://github.com/aquasecurity.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 11,
+        "starsGained": 320
+      },
+      "metadata": {
+        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "language": "Go",
+        "topics": [],
+        "stars": 41060,
+        "forks": 1088,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Go"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/aquasecurity/trivy/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Trivy pronunciationpronunciation is a comprehensive and versatile security scanner. Trivy has scanners that look for security issues, and targets where it can find those issues. Container Image Filesystem Git Repository remote Virtual Machine Image Kubernetes OS packages and software dependencies in use SBOM Known vulnerabilities CVEs IaC issues and misconfigurations Sensitive information and secrets Software licenses Trivy supports most popular programming languages, operating systems, and platforms. For a complete list, see the Scanning Coverage page. To learn more, go to the Trivy homepagehomepage for feature highlights, or to the Documentation sitedocs for detailed information.",
+        "headings": [
+          "Quick Start",
+          "Get Trivy",
+          "Canary builds",
+          "General usage",
+          "FAQ",
+          "How to pronounce the name \"Trivy\"?",
+          "Want more? Check out Aqua",
+          "Community"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "quick start",
+          "get trivy",
+          "canary builds",
+          "general usage"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/aquasecurity/trivy/main/docs/imgs/trivy-k8s.png",
+        "thumbUrl": "https://raw.githubusercontent.com/aquasecurity/trivy/main/docs/imgs/trivy-k8s.png",
+        "alt": "k8s summary",
+        "sourceUrl": "https://raw.githubusercontent.com/aquasecurity/trivy/main/docs/imgs/trivy-k8s.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 11,
+        "categoryRank": 11,
+        "score": 98
+      }
+    },
+    {
+      "id": "vllm-project-vllm-ascend",
+      "owner": "vllm-project",
+      "name": "vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "avatarUrl": "https://github.com/vllm-project.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 12,
+        "starsGained": 30
+      },
+      "metadata": {
+        "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+        "language": "Python",
+        "topics": [],
+        "stars": 3499,
+        "forks": 3081,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/vllm-project/vllm-ascend/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "| About Ascend | Documentation | Support Matrix | SIG-Ascend | Users Forum | Weekly Meeting | 2026/12 We released the new post release https://github.com/vllm-project/vllm-ascend/releases/tag/v0.30.0.post2! Please follow the https://docs.vllm.ai/projects/ascend/en/v0.30.0/ to start using vLLM Ascend Plugin on Ascend. 2026/10 We released the new official version https://github.com/vllm-project/vllm-ascend/releases/tag/v0.30.0! Please follow the https://docs.vllm.ai/projects/ascend/en/v0.30.0/ to start using vLLM Ascend Plugin on Ascend. 2026/08 We released the new official version https://github.com/vllm-project/vllm-ascend/releases/tag/v0.23.0! Please follow the https://docs.vllm.ai/projects",
+        "headings": [
+          "Overview",
+          "DeepWiki",
+          "Blog",
+          "Prerequisites",
+          "Accessing Ascend NPU",
+          "Getting Started",
+          "Branch",
+          "Contributing"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "llm",
+          "overview",
+          "deepwiki",
+          "blog",
+          "prerequisites"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/vllm-project/vllm-ascend",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/vllm-project/vllm-ascend",
+        "alt": "vllm-project/vllm-ascend",
+        "sourceUrl": "https://github.com/vllm-project/vllm-ascend",
+        "promptHash": "sha256:143a1b1e6711"
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched llm"
+        ],
+        "signals": [
+          "ai",
+          "llm"
+        ]
+      },
+      "rank": {
+        "globalRank": 12,
+        "categoryRank": 12,
+        "score": 79
+      }
+    },
+    {
+      "id": "nvidia-physicsnemo",
+      "owner": "NVIDIA",
+      "name": "physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "avatarUrl": "https://github.com/NVIDIA.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 13,
+        "starsGained": 37
+      },
+      "metadata": {
+        "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+        "language": "Python",
+        "topics": [],
+        "stars": 3781,
+        "forks": 890,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Documentation · Examples · Models · Blog · Discussions · Contributing NVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning physics ML, scientific machine learning SciML, and AI for science and engineering. It provides reusable library components and end-to-end training recipes. For CUDA 12, a basic install, optional features, or source setup, refer to installation-options. Aerodynamics Weather Forecasting Unified external aerodynamics : train and compare current surface and volume models StormCast : generative regional weather forecasting Semiconductor packaging Structural mechanics Underfill dispensing : transient epoxy-interface prediction with GeoTransolver ",
+        "headings": [
+          "PhysicsNeMo in Action",
+          "Why PhysicsNeMo",
+          "Explore Recipes",
+          "Explore the PhysicsNeMo Ecosystem",
+          "Choose a Model Family",
+          "Surrogates and Dynamics",
+          "Weather and Climate",
+          "Generative and Inverse Models"
+        ],
+        "commands": [
+          "pip install \"nvidia-physicsnemo[cu13]\"",
+          "pip install \"nvidia-physicsnemo[cu12]\" \\",
+          "pip install nvidia-physicsnemo",
+          "pip install \"nvidia-physicsnemo[cu13,gnns]\""
+        ],
+        "keywords": [
+          "ai",
+          "model",
+          "physicsnemo in action",
+          "why physicsnemo",
+          "explore recipes",
+          "explore the physicsnemo ecosystem"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/al_shiftsuv_field_predictions.png",
+        "thumbUrl": "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/al_shiftsuv_field_predictions.png",
+        "alt": "Ground-truth and GeoTransolver-predicted pressure and wall-shear-stress fields on a held-out ShiftSUV",
+        "sourceUrl": "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/al_shiftsuv_field_predictions.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched model"
+        ],
+        "signals": [
+          "ai",
+          "model"
+        ]
+      },
+      "rank": {
+        "globalRank": 13,
+        "categoryRank": 13,
+        "score": 77.7
+      }
+    }
+  ],
+  "views": [
+    {
+      "id": "ai",
+      "type": "category",
+      "label": "AI",
+      "categoryId": "ai",
+      "repoIds": [
+        "mattpocock-skills",
+        "leonxlnx-cinetic",
+        "openai-plugins",
+        "google-gemini-gemini-skills",
+        "shanraisshan-claude-code-best-practice",
+        "obra-superpowers",
+        "aquasecurity-trivy",
+        "unitycatalog-unitycatalog",
+        "fastrepl-anarlog",
+        "vllm-project-vllm-ascend",
+        "nvidia-physicsnemo"
+      ],
+      "sort": "score"
+    },
+    {
+      "id": "unclassified",
+      "type": "review",
+      "label": "Needs Review",
+      "categoryId": "unclassified",
+      "repoIds": [
+        "commaai-openpilot",
+        "php-php-src"
+      ],
+      "sort": "score"
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "candidateCount": 13,
+    "enrichedRepoCount": 13,
+    "unclassifiedRepoCount": 2,
+    "warnings": [
+      "8 repos used README images, 0 used Agnes images, 5 fell back to repository Open Graph covers"
+    ]
+  }
+}
