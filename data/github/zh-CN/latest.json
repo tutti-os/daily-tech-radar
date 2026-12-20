@@ -1,9 +1,9 @@
 {
   "schemaVersion": "trendreader.daily.v1",
-  "packageId": "github-daily-All-2026-12-19",
+  "packageId": "github-daily-All-2026-12-20",
   "locale": "zh-CN",
-  "generatedAt": "2026-12-19T20:16:44.836Z",
-  "expiresAt": "2026-12-20T20:16:44.836Z",
+  "generatedAt": "2026-12-20T20:19:09.057Z",
+  "expiresAt": "2026-12-21T20:19:09.057Z",
   "sourceWindow": {
     "since": "daily",
     "language": "All",
@@ -14,12 +14,12 @@
       "id": "github_trending_html",
       "role": "candidate",
       "status": "ok",
-      "itemCount": 14
+      "itemCount": 13
     }
   ],
   "taxonomy": {
-    "version": "2026-12-19",
-    "generatedAt": "2026-12-19T20:16:44.836Z",
+    "version": "2026-12-20",
+    "generatedAt": "2026-12-20T20:19:09.057Z",
     "categories": [
       {
         "id": "ai",
@@ -69,14 +69,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 1,
-        "starsGained": 329
+        "starsGained": 1241
       },
       "metadata": {
         "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "language": "Python",
         "topics": [],
-        "stars": 2779,
-        "forks": 275,
+        "stars": 3987,
+        "forks": 376,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -143,174 +143,6 @@
       }
     },
     {
-      "id": "leonxlnx-cinetic",
-      "owner": "Leonxlnx",
-      "name": "cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "avatarUrl": "https://github.com/Leonxlnx.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 2,
-        "starsGained": 1319
-      },
-      "metadata": {
-        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-        "language": "TypeScript",
-        "topics": [],
-        "stars": 5112,
-        "forks": 326,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "TypeScript"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/Leonxlnx/cinetic/main/README.md"
-      },
-      "readmeSignals": {
-        "title": null,
-        "summary": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it. This one-minute showcase was made with Studio. The clips are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Choose one installation method. For the standalone skill, run this in your terminal.",
-        "headings": [
-          "Install Studio",
-          "Codex and Claude Code plugins",
-          "Rendering locally",
-          "Inside the launch film",
-          "Try a brief",
-          "Inside v3",
-          "See the effects in motion",
-          "Contributing"
-        ],
-        "commands": [
-          "pip install numpy scipy skia-python uharfbuzz opencv-python-headless"
-        ],
-        "keywords": [
-          "agent",
-          "install studio",
-          "codex and claude code plugins",
-          "rendering locally",
-          "inside the launch film"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
-        "thumbUrl": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
-        "alt": "Cinetic v3 · Motion design for coding agents. A wall of moving pictures folds into the Cinetic mark.",
-        "sourceUrl": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched agent"
-        ],
-        "signals": [
-          "agent"
-        ]
-      },
-      "rank": {
-        "globalRank": 2,
-        "categoryRank": 2,
-        "score": 116
-      }
-    },
-    {
-      "id": "sickn33-agentic-awesome-skills",
-      "owner": "sickn33",
-      "name": "agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "avatarUrl": "https://github.com/sickn33.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 3,
-        "starsGained": 83
-      },
-      "metadata": {
-        "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-        "language": "Python",
-        "topics": [],
-        "stars": 52060,
-        "forks": 7587,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Agentic Awesome Skills | AI Skills & AAS Core",
-        "summary": "Agentic Awesome Skills | AI Skills & AAS Core Agentic Awesome Skills is a library of 3,873+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Install AAS Core for Codex and ChatGPT ↗ Find and compare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” Codex Claude Code Cursor Gemini CLI GitHub Copilot Antigravity Kiro OpenCode Autohand Code Orca Capy T3 Code Name · Agentic Awesome Skills AAS, formerly Antigravity Awesome Skills. Official links · https://github.com/sickn33/agentic-awesome-skills · https://aaskills.",
-        "headings": [
-          "Agentic Awesome Skills | AI Skills & AAS Core",
-          "Start here",
-          "Compatible tools",
-          "About the project",
-          "Table of Contents",
-          "Watch the Introduction",
-          "Support the Project",
-          "Project supporters"
-        ],
-        "commands": [],
-        "keywords": [
-          "ai",
-          "agent",
-          "mcp",
-          "agentic awesome skills | ai skills & aas core",
-          "start here",
-          "compatible tools",
-          "about the project"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://images.ctfassets.net/8su2tbn87fck/37ep8OPlSuUYpcTFkkW9NO/1a6381ac6612a83ec6d07b3fac5c5228/Blossom_4k_Icon_1.png?w=250&amp;q=80&amp;fm=webp",
-        "thumbUrl": "https://images.ctfassets.net/8su2tbn87fck/37ep8OPlSuUYpcTFkkW9NO/1a6381ac6612a83ec6d07b3fac5c5228/Blossom_4k_Icon_1.png?w=250&amp;q=80&amp;fm=webp",
-        "alt": "sickn33/agentic-awesome-skills",
-        "sourceUrl": "https://images.ctfassets.net/8su2tbn87fck/37ep8OPlSuUYpcTFkkW9NO/1a6381ac6612a83ec6d07b3fac5c5228/Blossom_4k_Icon_1.png?w=250&amp;q=80&amp;fm=webp",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.9,
-        "method": "rules",
-        "reasons": [
-          "Matched ai",
-          "Matched agent",
-          "Matched mcp"
-        ],
-        "signals": [
-          "ai",
-          "agent",
-          "mcp"
-        ]
-      },
-      "rank": {
-        "globalRank": 3,
-        "categoryRank": 3,
-        "score": 102.3
-      }
-    },
-    {
       "id": "hiveforensics-ai-knolo-core",
       "owner": "HiveForensics-AI",
       "name": "knolo-core",
@@ -319,15 +151,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 4,
-        "starsGained": 12
+        "sourceRank": 2,
+        "starsGained": 326
       },
       "metadata": {
         "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
         "language": "JavaScript",
         "topics": [],
-        "stars": 404,
-        "forks": 268,
+        "stars": 726,
+        "forks": 309,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -395,185 +227,196 @@
         ]
       },
       "rank": {
-        "globalRank": 4,
-        "categoryRank": 4,
-        "score": 93.2
+        "globalRank": 2,
+        "categoryRank": 2,
+        "score": 116
       }
     },
     {
-      "id": "mattpocock-skills",
-      "owner": "mattpocock",
-      "name": "skills",
-      "url": "https://github.com/mattpocock/skills",
-      "avatarUrl": "https://github.com/mattpocock.png",
+      "id": "leonxlnx-cinetic",
+      "owner": "Leonxlnx",
+      "name": "cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "avatarUrl": "https://github.com/Leonxlnx.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 5,
-        "starsGained": 1170
+        "sourceRank": 3,
+        "starsGained": 1368
       },
       "metadata": {
-        "description": "Skills for Real Engineers. Straight from my .agents directory.",
-        "language": "Shell",
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
         "topics": [],
-        "stars": 352924,
-        "forks": 29923,
+        "stars": 6620,
+        "forks": 440,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
         "topLanguages": [
-          "Shell"
+          "TypeScript"
         ]
       },
       "readmeRef": {
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/mattpocock/skills/main/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/Leonxlnx/cinetic/main/README.md"
       },
       "readmeSignals": {
-        "title": "Skills For Real Engineers",
-        "summary": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter:",
+        "title": null,
+        "summary": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it. This one-minute showcase was made with Studio. The clips are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Choose one installation method. For the standalone skill, run this in your terminal.",
         "headings": [
-          "Skills For Real Engineers",
-          "Installation (30-second setup)",
-          "1. Get the skills",
-          "2. Run `/setup-matt-pocock-skills`",
-          "3. Bam - you're ready to go.",
-          "Why These Skills Exist",
-          "#1: The Agent Didn't Do What I Want",
-          "#2: The Agent Is Way Too Verbose"
+          "Install Studio",
+          "Codex and Claude Code plugins",
+          "Rendering locally",
+          "Inside the launch film",
+          "Try a brief",
+          "Inside v3",
+          "See the effects in motion",
+          "Contributing"
         ],
-        "commands": [],
+        "commands": [
+          "pip install numpy scipy skia-python uharfbuzz opencv-python-headless"
+        ],
         "keywords": [
-          "ai",
           "agent",
-          "skills for real engineers",
-          "installation (30-second setup)",
-          "1. get the skills",
-          "2. run `/setup-matt-pocock-skills`"
+          "install studio",
+          "codex and claude code plugins",
+          "rendering locally",
+          "inside the launch film"
         ],
         "score": 100
       },
       "visual": {
         "kind": "readme_image",
-        "url": "https://skills.sh/b/mattpocock/skills",
-        "thumbUrl": "https://skills.sh/b/mattpocock/skills",
-        "alt": "skills.sh",
-        "sourceUrl": "https://skills.sh/b/mattpocock/skills",
+        "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
+        "thumbUrl": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
+        "alt": "Cinetic v3 · Motion design for coding agents. A wall of moving pictures folds into the Cinetic mark.",
+        "sourceUrl": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
         "promptHash": null
       },
       "classification": {
         "primaryCategoryId": "ai",
         "secondaryCategoryIds": [],
-        "confidence": 0.8,
+        "confidence": 0.7,
         "method": "rules",
         "reasons": [
-          "Matched ai",
           "Matched agent"
         ],
         "signals": [
-          "ai",
           "agent"
         ]
       },
       "rank": {
-        "globalRank": 5,
-        "categoryRank": 5,
-        "score": 110
+        "globalRank": 3,
+        "categoryRank": 3,
+        "score": 114
       }
     },
     {
-      "id": "commaai-openpilot",
-      "owner": "commaai",
-      "name": "openpilot",
-      "url": "https://github.com/commaai/openpilot",
-      "avatarUrl": "https://github.com/commaai.png",
+      "id": "ag-ui-protocol-ag-ui",
+      "owner": "ag-ui-protocol",
+      "name": "ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "avatarUrl": "https://github.com/ag-ui-protocol.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 6,
-        "starsGained": 383
+        "sourceRank": 4,
+        "starsGained": 91
       },
       "metadata": {
-        "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-        "language": "Python",
+        "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+        "language": "TypeScript",
         "topics": [],
-        "stars": 66146,
-        "forks": 11635,
+        "stars": 23268,
+        "forks": 2060,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
         "topLanguages": [
-          "Python"
+          "TypeScript"
         ]
       },
       "readmeRef": {
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/commaai/openpilot/master/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/ag-ui-protocol/ag-ui/main/README.md"
       },
       "readmeSignals": {
-        "title": null,
-        "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash <curl -fsSL openpilot.comma.ai To use openpilot in a car, you need four things: 1. Supported Device: a comma four, available at https://comma.ai/shop/comma-four. 2. Software: The setup procedure for the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of docs/CARS.md. 4. Car Harness: You will also need a https://comma.ai/shop/car-harness to connect your comma four to your ca",
+        "title": "server.py",
+        "summary": "The open protocol that connects any agent to any app. AG-UI is an open, lightweight, event-based protocol that standardizes how AI agents connect to user-facing applications. Agents don't fit the request/response model. They stream tokens, call tools mid-response, update shared state, pause for a human, and spawn subagents, and every framework does it differently. AG-UI replaces that custom wiring with one bi-directional event stream: the agent emits typed events, and any client can render them, no matter which framework built the agent. The same agent can power a web app, a mobile app, a terminal, or Slack.",
         "headings": [
-          "Using openpilot in a car",
-          "Branches",
-          "To start developing openpilot",
-          "Safety and Testing"
+          "The open protocol that connects any agent to any app.",
+          "Quick start",
+          "server.py",
+          "Where AG-UI fits",
+          "Integrations",
+          "Full list of integrations",
+          "SDKs",
+          "Features: what you can build"
         ],
-        "commands": [],
+        "commands": [
+          "pip install ag-ui-protocol fastapi uvicorn",
+          "npm install @ag-ui/client tsx",
+          "npm install @ag-ui/client",
+          "pip install ag-ui-protocol"
+        ],
         "keywords": [
-          "using openpilot in a car",
-          "branches",
-          "to start developing openpilot",
-          "safety and testing"
+          "agent",
+          "the open protocol that connects any agent to any app.",
+          "quick start",
+          "server.py",
+          "where ag-ui fits"
         ],
-        "score": 80
+        "score": 100
       },
       "visual": {
         "kind": "readme_image",
-        "url": "https://github.com/commaai/openpilot/assets/8762862/2f7112ae-f748-4f39-b617-fabd689c3772",
-        "thumbUrl": "https://github.com/commaai/openpilot/assets/8762862/2f7112ae-f748-4f39-b617-fabd689c3772",
-        "alt": "commaai/openpilot",
-        "sourceUrl": "https://github.com/commaai/openpilot/assets/8762862/2f7112ae-f748-4f39-b617-fabd689c3772",
+        "url": "https://raw.githubusercontent.com/ag-ui-protocol/ag-ui/main/.github/readme/protocol-stack.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/ag-ui-protocol/ag-ui/main/.github/readme/protocol-stack.svg",
+        "alt": "Diagram showing where AG-UI fits: a user works in your app, which connects to your agent through AG-UI (agent to user), while the agent reaches tools and data through MCP and other agents through A2A; a single agent often uses all three.",
+        "sourceUrl": "https://raw.githubusercontent.com/ag-ui-protocol/ag-ui/main/.github/readme/protocol-stack.svg",
         "promptHash": null
       },
       "classification": {
-        "primaryCategoryId": "unclassified",
+        "primaryCategoryId": "ai",
         "secondaryCategoryIds": [],
-        "confidence": 0.4,
+        "confidence": 0.7,
         "method": "rules",
         "reasons": [
-          "No taxonomy rule matched with enough confidence"
+          "Matched agent"
         ],
-        "signals": []
+        "signals": [
+          "agent"
+        ]
       },
       "rank": {
-        "globalRank": 6,
-        "categoryRank": 6,
-        "score": 108
+        "globalRank": 4,
+        "categoryRank": 4,
+        "score": 101.1
       }
     },
     {
-      "id": "fastrepl-anarlog",
-      "owner": "fastrepl",
-      "name": "anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "avatarUrl": "https://github.com/fastrepl.png",
+      "id": "1jehuang-jcode",
+      "owner": "1jehuang",
+      "name": "jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "avatarUrl": "https://github.com/1jehuang.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 7,
-        "starsGained": 598
+        "sourceRank": 5,
+        "starsGained": 180
       },
       "metadata": {
-        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
         "language": "Rust",
         "topics": [],
-        "stars": 11011,
-        "forks": 900,
+        "stars": 22990,
+        "forks": 2722,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -585,39 +428,37 @@
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/fastrepl/anarlog/main/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/1jehuang/jcode/master/README.md"
       },
       "readmeSignals": {
-        "title": "or",
-        "summary": "The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. Windows and Linux builds beta and the macOS DMG are on https://anarlog.so/download. Every option is under install.",
+        "title": "jcode",
+        "summary": "High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration 1x speed Windows: Open PowerShell not Git Bash and run: The installer picks x64 or ARM64 automatically. You can use your existing terminal. See docs/WINDOWS.md if jcode is not found. Want to switch to prereleases Linux x8664 and live-update running sessions? Run: Already on a recent build? You can also run jcode update --prerelease or /update prerelease inside jcode, and switch back anytime with jcode update --stable or /update stable. See docs/UPDATECHANNELS.md and RELEASING.mdlinux-self-dev-prereleases.",
         "headings": [
-          "Install",
-          "APT repository (Debian and Ubuntu)",
-          "Why anarlog",
-          "anarlog, Granola, and Otter",
-          "Anarlog 2.0: rebuilt in GPUI",
-          "What runs where",
-          "How AI works",
-          "CLI and MCP"
+          "jcode",
+          "Installation",
+          "macOS & Linux",
+          "Benches",
+          "RAM per additional session",
+          "Screenshots",
+          "Swarm",
+          "OAuth and Providers"
         ],
-        "commands": [
-          "cargo install --locked --path apps/cli"
-        ],
+        "commands": [],
         "keywords": [
-          "ai",
-          "install",
-          "apt repository (debian and ubuntu)",
-          "why anarlog",
-          "anarlog, granola, and otter"
+          "agent",
+          "jcode",
+          "installation",
+          "macos & linux",
+          "benches"
         ],
         "score": 100
       },
       "visual": {
         "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop-gpui/packaging/icons/stable/128x128@2x.png",
-        "thumbUrl": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop-gpui/packaging/icons/stable/128x128@2x.png",
-        "alt": "anarlog icon",
-        "sourceUrl": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop-gpui/packaging/icons/stable/128x128@2x.png",
+        "url": "https://github.com/1jehuang/jcode/releases/download/readme-assets/jcode-performance-demo-2026-10-30fps.webp",
+        "thumbUrl": "https://github.com/1jehuang/jcode/releases/download/readme-assets/jcode-performance-demo-2026-10-30fps.webp",
+        "alt": "jcode performance demonstration",
+        "sourceUrl": "https://github.com/1jehuang/jcode/releases/download/readme-assets/jcode-performance-demo-2026-10-30fps.webp",
         "promptHash": null
       },
       "classification": {
@@ -626,104 +467,16 @@
         "confidence": 0.7,
         "method": "rules",
         "reasons": [
-          "Matched ai"
+          "Matched agent"
         ],
         "signals": [
-          "ai"
+          "agent"
         ]
       },
       "rank": {
-        "globalRank": 7,
-        "categoryRank": 7,
-        "score": 106
-      }
-    },
-    {
-      "id": "nvidia-physicsnemo",
-      "owner": "NVIDIA",
-      "name": "physicsnemo",
-      "url": "https://github.com/NVIDIA/physicsnemo",
-      "avatarUrl": "https://github.com/NVIDIA.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 8,
-        "starsGained": 305
-      },
-      "metadata": {
-        "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-        "language": "Python",
-        "topics": [],
-        "stars": 4079,
-        "forks": 906,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/README.md"
-      },
-      "readmeSignals": {
-        "title": null,
-        "summary": "Documentation · Examples · Models · Blog · Discussions · Contributing NVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning physics ML, scientific machine learning SciML, and AI for science and engineering. It provides reusable library components and end-to-end training recipes. For CUDA 12, a basic install, optional features, or source setup, refer to installation-options. Aerodynamics Weather Forecasting Unified external aerodynamics : train and compare current surface and volume models StormCast : generative regional weather forecasting Semiconductor packaging Structural mechanics Underfill dispensing : transient epoxy-interface prediction with GeoTransolver ",
-        "headings": [
-          "PhysicsNeMo in Action",
-          "Why PhysicsNeMo",
-          "Explore Recipes",
-          "Explore the PhysicsNeMo Ecosystem",
-          "Choose a Model Family",
-          "Surrogates and Dynamics",
-          "Weather and Climate",
-          "Generative and Inverse Models"
-        ],
-        "commands": [
-          "pip install \"nvidia-physicsnemo[cu13]\"",
-          "pip install \"nvidia-physicsnemo[cu12]\" \\",
-          "pip install nvidia-physicsnemo",
-          "pip install \"nvidia-physicsnemo[cu13,gnns]\""
-        ],
-        "keywords": [
-          "ai",
-          "model",
-          "physicsnemo in action",
-          "why physicsnemo",
-          "explore recipes",
-          "explore the physicsnemo ecosystem"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/al_shiftsuv_field_predictions.png",
-        "thumbUrl": "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/al_shiftsuv_field_predictions.png",
-        "alt": "Ground-truth and GeoTransolver-predicted pressure and wall-shear-stress fields on a held-out ShiftSUV",
-        "sourceUrl": "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/al_shiftsuv_field_predictions.png",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.8,
-        "method": "rules",
-        "reasons": [
-          "Matched ai",
-          "Matched model"
-        ],
-        "signals": [
-          "ai",
-          "model"
-        ]
-      },
-      "rank": {
-        "globalRank": 8,
-        "categoryRank": 8,
-        "score": 104
+        "globalRank": 5,
+        "categoryRank": 5,
+        "score": 108
       }
     },
     {
@@ -735,15 +488,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 9,
-        "starsGained": 95
+        "sourceRank": 6,
+        "starsGained": 202
       },
       "metadata": {
         "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
         "language": "C",
         "topics": [],
-        "stars": 24827,
-        "forks": 2447,
+        "stars": 25011,
+        "forks": 2458,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -798,29 +551,29 @@
         "signals": []
       },
       "rank": {
-        "globalRank": 9,
-        "categoryRank": 9,
-        "score": 91.5
+        "globalRank": 6,
+        "categoryRank": 6,
+        "score": 108
       }
     },
     {
-      "id": "0x4m4-hexstrike-ai",
-      "owner": "0x4m4",
-      "name": "hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "avatarUrl": "https://github.com/0x4m4.png",
+      "id": "sickn33-agentic-awesome-skills",
+      "owner": "sickn33",
+      "name": "agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "avatarUrl": "https://github.com/sickn33.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 10,
-        "starsGained": 334
+        "sourceRank": 7,
+        "starsGained": 613
       },
       "metadata": {
-        "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+        "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
         "topics": [],
-        "stars": 15649,
-        "forks": 3255,
+        "stars": 52674,
+        "forks": 7642,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -832,43 +585,40 @@
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/0x4m4/hexstrike-ai/master/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/README.md"
       },
       "readmeSignals": {
-        "title": "HexStrike AI MCP Agents v6.0",
-        "summary": "HexStrike AI MCP Agents v6.0 AI-Powered MCP Cybersecurity Automation Platform Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents Owned & developed by https://overthetop.ae/ whats-new-in-v60 • architecture-overview • installation • features • ai-agents • api-reference HexStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence. 1. AI Agent Connection - Claude, GPT, or other MCP-compatible agents connect via FastMCP protocol 2. Intelligent Analysis - Decision engine analyzes targets and selects optimal testing strategies 3. Autonomous Execution - AI agen",
+        "title": "Agentic Awesome Skills | AI Skills & AAS Core",
+        "summary": "Agentic Awesome Skills | AI Skills & AAS Core Agentic Awesome Skills is a library of 3,882+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Install AAS Core for Codex and ChatGPT ↗ Find and compare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” 💬&nbsp;https://github.com/sickn33/agentic-awesome-skills/discussions&nbsp;· https://github.com/sickn33/agentic-awesome-skills/discussions/3424&nbsp;· https://github.com/sickn33/agentic-awesome-skills/discussions/categories/q-a&nbsp;· https://github.com/sickn33/agent",
         "headings": [
-          "HexStrike AI MCP Agents v6.0",
-          "AI-Powered MCP Cybersecurity Automation Platform",
-          "Follow Our Social Accounts",
-          "Architecture Overview",
-          "How It Works",
-          "Installation",
-          "Quick Setup to Run the hexstrike MCPs Server",
-          "1. Clone the repository"
+          "Agentic Awesome Skills | AI Skills & AAS Core",
+          "Start here",
+          "Compatible tools",
+          "About the project",
+          "Table of Contents",
+          "Watch the Introduction",
+          "Support the Project",
+          "Project supporters"
         ],
-        "commands": [
-          "pip install -r requirements.txt"
-        ],
+        "commands": [],
         "keywords": [
           "ai",
           "agent",
-          "llm",
           "mcp",
-          "hexstrike ai mcp agents v6.0",
-          "ai-powered mcp cybersecurity automation platform",
-          "follow our social accounts",
-          "architecture overview"
+          "agentic awesome skills | ai skills & aas core",
+          "start here",
+          "compatible tools",
+          "about the project"
         ],
         "score": 100
       },
       "visual": {
-        "kind": "repository_open_graph",
-        "url": "https://opengraph.githubassets.com/daily-tech-radar/0x4m4/hexstrike-ai",
-        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/0x4m4/hexstrike-ai",
-        "alt": "0x4m4/hexstrike-ai",
-        "sourceUrl": "https://github.com/0x4m4/hexstrike-ai",
-        "promptHash": "sha256:9bbc38134e6c"
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/assets/trending-global-light.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/assets/trending-global-light.svg",
+        "alt": "GitHub Trending daily, Global Peak #3 on December 20, 2026",
+        "sourceUrl": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/assets/trending-global-light.svg",
+        "promptHash": null
       },
       "classification": {
         "primaryCategoryId": "ai",
@@ -878,82 +628,239 @@
         "reasons": [
           "Matched ai",
           "Matched agent",
-          "Matched llm",
           "Matched mcp"
         ],
         "signals": [
           "ai",
           "agent",
-          "llm",
           "mcp"
         ]
       },
       "rank": {
-        "globalRank": 10,
-        "categoryRank": 10,
-        "score": 100
+        "globalRank": 7,
+        "categoryRank": 7,
+        "score": 106
       }
     },
     {
-      "id": "seemoo-lab-openhaystack",
-      "owner": "seemoo-lab",
-      "name": "openhaystack",
-      "url": "https://github.com/seemoo-lab/openhaystack",
-      "avatarUrl": "https://github.com/seemoo-lab.png",
+      "id": "google-research-harness2",
+      "owner": "google-research",
+      "name": "harness2",
+      "url": "https://github.com/google-research/harness2",
+      "avatarUrl": "https://github.com/google-research.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 11,
-        "starsGained": 189
+        "sourceRank": 8,
+        "starsGained": 357
       },
       "metadata": {
-        "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-        "language": "Swift",
+        "description": "",
+        "language": "Python",
         "topics": [],
-        "stars": 14890,
-        "forks": 749,
+        "stars": 30791,
+        "forks": 3069,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
         "topLanguages": [
-          "Swift"
+          "Python"
         ]
       },
       "readmeRef": {
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/seemoo-lab/openhaystack/main/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/google-research/harness2/main/README.md"
       },
       "readmeSignals": {
-        "title": "<img src=\"Resources/Icon/OpenHaystackIcon.png\" alt=\"OpenHaystack application icon\" height=42 width=42 valign=bottom /> OpenHaystack",
-        "summary": "OpenHaystack is a framework for tracking personal Bluetooth devices via Apple's massive Find My network. Use it to create your own tracking tags that you can append to physical objects keyrings, backpacks, ... or integrate it into other Bluetooth-capable devices such as notebooks. what-is-openhaystack history disclaimer how-to-use-openhaystack system-requirements installation usage how-does-apples-find-my-network-work pairing-1 losing-2 finding-3 searching-4 how-to-track-other-bluetooth-devices openhaystack-mobile authors references license OpenHaystack is an application that allows you to create your own accessories that are tracked by Apple's how-does-apples-find-my-network-work. All you n",
+        "title": "Edit .env with your Vertex AI project and model IDs.",
+        "summary": "Recursive Agent Harnessing for an Open World A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system. Harness² is a plug-and-play framework for recursive agent harnessing in an open world, where agents encounter tasks unseen during harness design. It connects two levels of recursion while keeping model weights fixed: Task-level recursion refines the execution harness for the current task through a contrastive Propose–Probe–Compose step: propose edits, probe their effects on the same task, and compose a refined harness from behavioral contrasts between executions, wi",
         "headings": [
-          "<img src=\"Resources/Icon/OpenHaystackIcon.png\" alt=\"OpenHaystack application icon\" height=42 width=42 valign=bottom /> OpenHaystack",
-          "Table of contents",
-          "What is _OpenHaystack_?",
-          "History",
-          "Disclaimer",
-          "How to use _OpenHaystack_?",
-          "System requirements",
-          "Installation"
+          "Video overview",
+          "Contents",
+          "Harness components",
+          "Install",
+          "Edit .env with your Vertex AI project and model IDs.",
+          "Run a benchmark",
+          "Experiments",
+          "Web access"
         ],
-        "commands": [],
+        "commands": [
+          "pip install -e '.[render]', harness2-setup jb, then harness2 --bench jb --k 1 --mode parallel. Click for prerequisites and commands.\" width=\"640\">",
+          "pip install -e '.[render]'"
+        ],
         "keywords": [
-          "ai",
-          "<img src=\"resources/icon/openhaystackicon.png\" alt=\"openhaystack application icon\" height=42 width=42 valign=bottom /> openhaystack",
-          "table of contents",
-          "what is _openhaystack_?",
-          "history"
+          "video overview",
+          "contents",
+          "harness components",
+          "install"
         ],
         "score": 100
       },
       "visual": {
         "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/seemoo-lab/openhaystack/main/Resources/FindMyOverview.png",
-        "thumbUrl": "https://raw.githubusercontent.com/seemoo-lab/openhaystack/main/Resources/FindMyOverview.png",
-        "alt": "Find My Overview",
-        "sourceUrl": "https://raw.githubusercontent.com/seemoo-lab/openhaystack/main/Resources/FindMyOverview.png",
+        "url": "https://raw.githubusercontent.com/google-research/harness2/main/assets/harness2-setup.gif",
+        "thumbUrl": "https://raw.githubusercontent.com/google-research/harness2/main/assets/harness2-setup.gif",
+        "alt": "Install, set up, and run JobBench: uv pip install -e ",
+        "sourceUrl": "https://raw.githubusercontent.com/google-research/harness2/main/assets/harness2-setup.gif",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 8,
+        "categoryRank": 8,
+        "score": 104
+      }
+    },
+    {
+      "id": "snailsploit-claude-red",
+      "owner": "SnailSploit",
+      "name": "Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "avatarUrl": "https://github.com/SnailSploit.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 9,
+        "starsGained": 191
+      },
+      "metadata": {
+        "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+        "language": "Python",
+        "topics": [],
+        "stars": 12868,
+        "forks": 1838,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/SnailSploit/Claude-Red/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "claude-red",
+        "summary": "Offensive security skills for Claude — drop-in SKILL.md files that turn Claude into a context-aware red team operator. overview &bull; quickstart &bull; categories &bull; skill-index &bull; roadmap &bull; contributing claude-red is a curated library of offensive security skills for the https://docs.claude.com. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQL injection to shellcode, EDR evasion to ADCS abuse. Drop a skill into your Claude environment and it behaves like a domain specialist: it knows the techniques, the tooling, the edge cases, and the escalation paths. Skills load on demand based on conversation",
+        "headings": [
+          "claude-red",
+          "Overview",
+          "Quickstart",
+          "Claude Skills System (Recommended)",
+          "Claude Code",
+          "Claude.ai (Manual)",
+          "Install Script",
+          "Categories"
+        ],
+        "commands": [],
+        "keywords": [
+          "claude-red",
+          "overview",
+          "quickstart",
+          "claude skills system (recommended)"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/SnailSploit/Claude-Red",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/SnailSploit/Claude-Red",
+        "alt": "SnailSploit/Claude-Red",
+        "sourceUrl": "https://github.com/SnailSploit/Claude-Red",
+        "promptHash": "sha256:69c602ae16d7"
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 9,
+        "categoryRank": 9,
+        "score": 101.1
+      }
+    },
+    {
+      "id": "fastrepl-anarlog",
+      "owner": "fastrepl",
+      "name": "anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "avatarUrl": "https://github.com/fastrepl.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 10,
+        "starsGained": 532
+      },
+      "metadata": {
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "topics": [],
+        "stars": 11619,
+        "forks": 927,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Rust"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/fastrepl/anarlog/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "or",
+        "summary": "The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. Windows and Linux builds beta and the macOS DMG are on https://anarlog.so/download. Every option is under install.",
+        "headings": [
+          "Install",
+          "APT repository (Debian and Ubuntu)",
+          "Why anarlog",
+          "anarlog, Granola, and Otter",
+          "Anarlog 2.0: rebuilt in GPUI",
+          "What runs where",
+          "How AI works",
+          "CLI and MCP"
+        ],
+        "commands": [
+          "cargo install --locked --path apps/cli"
+        ],
+        "keywords": [
+          "ai",
+          "install",
+          "apt repository (debian and ubuntu)",
+          "why anarlog",
+          "anarlog, granola, and otter"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop/packaging/icons/stable/128x128@2x.png",
+        "thumbUrl": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop/packaging/icons/stable/128x128@2x.png",
+        "alt": "anarlog icon",
+        "sourceUrl": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop/packaging/icons/stable/128x128@2x.png",
         "promptHash": null
       },
       "classification": {
@@ -969,9 +876,9 @@
         ]
       },
       "rank": {
-        "globalRank": 11,
-        "categoryRank": 11,
-        "score": 96.9
+        "globalRank": 10,
+        "categoryRank": 10,
+        "score": 100
       }
     },
     {
@@ -983,15 +890,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 12,
-        "starsGained": 197
+        "sourceRank": 11,
+        "starsGained": 684
       },
       "metadata": {
         "description": "High performance self-hosted photo and video management solution.",
         "language": "TypeScript",
         "topics": [],
-        "stars": 122214,
-        "forks": 7952,
+        "stars": 122861,
+        "forks": 7975,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1045,178 +952,165 @@
         "signals": []
       },
       "rank": {
-        "globalRank": 12,
-        "categoryRank": 12,
-        "score": 95.7
+        "globalRank": 11,
+        "categoryRank": 11,
+        "score": 98
       }
     },
     {
-      "id": "google-gemini-gemini-skills",
-      "owner": "google-gemini",
-      "name": "gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "avatarUrl": "https://github.com/google-gemini.png",
+      "id": "openhackai-openhack",
+      "owner": "openhackai",
+      "name": "OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "avatarUrl": "https://github.com/openhackai.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 13,
-        "starsGained": 464
+        "sourceRank": 12,
+        "starsGained": 512
       },
       "metadata": {
-        "description": "Skills for the Gemini API, SDK and model/agent interactions",
-        "language": "Python",
+        "description": "The #1 Open Source Pentest Harness",
+        "language": "TypeScript",
         "topics": [],
-        "stars": 7011,
-        "forks": 713,
+        "stars": 2760,
+        "forks": 522,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
         "topLanguages": [
-          "Python"
+          "TypeScript"
         ]
       },
       "readmeRef": {
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/google-gemini/gemini-skills/main/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/openhackai/OpenHack/main/README.md"
       },
       "readmeSignals": {
-        "title": "Gemini API skills",
-        "summary": "A library of skills for the Gemini API, SDK and model interactions. LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best practices like https://aistudio.google.com/docs/thought-signatures.md or SDK changes. Our evaluations found that adding this skill improved an agent's ability to generate correct API code following best practices to 87% with Gemini 3",
+        "title": "OpenHack",
+        "summary": "OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal. Source scans map your codebase, assign focused source reviews, challenge each candidate finding, and judge the evidence. A confirmed finding comes with a proof of concept to run yourself. Pentests test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See pentests and the https://openhack.com/benchmarks.",
         "headings": [
-          "Gemini API skills",
-          "About",
-          "Performance",
-          "Skills in this repo",
-          "Installation",
-          "Using [Vercel skills CLI](https://skills.sh)",
-          "Interactively browse and install skills.",
-          "Install a specific skill (e.g., gemini-api-dev)."
-        ],
-        "commands": [],
-        "keywords": [
-          "agent",
-          "model",
-          "gemini api skills",
-          "about",
-          "performance",
-          "skills in this repo"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "repository_open_graph",
-        "url": "https://opengraph.githubassets.com/daily-tech-radar/google-gemini/gemini-skills",
-        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/google-gemini/gemini-skills",
-        "alt": "google-gemini/gemini-skills",
-        "sourceUrl": "https://github.com/google-gemini/gemini-skills",
-        "promptHash": "sha256:6ed4a303509f"
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.8,
-        "method": "rules",
-        "reasons": [
-          "Matched agent",
-          "Matched model"
-        ],
-        "signals": [
-          "agent",
-          "model"
-        ]
-      },
-      "rank": {
-        "globalRank": 13,
-        "categoryRank": 13,
-        "score": 94
-      }
-    },
-    {
-      "id": "hkuds-vibe-trading",
-      "owner": "HKUDS",
-      "name": "Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "avatarUrl": "https://github.com/HKUDS.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 14,
-        "starsGained": 241
-      },
-      "metadata": {
-        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-        "language": "Python",
-        "topics": [],
-        "stars": 40603,
-        "forks": 6564,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Set your provider and API key in agent/.env.",
-        "summary": "English | 中文 | 日本語 | 한국어 | العربية | Español | Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities GitHub topic rankings by stars · Nov 4, 2026 1 Backtesting &nbsp;·&nbsp; 3 Algorithmic Trading &nbsp;·&nbsp; 4 Quantitative Finance Website &nbsp;&middot;&nbsp; Docs &nbsp;&middot;&nbsp; News &nbsp;&middot;&nbsp; Features &nbsp;&middot;&nbsp; Shadow Account &nbsp;&middot;&nbsp; Demo &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Examples &nbsp;&middot;&nbsp; API / MCP &nbsp;&middot;&nbsp; Roadmap &nbsp;&middot;&nbsp; Contributors",
-        "headings": [
-          "📰 News",
-          "✨ Key Features",
-          "💡 What Is Vibe-Trading?",
-          "✨ What You Can Do",
-          "⚡ Quick Example",
-          "Portfolio drawdown periods",
-          "🧪 Research Workflow",
-          "📡 Data Sources & Smart Fallback"
+          "OpenHack",
+          "Install",
+          "Start your first scan",
+          "Providers",
+          "Dashboard",
+          "Pentests",
+          "Email verification (optional OpenHack sign-in)",
+          "Terminal commands"
         ],
         "commands": [
-          "pip install vibe-trading-ai\"></a>",
-          "pip install -U vibe-trading-ai==0.1.21",
-          "pip install -U vibe-trading-ai",
-          "pip install -U vibe-trading-ai",
-          "pip install vibe-trading-ai"
+          "pip install -e \".[test]\""
         ],
         "keywords": [
-          "agent",
-          "📰 news",
-          "✨ key features",
-          "💡 what is vibe-trading?",
-          "✨ what you can do"
+          "openhack",
+          "install",
+          "start your first scan",
+          "providers"
         ],
         "score": 100
       },
       "visual": {
         "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/pip-install.svg",
-        "thumbUrl": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/pip-install.svg",
-        "alt": "pip install vibe-trading-ai",
-        "sourceUrl": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/pip-install.svg",
+        "url": "https://raw.githubusercontent.com/openhackai/OpenHack/main/docs/assets/openhack-v2-demo.gif",
+        "thumbUrl": "https://raw.githubusercontent.com/openhackai/OpenHack/main/docs/assets/openhack-v2-demo.gif",
+        "alt": "OpenHack v2 demo showing onboarding, scanning, and reviewing findings",
+        "sourceUrl": "https://raw.githubusercontent.com/openhackai/OpenHack/main/docs/assets/openhack-v2-demo.gif",
         "promptHash": null
       },
       "classification": {
-        "primaryCategoryId": "ai",
+        "primaryCategoryId": "unclassified",
         "secondaryCategoryIds": [],
-        "confidence": 0.7,
+        "confidence": 0.4,
         "method": "rules",
         "reasons": [
-          "Matched agent"
+          "No taxonomy rule matched with enough confidence"
         ],
-        "signals": [
-          "agent"
-        ]
+        "signals": []
       },
       "rank": {
-        "globalRank": 14,
-        "categoryRank": 14,
-        "score": 92
+        "globalRank": 12,
+        "categoryRank": 12,
+        "score": 96
+      }
+    },
+    {
+      "id": "debpalash-voicestudio",
+      "owner": "debpalash",
+      "name": "VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "avatarUrl": "https://github.com/debpalash.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 13,
+        "starsGained": 656
+      },
+      "metadata": {
+        "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "language": "Python",
+        "topics": [],
+        "stars": 131229,
+        "forks": 14796,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/debpalash/VoiceStudio/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "VoiceStudio AI voice studio. On your device. Clone, design, dub, dictate, transcribe and narrate in 646 languages. Runs on your laptop, desktop, servers, phone, tablets and more Website · Download · Get started · Docs · VoiceStudio Pro · VoiceStudio Cloud Demo workspace · Default dark theme · Watch the HD tour Create local instrumental tracks or songs with https://acemusic.ai in Music → Make Music. See the docs/engines/ace-music-flash.md. Voice cloning Turn a clean reference recording into speech in a familiar voice. Video dubbing Translate and dub videos with speech timed to the original. Voice design Describe a voice in words and generate it. Local models Choose your engines and download o",
+        "headings": [
+          "What you can do",
+          "Pro and Cloud",
+          "Platforms",
+          "Get started",
+          "Documentation",
+          "Sponsors",
+          "Other projects",
+          "Team"
+        ],
+        "commands": [],
+        "keywords": [
+          "what you can do",
+          "pro and cloud",
+          "platforms",
+          "get started"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://app.supermetry.com/px/zfjiv7psp4ed.svg?c=VoiceStudio",
+        "thumbUrl": "https://app.supermetry.com/px/zfjiv7psp4ed.svg?c=VoiceStudio",
+        "alt": "views",
+        "sourceUrl": "https://app.supermetry.com/px/zfjiv7psp4ed.svg?c=VoiceStudio",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 13,
+        "categoryRank": 13,
+        "score": 94
       }
     }
   ],
@@ -1228,16 +1122,12 @@
       "categoryId": "ai",
       "repoIds": [
         "google-gnm",
-        "leonxlnx-cinetic",
-        "mattpocock-skills",
-        "fastrepl-anarlog",
-        "nvidia-physicsnemo",
-        "sickn33-agentic-awesome-skills",
-        "0x4m4-hexstrike-ai",
-        "seemoo-lab-openhaystack",
-        "google-gemini-gemini-skills",
         "hiveforensics-ai-knolo-core",
-        "hkuds-vibe-trading"
+        "leonxlnx-cinetic",
+        "1jehuang-jcode",
+        "sickn33-agentic-awesome-skills",
+        "ag-ui-protocol-ag-ui",
+        "fastrepl-anarlog"
       ],
       "sort": "score"
     },
@@ -1247,20 +1137,23 @@
       "label": "Needs Review",
       "categoryId": "unclassified",
       "repoIds": [
-        "commaai-openpilot",
+        "antirez-ds4",
+        "google-research-harness2",
+        "snailsploit-claude-red",
         "immich-app-immich",
-        "antirez-ds4"
+        "openhackai-openhack",
+        "debpalash-voicestudio"
       ],
       "sort": "score"
     }
   ],
   "health": {
     "status": "ok",
-    "candidateCount": 14,
-    "enrichedRepoCount": 14,
-    "unclassifiedRepoCount": 3,
+    "candidateCount": 13,
+    "enrichedRepoCount": 13,
+    "unclassifiedRepoCount": 6,
     "warnings": [
-      "11 repos used README images, 0 used Agnes images, 3 fell back to repository Open Graph covers"
+      "11 repos used README images, 0 used Agnes images, 2 fell back to repository Open Graph covers"
     ]
   }
 }
