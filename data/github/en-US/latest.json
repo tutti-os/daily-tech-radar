@@ -1,9 +1,9 @@
 {
   "schemaVersion": "trendreader.daily.v1",
-  "packageId": "github-daily-All-2026-12-22",
+  "packageId": "github-daily-All-2026-12-23",
   "locale": "en-US",
-  "generatedAt": "2026-12-22T20:16:37.841Z",
-  "expiresAt": "2026-12-23T20:16:37.841Z",
+  "generatedAt": "2026-12-23T20:16:53.292Z",
+  "expiresAt": "2026-12-24T20:16:53.292Z",
   "sourceWindow": {
     "since": "daily",
     "language": "All",
@@ -14,12 +14,12 @@
       "id": "github_trending_html",
       "role": "candidate",
       "status": "ok",
-      "itemCount": 20
+      "itemCount": 19
     }
   ],
   "taxonomy": {
-    "version": "2026-12-22",
-    "generatedAt": "2026-12-22T20:16:37.841Z",
+    "version": "2026-12-23",
+    "generatedAt": "2026-12-23T20:16:53.292Z",
     "categories": [
       {
         "id": "ai",
@@ -69,14 +69,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 1,
-        "starsGained": 2494
+        "starsGained": 2976
       },
       "metadata": {
         "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
         "language": "Python",
         "topics": [],
-        "stars": 8279,
-        "forks": 747,
+        "stars": 10907,
+        "forks": 902,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -149,14 +149,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 2,
-        "starsGained": 2300
+        "starsGained": 1059
       },
       "metadata": {
         "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "language": "Python",
         "topics": [],
-        "stars": 8101,
-        "forks": 726,
+        "stars": 8904,
+        "forks": 794,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -232,14 +232,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 3,
-        "starsGained": 568
+        "starsGained": 494
       },
       "metadata": {
         "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
         "language": "C++",
         "topics": [],
-        "stars": 12066,
-        "forks": 1291,
+        "stars": 12500,
+        "forks": 1312,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -303,90 +303,6 @@
       }
     },
     {
-      "id": "kalil0321-reverse-api-engineer",
-      "owner": "kalil0321",
-      "name": "reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "avatarUrl": "https://github.com/kalil0321.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 4,
-        "starsGained": 457
-      },
-      "metadata": {
-        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "language": "Python",
-        "topics": [],
-        "stars": 7555,
-        "forks": 772,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Reverse API Engineer",
-        "summary": "Turn websites into APIs. Browse or let an agent browse, and get a clean, typed client for the endpoints the site actually uses. 1. You give it a website and a goal \"fetch all Apple jobs\". 2. A browser visits the site, either driven by you or by an AI agent. 3. Network traffic is captured to a HAR file. 4. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings.",
-        "headings": [
-          "Reverse API Engineer",
-          "How it works",
-          "RAE Desktop preview",
-          "Install",
-          "Use it from your coding agent",
-          "Quick start",
-          "Browser opens. Navigate, interact, close when done.",
-          "→ ./scripts/apple_jobs_api/  (api_client.py, README.md, example_usage.py)"
-        ],
-        "commands": [
-          "pip install reverse-api-engineer",
-          "pip install \"reverse-api-engineer[manual]\"",
-          "npm install -g <pin>"
-        ],
-        "keywords": [
-          "api",
-          "reverse api engineer",
-          "how it works",
-          "rae desktop preview",
-          "install"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-desktop-demo.gif",
-        "thumbUrl": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-desktop-demo.gif",
-        "alt": "RAE Desktop recording an Airbnb search and running the generated Python client",
-        "sourceUrl": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-desktop-demo.gif",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "backend",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched api"
-        ],
-        "signals": [
-          "api"
-        ]
-      },
-      "rank": {
-        "globalRank": 4,
-        "categoryRank": 4,
-        "score": 112
-      }
-    },
-    {
       "id": "google-skills",
       "owner": "google",
       "name": "skills",
@@ -395,15 +311,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 5,
-        "starsGained": 109
+        "sourceRank": 4,
+        "starsGained": 430
       },
       "metadata": {
         "description": "Agent Skills for Google products and technologies",
         "language": "Python",
         "topics": [],
-        "stars": 26662,
-        "forks": 2230,
+        "stars": 27111,
+        "forks": 2257,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -461,9 +377,9 @@
         ]
       },
       "rank": {
-        "globalRank": 5,
-        "categoryRank": 5,
-        "score": 100.9
+        "globalRank": 4,
+        "categoryRank": 4,
+        "score": 112
       }
     },
     {
@@ -475,15 +391,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 6,
-        "starsGained": 829
+        "sourceRank": 5,
+        "starsGained": 744
       },
       "metadata": {
         "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
         "language": "Python",
         "topics": [],
-        "stars": 42328,
-        "forks": 6743,
+        "stars": 43079,
+        "forks": 6791,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -547,9 +463,9 @@
         ]
       },
       "rank": {
-        "globalRank": 6,
-        "categoryRank": 6,
-        "score": 108
+        "globalRank": 5,
+        "categoryRank": 5,
+        "score": 110
       }
     },
     {
@@ -561,15 +477,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 7,
-        "starsGained": 1024
+        "sourceRank": 6,
+        "starsGained": 508
       },
       "metadata": {
         "description": "the LLM vulnerability scanner",
         "language": "Python",
         "topics": [],
-        "stars": 12453,
-        "forks": 1873,
+        "stars": 12872,
+        "forks": 1897,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -631,9 +547,9 @@
         ]
       },
       "rank": {
-        "globalRank": 7,
-        "categoryRank": 7,
-        "score": 106
+        "globalRank": 6,
+        "categoryRank": 6,
+        "score": 108
       }
     },
     {
@@ -645,15 +561,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 8,
-        "starsGained": 516
+        "sourceRank": 7,
+        "starsGained": 839
       },
       "metadata": {
         "description": "",
         "language": "Python",
         "topics": [],
-        "stars": 32237,
-        "forks": 3195,
+        "stars": 32987,
+        "forks": 3237,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -711,9 +627,9 @@
         "signals": []
       },
       "rank": {
-        "globalRank": 8,
-        "categoryRank": 8,
-        "score": 104
+        "globalRank": 7,
+        "categoryRank": 7,
+        "score": 106
       }
     },
     {
@@ -725,15 +641,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 9,
-        "starsGained": 55
+        "sourceRank": 8,
+        "starsGained": 419
       },
       "metadata": {
         "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "language": "Go",
         "topics": [],
-        "stars": 59931,
-        "forks": 4650,
+        "stars": 60308,
+        "forks": 4675,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -800,9 +716,9 @@
         ]
       },
       "rank": {
-        "globalRank": 9,
-        "categoryRank": 9,
-        "score": 87.5
+        "globalRank": 8,
+        "categoryRank": 8,
+        "score": 104
       }
     },
     {
@@ -814,15 +730,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 10,
-        "starsGained": 1088
+        "sourceRank": 9,
+        "starsGained": 821
       },
       "metadata": {
         "description": "The #1 Open Source Pentest Harness",
         "language": "TypeScript",
         "topics": [],
-        "stars": 4827,
-        "forks": 754,
+        "stars": 5677,
+        "forks": 848,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -879,9 +795,9 @@
         "signals": []
       },
       "rank": {
-        "globalRank": 10,
-        "categoryRank": 10,
-        "score": 100
+        "globalRank": 9,
+        "categoryRank": 9,
+        "score": 102
       }
     },
     {
@@ -893,15 +809,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 11,
-        "starsGained": 918
+        "sourceRank": 10,
+        "starsGained": 571
       },
       "metadata": {
         "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
         "language": "HTML",
         "topics": [],
-        "stars": 13071,
-        "forks": 1393,
+        "stars": 13608,
+        "forks": 1419,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -962,9 +878,9 @@
         ]
       },
       "rank": {
-        "globalRank": 11,
-        "categoryRank": 11,
-        "score": 98
+        "globalRank": 10,
+        "categoryRank": 10,
+        "score": 100
       }
     },
     {
@@ -976,15 +892,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 12,
-        "starsGained": 336
+        "sourceRank": 11,
+        "starsGained": 269
       },
       "metadata": {
         "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
         "language": "Rust",
         "topics": [],
-        "stars": 23700,
-        "forks": 2777,
+        "stars": 23932,
+        "forks": 2788,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1042,9 +958,9 @@
         ]
       },
       "rank": {
-        "globalRank": 12,
-        "categoryRank": 12,
-        "score": 96
+        "globalRank": 11,
+        "categoryRank": 11,
+        "score": 98
       }
     },
     {
@@ -1056,15 +972,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 13,
-        "starsGained": 16
+        "sourceRank": 12,
+        "starsGained": 310
       },
       "metadata": {
         "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
         "language": "JavaScript",
         "topics": [],
-        "stars": 175340,
-        "forks": 78576,
+        "stars": 175628,
+        "forks": 78595,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1125,9 +1041,9 @@
         ]
       },
       "rank": {
-        "globalRank": 13,
-        "categoryRank": 13,
-        "score": 75.6
+        "globalRank": 12,
+        "categoryRank": 12,
+        "score": 96
       }
     },
     {
@@ -1139,15 +1055,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 14,
-        "starsGained": 415
+        "sourceRank": 13,
+        "starsGained": 1255
       },
       "metadata": {
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "language": "Python",
         "topics": [],
-        "stars": 167135,
-        "forks": 17489,
+        "stars": 168369,
+        "forks": 17591,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1211,9 +1127,9 @@
         ]
       },
       "rank": {
-        "globalRank": 14,
-        "categoryRank": 14,
-        "score": 92
+        "globalRank": 13,
+        "categoryRank": 13,
+        "score": 94
       }
     },
     {
@@ -1225,15 +1141,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 15,
-        "starsGained": 803
+        "sourceRank": 14,
+        "starsGained": 648
       },
       "metadata": {
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
         "topics": [],
-        "stars": 13147,
-        "forks": 1001,
+        "stars": 13748,
+        "forks": 1030,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1249,16 +1165,16 @@
       },
       "readmeSignals": {
         "title": "or",
-        "summary": "The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. Windows and Linux builds beta and the macOS DMG are on https://anarlog.so/download. Every option is under install.",
+        "summary": "The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. On Windows 10 or 11, x64 beta, in PowerShell: The first command adds the Microsoft Visual C++ runtime that anarlog needs. The second installs anarlog from Microsoft Store.",
         "headings": [
           "Install",
           "APT repository (Debian and Ubuntu)",
+          "Arch Linux",
+          "Other Linux distributions",
           "Why anarlog",
           "anarlog, Granola, and Otter",
           "Anarlog 2.0: rebuilt in GPUI",
-          "What runs where",
-          "How AI works",
-          "CLI and MCP"
+          "What runs where"
         ],
         "commands": [
           "cargo install --locked --path apps/cli"
@@ -1267,8 +1183,8 @@
           "ai",
           "install",
           "apt repository (debian and ubuntu)",
-          "why anarlog",
-          "anarlog, granola, and otter"
+          "arch linux",
+          "other linux distributions"
         ],
         "score": 100
       },
@@ -1293,9 +1209,9 @@
         ]
       },
       "rank": {
-        "globalRank": 15,
-        "categoryRank": 15,
-        "score": 90
+        "globalRank": 14,
+        "categoryRank": 14,
+        "score": 92
       }
     },
     {
@@ -1307,15 +1223,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 16,
-        "starsGained": 310
+        "sourceRank": 15,
+        "starsGained": 534
       },
       "metadata": {
         "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
         "language": "TypeScript",
         "topics": [],
-        "stars": 128471,
-        "forks": 16705,
+        "stars": 128916,
+        "forks": 16756,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1383,9 +1299,9 @@
         ]
       },
       "rank": {
-        "globalRank": 16,
-        "categoryRank": 16,
-        "score": 88
+        "globalRank": 15,
+        "categoryRank": 15,
+        "score": 90
       }
     },
     {
@@ -1397,15 +1313,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 17,
-        "starsGained": 110
+        "sourceRank": 16,
+        "starsGained": 495
       },
       "metadata": {
         "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
         "language": "HTML",
         "topics": [],
-        "stars": 7382,
-        "forks": 354,
+        "stars": 7860,
+        "forks": 368,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1463,9 +1379,9 @@
         ]
       },
       "rank": {
-        "globalRank": 17,
-        "categoryRank": 17,
-        "score": 77
+        "globalRank": 16,
+        "categoryRank": 16,
+        "score": 88
       }
     },
     {
@@ -1477,15 +1393,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 18,
-        "starsGained": 32
+        "sourceRank": 17,
+        "starsGained": 291
       },
       "metadata": {
         "description": "Next generation frontend tooling. It's fast!",
         "language": "TypeScript",
         "topics": [],
-        "stars": 84737,
-        "forks": 9337,
+        "stars": 85004,
+        "forks": 9351,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1540,9 +1456,9 @@
         ]
       },
       "rank": {
-        "globalRank": 18,
-        "categoryRank": 18,
-        "score": 67.2
+        "globalRank": 17,
+        "categoryRank": 17,
+        "score": 86
       }
     },
     {
@@ -1554,15 +1470,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 19,
-        "starsGained": 1932
+        "sourceRank": 18,
+        "starsGained": 1287
       },
       "metadata": {
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "topics": [],
-        "stars": 10274,
-        "forks": 640,
+        "stars": 11447,
+        "forks": 710,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1622,9 +1538,9 @@
         ]
       },
       "rank": {
-        "globalRank": 19,
-        "categoryRank": 19,
-        "score": 82
+        "globalRank": 18,
+        "categoryRank": 18,
+        "score": 84
       }
     },
     {
@@ -1636,15 +1552,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 20,
-        "starsGained": 412
+        "sourceRank": 19,
+        "starsGained": 858
       },
       "metadata": {
         "description": "real time face swap and one-click video deepfake with only a single image",
         "language": "Python",
         "topics": [],
-        "stars": 100548,
-        "forks": 14732,
+        "stars": 101422,
+        "forks": 14806,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1709,9 +1625,9 @@
         ]
       },
       "rank": {
-        "globalRank": 20,
-        "categoryRank": 20,
-        "score": 80
+        "globalRank": 19,
+        "categoryRank": 19,
+        "score": 82
       }
     }
   ],
@@ -1725,17 +1641,17 @@
         "nvidia-noca",
         "google-gnm",
         "deepseek-ai-3fs",
+        "google-skills",
         "hkuds-vibe-trading",
         "nvidia-garak",
-        "google-skills",
+        "alibaba-open-code-review",
         "mengto-skills",
         "1jehuang-jcode",
         "nextlevelbuilder-ui-ux-pro-max-skill",
         "fastrepl-anarlog",
         "earendil-works-pi",
-        "alibaba-open-code-review",
-        "leonxlnx-cinetic",
-        "jakubantalik-transitions-dev"
+        "jakubantalik-transitions-dev",
+        "leonxlnx-cinetic"
       ],
       "sort": "score"
     },
@@ -1761,16 +1677,6 @@
       "sort": "score"
     },
     {
-      "id": "backend",
-      "type": "category",
-      "label": "Backend",
-      "categoryId": "backend",
-      "repoIds": [
-        "kalil0321-reverse-api-engineer"
-      ],
-      "sort": "score"
-    },
-    {
       "id": "unclassified",
       "type": "review",
       "label": "Needs Review",
@@ -1784,11 +1690,11 @@
   ],
   "health": {
     "status": "ok",
-    "candidateCount": 20,
-    "enrichedRepoCount": 20,
+    "candidateCount": 19,
+    "enrichedRepoCount": 19,
     "unclassifiedRepoCount": 2,
     "warnings": [
-      "17 repos used README images, 0 used Agnes images, 3 fell back to repository Open Graph covers"
+      "16 repos used README images, 0 used Agnes images, 3 fell back to repository Open Graph covers"
     ]
   }
 }
