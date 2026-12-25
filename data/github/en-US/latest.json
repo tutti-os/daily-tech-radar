@@ -1,9 +1,9 @@
 {
   "schemaVersion": "trendreader.daily.v1",
-  "packageId": "github-daily-All-2026-12-24",
+  "packageId": "github-daily-All-2026-12-25",
   "locale": "en-US",
-  "generatedAt": "2026-12-24T20:17:06.014Z",
-  "expiresAt": "2026-12-25T20:17:06.014Z",
+  "generatedAt": "2026-12-25T20:16:19.785Z",
+  "expiresAt": "2026-12-26T20:16:19.785Z",
   "sourceWindow": {
     "since": "daily",
     "language": "All",
@@ -14,12 +14,12 @@
       "id": "github_trending_html",
       "role": "candidate",
       "status": "ok",
-      "itemCount": 18
+      "itemCount": 14
     }
   ],
   "taxonomy": {
-    "version": "2026-12-24",
-    "generatedAt": "2026-12-24T20:17:06.014Z",
+    "version": "2026-12-25",
+    "generatedAt": "2026-12-25T20:16:19.785Z",
     "categories": [
       {
         "id": "ai",
@@ -60,71 +60,62 @@
   },
   "repos": [
     {
-      "id": "nextlevelbuilder-ui-ux-pro-max-skill",
-      "owner": "nextlevelbuilder",
-      "name": "ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "avatarUrl": "https://github.com/nextlevelbuilder.png",
+      "id": "ccch1mneyyy-dsh-go",
+      "owner": "ccch1mneyyy",
+      "name": "dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "avatarUrl": "https://github.com/ccch1mneyyy.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 1,
-        "starsGained": 1267
+        "starsGained": 2386
       },
       "metadata": {
-        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "language": "Python",
+        "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+        "language": "Dart",
         "topics": [],
-        "stars": 169787,
-        "forks": 17698,
+        "stars": 77447,
+        "forks": 3215,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
         "topLanguages": [
-          "Python"
+          "Dart"
         ]
       },
       "readmeRef": {
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/README.md"
       },
       "readmeSignals": {
-        "title": "[UI UX Pro Max](https://uupm.cc)",
-        "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks. If you find this useful, consider supporting the project: Other projects NextLevelBuilder.io | GoClaw.sh | AgentKit.best | TOSE.sh Turn an idea into a 3D scene worth exploring. Visual inspiration, not a benchmark. An author-supplied project recorded before this skill existed; its UI contains Vietnamese. Historical footage, not an English demo or a runtime test of the skill — see media provenance . The flagship feature of v2.0 is the Design System Generator - an AI-powered reasoning engine that analyzes your project requirements and generates a complete, tailored design syst",
+        "title": null,
+        "summary": "A community client for DeepSeek Harness and other coding agents, on Android · iOS · HarmonyOS · Windows · macOS · Linux user guide · architecture . Android arm64 APK in-app updates · iOS unsigned IPA · HarmonyOS unsigned HAP · Windows x64 installer & zip · macOS dmg Apple silicon & Intel · Linux x64 AppImage & tar.gz. Chat with DSH natively on your phone, or switch to Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, and custom ACP agents in the same UI. Enter an API key once under Model Channels to share it across compatible agents, or connect over SSH even to machines that do not have DSH installed.",
         "headings": [
-          "[UI UX Pro Max](https://uupm.cc)",
-          "What's New in v2.0",
-          "Intelligent Design System Generation",
-          "How Design System Generation Works",
-          "194 Industry-Specific Reasoning Rules",
-          "Features",
-          "Resilient Text and Compact UI",
-          "Style Taxonomy"
+          "What else is inside",
+          "Install",
+          "Privacy and risks",
+          "Community and contributing",
+          "License and credits"
         ],
-        "commands": [
-          "npm install -g ui-ux-pro-max-cli",
-          "npm install -g ui-ux-pro-max-cli",
-          "npm install -g ui-ux-pro-max-cli@latest",
-          "npm install -g ui-ux-pro-max-cli",
-          "npm install -g ui-ux-pro-max-cli"
-        ],
+        "commands": [],
         "keywords": [
-          "ai",
-          "[ui ux pro max](https://uupm.cc)",
-          "what's new in v2.0",
-          "intelligent design system generation",
-          "how design system generation works"
+          "agent",
+          "what else is inside",
+          "install",
+          "privacy and risks",
+          "community and contributing"
         ],
-        "score": 100
+        "score": 85
       },
       "visual": {
         "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png",
-        "thumbUrl": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png",
-        "alt": "UI UX Pro Max",
-        "sourceUrl": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png",
+        "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/docs/assets/hero-en-light.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/docs/assets/hero-en-light.webp",
+        "alt": "DSH Go: Your AI agents, in your pocket",
+        "sourceUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/docs/assets/hero-en-light.webp",
         "promptHash": null
       },
       "classification": {
@@ -133,10 +124,10 @@
         "confidence": 0.7,
         "method": "rules",
         "reasons": [
-          "Matched ai"
+          "Matched agent"
         ],
         "signals": [
-          "ai"
+          "agent"
         ]
       },
       "rank": {
@@ -155,14 +146,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 2,
-        "starsGained": 550
+        "starsGained": 882
       },
       "metadata": {
         "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
         "language": "JavaScript",
         "topics": [],
-        "stars": 9270,
-        "forks": 586,
+        "stars": 10083,
+        "forks": 631,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -226,587 +217,6 @@
       }
     },
     {
-      "id": "google-skills",
-      "owner": "google",
-      "name": "skills",
-      "url": "https://github.com/google/skills",
-      "avatarUrl": "https://github.com/google.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 3,
-        "starsGained": 265
-      },
-      "metadata": {
-        "description": "Agent Skills for Google products and technologies",
-        "language": "Python",
-        "topics": [],
-        "stars": 27372,
-        "forks": 2268,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/google/skills/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Agent Skills",
-        "summary": "This repository contains https://agentskills.io/home for Google products and technologies, including https://cloud.google.com. When prompted, select specific skills or all skills, the target agents to configure, and the installation scope project or global. If npx is not available in your environment, install https://nodejs.org/en/download, which includes npm and npx. To update previously installed skills to the latest versions, run the following command. This command gives you an option to also remove obsolete skills. Getting started with Google Cloud ./skills/cloud/google-cloud-recipe-auth ./skills/cloud/google-cloud-recipe-foundation-builder ./skills/cloud/google-cloud-recipe-onboarding M",
-        "headings": [
-          "Agent Skills",
-          "Installation",
-          "Updating Skills",
-          "Available Skills",
-          "Additional Google skills",
-          "Plugins",
-          "Support",
-          "Contributing"
-        ],
-        "commands": [],
-        "keywords": [
-          "agent",
-          "agent skills",
-          "installation",
-          "updating skills",
-          "available skills"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "repository_open_graph",
-        "url": "https://opengraph.githubassets.com/daily-tech-radar/google/skills",
-        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/google/skills",
-        "alt": "google/skills",
-        "sourceUrl": "https://github.com/google/skills",
-        "promptHash": "sha256:789e517be952"
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched agent"
-        ],
-        "signals": [
-          "agent"
-        ]
-      },
-      "rank": {
-        "globalRank": 3,
-        "categoryRank": 3,
-        "score": 114
-      }
-    },
-    {
-      "id": "nvidia-noca",
-      "owner": "NVIDIA",
-      "name": "NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "avatarUrl": "https://github.com/NVIDIA.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 4,
-        "starsGained": 1654
-      },
-      "metadata": {
-        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-        "language": "Python",
-        "topics": [],
-        "stars": 12139,
-        "forks": 1019,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/NVIDIA/NOCA/main/README.md"
-      },
-      "readmeSignals": {
-        "title": null,
-        "summary": "Run AI agents across multiple desktops from one terminal. Docs &nbsp;·&nbsp; Quick Start &nbsp;·&nbsp; CLI Reference &nbsp;·&nbsp; Examples &nbsp;·&nbsp; Paper &nbsp;·&nbsp; Blog &nbsp;·&nbsp; Security NOCA is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes. NOCA provides the agent and tools to configure, run, and inspect experiments. https://github.com/NVIDIA/OpenShell provides the sandbox the agent runs in, with runtime controls for filesystem and ",
-        "headings": [
-          "Research focus",
-          "Benchmark Results",
-          "What is in this repository",
-          "How it works",
-          "Run an experiment",
-          "The agent",
-          "Example experiments",
-          "Inspect a recorded run"
-        ],
-        "commands": [],
-        "keywords": [
-          "agent",
-          "research focus",
-          "benchmark results",
-          "what is in this repository",
-          "how it works"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/NVIDIA/NOCA/main/docs/architecture.svg",
-        "thumbUrl": "https://raw.githubusercontent.com/NVIDIA/NOCA/main/docs/architecture.svg",
-        "alt": "NOCA architecture: the operator drives the CLI, which creates an OpenShell sandbox running the agent, which controls the target VM through HTTPS tool services",
-        "sourceUrl": "https://raw.githubusercontent.com/NVIDIA/NOCA/main/docs/architecture.svg",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched agent"
-        ],
-        "signals": [
-          "agent"
-        ]
-      },
-      "rank": {
-        "globalRank": 4,
-        "categoryRank": 4,
-        "score": 112
-      }
-    },
-    {
-      "id": "earendil-works-pi",
-      "owner": "earendil-works",
-      "name": "pi",
-      "url": "https://github.com/earendil-works/pi",
-      "avatarUrl": "https://github.com/earendil-works.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 5,
-        "starsGained": 424
-      },
-      "metadata": {
-        "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-        "language": "TypeScript",
-        "topics": [],
-        "stars": 129351,
-        "forks": 16803,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "TypeScript"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/earendil-works/pi/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Pi",
-        "summary": "New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues daily. See CONTRIBUTING.md. Pi is a minimal, extensible agent harness that you can make your own. Adapt Pi to your workflows, not the other way around. Customize Pi with packages/coding-agent/docs/extensions.md, packages/coding-agent/docs/skills.md, packages/coding-agent/docs/prompt-templates.md, and packages/coding-agent/docs/themes.md. Bundle them as packages/coding-agent/docs/packages.md and share via npm or git. Pi ships with powerful defaults but skips features like sub-agents and plan mode. Ask Pi to build what you want, or install a package that does it your way.",
-        "headings": [
-          "Pi",
-          "Getting started",
-          "Run with Nix",
-          "Packages",
-          "Permissions & Containerization",
-          "Contributing",
-          "Development",
-          "Using local packages outside the monorepo"
-        ],
-        "commands": [
-          "npm install -g --ignore-scripts @earendil-works/pi-coding-agent",
-          "npm install --ignore-scripts  # Install all dependencies without running lifecycle scripts",
-          "npm install --ignore-scripts"
-        ],
-        "keywords": [
-          "ai",
-          "agent",
-          "llm",
-          "pi",
-          "getting started",
-          "run with nix",
-          "packages"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/images/exy.png",
-        "thumbUrl": "https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/images/exy.png",
-        "alt": "Exy mascot",
-        "sourceUrl": "https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/images/exy.png",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.9,
-        "method": "rules",
-        "reasons": [
-          "Matched ai",
-          "Matched agent",
-          "Matched llm"
-        ],
-        "signals": [
-          "ai",
-          "agent",
-          "llm"
-        ]
-      },
-      "rank": {
-        "globalRank": 5,
-        "categoryRank": 5,
-        "score": 110
-      }
-    },
-    {
-      "id": "stablyai-orca",
-      "owner": "stablyai",
-      "name": "orca",
-      "url": "https://github.com/stablyai/orca",
-      "avatarUrl": "https://github.com/stablyai.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 6,
-        "starsGained": 3015
-      },
-      "metadata": {
-        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "language": "TypeScript",
-        "topics": [],
-        "stars": 210529,
-        "forks": 13663,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "TypeScript"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/stablyai/orca/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "macOS (Homebrew)",
-        "summary": "中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский · Українська Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away. Download Orca &nbsp;·&nbsp; Explore bots → Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Run any agent in Chat UI or as the raw CLI, and move a conversation between the two without losing context.",
-        "headings": [
-          "Features",
-          "Orca Bots",
-          "Chat or Terminal",
-          "Orchestrate Agents",
-          "Run Anywhere",
-          "Mobile App",
-          "Review AI Output",
-          "Git Integration"
-        ],
-        "commands": [],
-        "keywords": [
-          "ai",
-          "features",
-          "orca bots",
-          "chat or terminal",
-          "orchestrate agents"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/stablyai/orca/main/resources/build/icon.png",
-        "thumbUrl": "https://raw.githubusercontent.com/stablyai/orca/main/resources/build/icon.png",
-        "alt": "Orca",
-        "sourceUrl": "https://raw.githubusercontent.com/stablyai/orca/main/resources/build/icon.png",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched ai"
-        ],
-        "signals": [
-          "ai"
-        ]
-      },
-      "rank": {
-        "globalRank": 6,
-        "categoryRank": 6,
-        "score": 108
-      }
-    },
-    {
-      "id": "kalil0321-reverse-api-engineer",
-      "owner": "kalil0321",
-      "name": "reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "avatarUrl": "https://github.com/kalil0321.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 7,
-        "starsGained": 851
-      },
-      "metadata": {
-        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "language": "Python",
-        "topics": [],
-        "stars": 9783,
-        "forks": 928,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Reverse API Engineer",
-        "summary": "Turn websites into APIs. Browse or let an agent browse, and get a clean, typed client for the endpoints the site actually uses. 1. You give it a website and a goal \"fetch all Apple jobs\". 2. A browser visits the site, either driven by you or by an AI agent. 3. Network traffic is captured to a HAR file. 4. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings.",
-        "headings": [
-          "Reverse API Engineer",
-          "How it works",
-          "RAE Desktop preview",
-          "Install",
-          "Use it from your coding agent",
-          "Quick start",
-          "Browser opens. Navigate, interact, close when done.",
-          "→ ./scripts/apple_jobs_api/  (api_client.py, README.md, example_usage.py)"
-        ],
-        "commands": [
-          "pip install reverse-api-engineer",
-          "pip install \"reverse-api-engineer[manual]\"",
-          "npm install -g <pin>",
-          "pip install \"reverse-api-engineer[antigravity]\""
-        ],
-        "keywords": [
-          "api",
-          "reverse api engineer",
-          "how it works",
-          "rae desktop preview",
-          "install"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-desktop-demo.gif",
-        "thumbUrl": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-desktop-demo.gif",
-        "alt": "RAE Desktop recording an Airbnb search and running the generated Python client",
-        "sourceUrl": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-desktop-demo.gif",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "backend",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched api"
-        ],
-        "signals": [
-          "api"
-        ]
-      },
-      "rank": {
-        "globalRank": 7,
-        "categoryRank": 7,
-        "score": 106
-      }
-    },
-    {
-      "id": "f-prompts-chat",
-      "owner": "f",
-      "name": "prompts.chat",
-      "url": "https://github.com/f/prompts.chat",
-      "avatarUrl": "https://github.com/f.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 8,
-        "starsGained": 146
-      },
-      "metadata": {
-        "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "language": "MDX",
-        "topics": [],
-        "stars": 181018,
-        "forks": 22923,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "MDX"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/f/prompts.chat/main/README.md"
-      },
-      "readmeSignals": {
-        "title": null,
-        "summary": "The world's largest open-source prompt library for AI Works with ChatGPT, Claude, Gemini, Llama, Mistral, and more formerly known as Awesome ChatGPT Prompts 🌐 Browse Prompts • 📖 Read the Book • 📄 View on GitHub • 🚀 Self-Host 🏆 Featured in Forbes · 🎓 Referenced by Harvard , Columbia · 📄 40+ academic citations · ❤️ Most liked dataset on Hugging Face ⭐ 143k+ GitHub stars · 🏅 GitHub Staff Pick · 🚀 First prompt library Dec 2022 Loved by AI pioneers: Greg Brockman OpenAI Co-Founder · Wojciech Zaremba OpenAI Co-Founder · Clement Delangue Hugging Face CEO · Thomas Dohmke Former GitHub CEO",
-        "headings": [
-          "What is this?",
-          "🤖 Bots & Bot Teams",
-          "📖 The Interactive Book of Prompting",
-          "🎮 Prompting for Kids",
-          "🚀 Self-Hosting",
-          "🔌 Integrations",
-          "CLI",
-          "Claude Code Plugin"
-        ],
-        "commands": [
-          "npm install && npm run setup"
-        ],
-        "keywords": [
-          "what is this?",
-          "🤖 bots & bot teams",
-          "📖 the interactive book of prompting",
-          "🎮 prompting for kids"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://prompts.chat/promi.svg",
-        "thumbUrl": "https://prompts.chat/promi.svg",
-        "alt": "Promi",
-        "sourceUrl": "https://prompts.chat/promi.svg",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "unclassified",
-        "secondaryCategoryIds": [],
-        "confidence": 0.4,
-        "method": "rules",
-        "reasons": [
-          "No taxonomy rule matched with enough confidence"
-        ],
-        "signals": []
-      },
-      "rank": {
-        "globalRank": 8,
-        "categoryRank": 8,
-        "score": 98.6
-      }
-    },
-    {
-      "id": "hacksider-deep-live-cam",
-      "owner": "hacksider",
-      "name": "Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "avatarUrl": "https://github.com/hacksider.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 9,
-        "starsGained": 447
-      },
-      "metadata": {
-        "description": "real time face swap and one-click video deepfake with only a single image",
-        "language": "Python",
-        "topics": [],
-        "stars": 101818,
-        "forks": 14835,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/hacksider/Deep-Live-Cam/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Ensure you use the installed Python 3.14",
-        "summary": "Real-time face swap and video deepfake with a single click and only a single image. This deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists in animating custom characters, creating engaging content, and even using models for clothing design. We are aware of the potential for unethical applications and are committed to preventative measures. A built-in check prevents the program from processing inappropriate media nudity, graphic content, sensitive material like war footage, etc.. We will continue to develop this project responsibly, adhering to the law and ethics. We may shut down the project or add watermarks if legally required.",
-        "headings": [
-          "Disclaimer",
-          "Pre-built Deep-Live-Cam 2.9 Ultimate!",
-          "TLDR; Live Deepfake in just 3 Clicks",
-          "Features & Uses - Everything is in real-time",
-          "Forehead adjustment",
-          "Mouth Mask",
-          "Face Mapping",
-          "Your Movie, Your Face"
-        ],
-        "commands": [
-          "pip install -r requirements.txt",
-          "pip install -r requirements.txt",
-          "pip install -r requirements.txt",
-          "pip install -r requirements.txt",
-          "pip install git+https://github.com/xinntao/BasicSR.git@master",
-          "pip install git+https://github.com/TencentARC/GFPGAN.git@master"
-        ],
-        "keywords": [
-          "cli",
-          "disclaimer",
-          "pre-built deep-live-cam 2.9 ultimate!",
-          "tldr; live deepfake in just 3 clicks",
-          "features & uses - everything is in real-time"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://github.com/user-attachments/assets/af825228-852c-411b-b787-ffd9aac72fc6",
-        "thumbUrl": "https://github.com/user-attachments/assets/af825228-852c-411b-b787-ffd9aac72fc6",
-        "alt": "easysteps",
-        "sourceUrl": "https://github.com/user-attachments/assets/af825228-852c-411b-b787-ffd9aac72fc6",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "tools",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched cli"
-        ],
-        "signals": [
-          "cli"
-        ]
-      },
-      "rank": {
-        "globalRank": 9,
-        "categoryRank": 9,
-        "score": 102
-      }
-    },
-    {
       "id": "alibaba-open-code-review",
       "owner": "alibaba",
       "name": "open-code-review",
@@ -815,15 +225,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 10,
-        "starsGained": 440
+        "sourceRank": 3,
+        "starsGained": 455
       },
       "metadata": {
         "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "language": "Go",
         "topics": [],
-        "stars": 60788,
-        "forks": 4702,
+        "stars": 61213,
+        "forks": 4736,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -890,9 +300,673 @@
         ]
       },
       "rank": {
+        "globalRank": 3,
+        "categoryRank": 3,
+        "score": 114
+      }
+    },
+    {
+      "id": "mlflow-mlflow",
+      "owner": "mlflow",
+      "name": "mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "avatarUrl": "https://github.com/mlflow.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 4,
+        "starsGained": 95
+      },
+      "metadata": {
+        "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "language": "Python",
+        "topics": [],
+        "stars": 30254,
+        "forks": 6843,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/mlflow/mlflow/master/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "The Open Source AI Engineering Platform for Agents, LLMs & Models MLflow is the largest open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to https://mlflow.org/llm-tracing, https://mlflow.org/llm-evaluation, https://mlflow.org/ai-monitoring, and https://mlflow.org/prompt-optimization production-quality AI applications while controlling costs and managing access to models and data. With over 60 million monthly downloads, thousands of organizations rely on MLflow each day to ship AI to production with confidence.",
+        "headings": [
+          "Get Started in 3 Simple Steps",
+          "LLMs & Agents",
+          "Model Training",
+          "Integrations",
+          "OpenTelemetry",
+          "Agent Frameworks (Python)",
+          "Agent Frameworks (TypeScript)",
+          "Agent Frameworks (Java)"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "agent",
+          "llm",
+          "model",
+          "get started in 3 simple steps",
+          "llms & agents",
+          "model training",
+          "integrations"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/readme-tracing.png",
+        "thumbUrl": "https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/readme-tracing.png",
+        "alt": "Observability",
+        "sourceUrl": "https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/readme-tracing.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.9,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent",
+          "Matched llm",
+          "Matched model"
+        ],
+        "signals": [
+          "ai",
+          "agent",
+          "llm",
+          "model"
+        ]
+      },
+      "rank": {
+        "globalRank": 4,
+        "categoryRank": 4,
+        "score": 101.5
+      }
+    },
+    {
+      "id": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "avatarUrl": "https://github.com/nextlevelbuilder.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 5,
+        "starsGained": 1963
+      },
+      "metadata": {
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "language": "Python",
+        "topics": [],
+        "stars": 171560,
+        "forks": 17855,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "[UI UX Pro Max](https://uupm.cc)",
+        "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks. If you find this useful, consider supporting the project: Other projects NextLevelBuilder.io | GoClaw.sh | AgentKit.best | TOSE.sh Turn an idea into a 3D scene worth exploring. Visual inspiration, not a benchmark. An author-supplied project recorded before this skill existed; its UI contains Vietnamese. Historical footage, not an English demo or a runtime test of the skill — see media provenance . The flagship feature of v2.0 is the Design System Generator - an AI-powered reasoning engine that analyzes your project requirements and generates a complete, tailored design syst",
+        "headings": [
+          "[UI UX Pro Max](https://uupm.cc)",
+          "What's New in v2.0",
+          "Intelligent Design System Generation",
+          "How Design System Generation Works",
+          "194 Industry-Specific Reasoning Rules",
+          "Features",
+          "Resilient Text and Compact UI",
+          "Style Taxonomy"
+        ],
+        "commands": [
+          "npm install -g ui-ux-pro-max-cli",
+          "npm install -g ui-ux-pro-max-cli",
+          "npm install -g ui-ux-pro-max-cli@latest",
+          "npm install -g ui-ux-pro-max-cli",
+          "npm install -g ui-ux-pro-max-cli"
+        ],
+        "keywords": [
+          "ai",
+          "[ui ux pro max](https://uupm.cc)",
+          "what's new in v2.0",
+          "intelligent design system generation",
+          "how design system generation works"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png",
+        "thumbUrl": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png",
+        "alt": "UI UX Pro Max",
+        "sourceUrl": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 5,
+        "categoryRank": 5,
+        "score": 110
+      }
+    },
+    {
+      "id": "kalil0321-reverse-api-engineer",
+      "owner": "kalil0321",
+      "name": "reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "avatarUrl": "https://github.com/kalil0321.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 6,
+        "starsGained": 1522
+      },
+      "metadata": {
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "topics": [],
+        "stars": 11310,
+        "forks": 1056,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Reverse API Engineer",
+        "summary": "Turn websites into APIs. Browse or let an agent browse, and get a clean, typed client for the endpoints the site actually uses. 1. You give it a website and a goal \"fetch all Apple jobs\". 2. A browser visits the site, either driven by you or by an AI agent. 3. Network traffic is captured to a HAR file. 4. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings.",
+        "headings": [
+          "Reverse API Engineer",
+          "How it works",
+          "RAE Desktop preview",
+          "Install",
+          "Use it from your coding agent",
+          "Quick start",
+          "Browser opens. Navigate, interact, close when done.",
+          "→ ./scripts/apple_jobs_api/  (api_client.py, README.md, example_usage.py)"
+        ],
+        "commands": [
+          "pip install reverse-api-engineer",
+          "pip install \"reverse-api-engineer[manual]\"",
+          "npm install -g <pin>",
+          "pip install \"reverse-api-engineer[antigravity]\""
+        ],
+        "keywords": [
+          "api",
+          "reverse api engineer",
+          "how it works",
+          "rae desktop preview",
+          "install"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-desktop-demo.gif",
+        "thumbUrl": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-desktop-demo.gif",
+        "alt": "RAE Desktop recording an Airbnb search and running the generated Python client",
+        "sourceUrl": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-desktop-demo.gif",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "backend",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched api"
+        ],
+        "signals": [
+          "api"
+        ]
+      },
+      "rank": {
+        "globalRank": 6,
+        "categoryRank": 6,
+        "score": 108
+      }
+    },
+    {
+      "id": "gamer92000-echo-dot-assist",
+      "owner": "Gamer92000",
+      "name": "echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "avatarUrl": "https://github.com/Gamer92000.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 7,
+        "starsGained": 293
+      },
+      "metadata": {
+        "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+        "language": "C",
+        "topics": [],
+        "stars": 3686,
+        "forks": 336,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "C"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/Gamer92000/echo-dot-assist/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "echo-dot-assist",
+        "summary": "Turn an old Amazon Echo into a Home Assistant voice satellite that never talks to Amazon. The Echo keeps what it is good at: Amazon's microphone processing and wake word engine, so it still hears you across the room and over its own music. Only Alexa goes. In its place runs hassmic, a small daemon that Home Assistant finds as an ESPHome device, with no YAML and no add-on. | | Echo | Model | Codename | Way in | | ✅ | Echo Dot 3rd gen 2018 | D9N29T | devices/donut/README.md | open the case, wires on test pads | | ✅ | Echo Dot 2nd gen 2016 | RS03QR | devices/biscuit/README.md | micro-USB, no soldering | | ✅ | Echo 2nd gen 2017 | XC56PY | devices/radar/README.md | open the case, solder USB to th",
+        "headings": [
+          "echo-dot-assist",
+          "Supported Echos",
+          "What you get",
+          "On the Echo",
+          "Requirements",
+          "Install",
+          "Updating",
+          "When something is wrong"
+        ],
+        "commands": [],
+        "keywords": [
+          "echo-dot-assist",
+          "supported echos",
+          "what you get",
+          "on the echo"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/Gamer92000/echo-dot-assist/main/docs/img/overview-light.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/Gamer92000/echo-dot-assist/main/docs/img/overview-light.svg",
+        "alt": "Inside the Echo, Amazon",
+        "sourceUrl": "https://raw.githubusercontent.com/Gamer92000/echo-dot-assist/main/docs/img/overview-light.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 7,
+        "categoryRank": 7,
+        "score": 106
+      }
+    },
+    {
+      "id": "ccch1mneyyy-dsh-tui",
+      "owner": "ccch1mneyyy",
+      "name": "dsh-TUI",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "avatarUrl": "https://github.com/ccch1mneyyy.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 8,
+        "starsGained": 55
+      },
+      "metadata": {
+        "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 9617,
+        "forks": 466,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Windows one-click installer x64: download dsh-tui-setup-win-x64.exe from https://github.com/ccch1mneyyy/dsh-TUI/releases — per-user, no admin, fully offline, with Node and DSH bundled. CLI install Node ^24.22.3 || =26.13.1 for current DSH, pnpm ≥10: Sign in via /auth or /provider or set DEEPSEEKAPIKEY, and run /update anytime for a one-shot aligned upgrade. Full setup and troubleshooting: docs/getting-started.en.md. Windows security note: the default Windows profile runs with danger-full-access and never approval. Tighten it before launching near sensitive credentials or untrusted repos — see docs/architecture.en.mdpermissions-and-security-boundary.",
+        "headings": [
+          "Quick Start",
+          "Quick Reference",
+          "Plugin Ecosystem",
+          "Documentation",
+          "Featured & Listed",
+          "Community & Acknowledgments",
+          "Maintainers & Contributors",
+          "License"
+        ],
+        "commands": [
+          "npm install -g @deepseek-ai/dsh @deepseek-harness-tui/dsh-tui"
+        ],
+        "keywords": [
+          "ui",
+          "quick start",
+          "quick reference",
+          "plugin ecosystem",
+          "documentation"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/main/docs/assets/readme/hero-en-light.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/main/docs/assets/readme/hero-en-light.webp",
+        "alt": "dsh-TUI: A craft terminal UI for DeepSeek Harness",
+        "sourceUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/main/docs/assets/readme/hero-en-light.webp",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "frontend",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ui"
+        ],
+        "signals": [
+          "ui"
+        ]
+      },
+      "rank": {
+        "globalRank": 8,
+        "categoryRank": 8,
+        "score": 89.5
+      }
+    },
+    {
+      "id": "pydantic-monty",
+      "owner": "pydantic",
+      "name": "monty",
+      "url": "https://github.com/pydantic/monty",
+      "avatarUrl": "https://github.com/pydantic.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 9,
+        "starsGained": 281
+      },
+      "metadata": {
+        "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+        "language": "Rust",
+        "topics": [],
+        "stars": 10155,
+        "forks": 602,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Rust"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/pydantic/monty/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Monty A secure Python sandbox, written in Rust, for code written by AI. Monty avoids the latency, complexity and cost of a container based sandbox for running LLM generated code. It comes in two forms: OSS Monty, the MIT licensed Python 3.15 sandbox you install as a package, and https://pydantic.dev/logfire/agent-sandboxes, the same sandbox hosted in Pydantic Logfire. A new OSS Monty sandbox takes under 1ms from a running pool Agent Sandboxes: about 20ms, over the network https://pydantic.dev/docs/monty/reference/alternatives/ around 1500ms for a sandbox service.",
+        "headings": [
+          "Install",
+          "Example",
+          "Documentation",
+          "Part of the Pydantic Stack"
+        ],
+        "commands": [
+          "npm install @pydantic/monty  # JavaScript / TypeScript"
+        ],
+        "keywords": [
+          "ai",
+          "install",
+          "example",
+          "documentation",
+          "part of the pydantic stack"
+        ],
+        "score": 85
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/pydantic/monty",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/pydantic/monty",
+        "alt": "pydantic/monty",
+        "sourceUrl": "https://github.com/pydantic/monty",
+        "promptHash": "sha256:dfae9e60b4f5"
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 9,
+        "categoryRank": 9,
+        "score": 102
+      }
+    },
+    {
+      "id": "armanlife-arman-vpn-client",
+      "owner": "armanlife",
+      "name": "arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "avatarUrl": "https://github.com/armanlife.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 10,
+        "starsGained": 396
+      },
+      "metadata": {
+        "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+        "language": "Go",
+        "topics": [],
+        "stars": 2407,
+        "forks": 151,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Go"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/armanlife/arman-vpn-client/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "🇺🇸 English &nbsp;/&nbsp; docs/readme/READMEzh.md &nbsp;/&nbsp; docs/readme/READMEru.md &nbsp;/&nbsp; docs/readme/READMEfa.md Unofficial project. Arman VPN is an independent project. It is not made, owned, sponsored, or endorsed by Mozilla, and is not affiliated with Mozilla in any way. See the disclaimer . Arman VPN is a free, open-source VPN that works with a Firefox Account. It carries your internet traffic through Mozilla's servers, on Fastly's infrastructure, over secure HTTP/1.1, HTTP/2, and HTTP/3 tunnels. For Android, Windows, macOS, and Linux; completely free, with no ads.",
+        "headings": [
+          "What is Arman VPN?",
+          "🚀 Main features",
+          "📸 Screenshots",
+          "📥 Download",
+          "💻 Install and update on Linux and macOS",
+          "🌐 Web panel",
+          "⌨️ Managing from the terminal",
+          "OpenWrt routers"
+        ],
+        "commands": [],
+        "keywords": [
+          "cli",
+          "what is arman vpn?",
+          "🚀 main features",
+          "📸 screenshots",
+          "📥 download"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/armanlife/arman-vpn-client/main/docs/screenshots/main.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/armanlife/arman-vpn-client/main/docs/screenshots/main.webp",
+        "alt": "Arman VPN",
+        "sourceUrl": "https://raw.githubusercontent.com/armanlife/arman-vpn-client/main/docs/screenshots/main.webp",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "tools",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched cli"
+        ],
+        "signals": [
+          "cli"
+        ]
+      },
+      "rank": {
         "globalRank": 10,
         "categoryRank": 10,
         "score": 100
+      }
+    },
+    {
+      "id": "thesysdev-openui",
+      "owner": "thesysdev",
+      "name": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "avatarUrl": "https://github.com/thesysdev.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 11,
+        "starsGained": 301
+      },
+      "metadata": {
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 25847,
+        "forks": 1701,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/thesysdev/openui/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "OpenUI - The Open Standard for Generative UI",
+        "summary": "OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels renders the same output as native, interactive messages in Slack, Microsoft Teams, Discord, Telegram, and WhatsApp. React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON. Important: OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI name is unaffiliated with this project and is not",
+        "headings": [
+          "OpenUI - The Open Standard for Generative UI",
+          "What is OpenUI",
+          "Quick Start",
+          "How it works",
+          "Packages",
+          "React app with OpenUI rendering and prebuilt components",
+          "Framework-agnostic backend or Edge prompt generation",
+          "LangChain/LangGraph agent and server integration"
+        ],
+        "commands": [
+          "npm install @openuidev/react-lang @openuidev/react-ui",
+          "npm install @openuidev/lang-core",
+          "npm install @openuidev/langchain @langchain/langgraph",
+          "npm install @openuidev/vue-lang",
+          "npm install @openuidev/svelte-lang",
+          "npm install @openuidev/angular-lang"
+        ],
+        "keywords": [
+          "ui",
+          "openui - the open standard for generative ui",
+          "what is openui",
+          "quick start",
+          "how it works"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/burn-the-chat-strip.png",
+        "thumbUrl": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/burn-the-chat-strip.png",
+        "alt": "Burn The Chat. Join the OpenUI Buildathon.",
+        "sourceUrl": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/burn-the-chat-strip.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "frontend",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ui"
+        ],
+        "signals": [
+          "ui"
+        ]
+      },
+      "rank": {
+        "globalRank": 11,
+        "categoryRank": 11,
+        "score": 98
       }
     },
     {
@@ -904,15 +978,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 11,
-        "starsGained": 80
+        "sourceRank": 12,
+        "starsGained": 267
       },
       "metadata": {
         "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
         "language": "Python",
         "topics": [],
-        "stars": 65755,
-        "forks": 14377,
+        "stars": 66012,
+        "forks": 14416,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -975,111 +1049,29 @@
         ]
       },
       "rank": {
-        "globalRank": 11,
-        "categoryRank": 11,
-        "score": 86
-      }
-    },
-    {
-      "id": "fastrepl-anarlog",
-      "owner": "fastrepl",
-      "name": "anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "avatarUrl": "https://github.com/fastrepl.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 12,
-        "starsGained": 378
-      },
-      "metadata": {
-        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "language": "Rust",
-        "topics": [],
-        "stars": 14085,
-        "forks": 1050,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Rust"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/fastrepl/anarlog/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "or",
-        "summary": "The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. On Windows 10 or 11, x64 beta, in PowerShell: The first command adds the Microsoft Visual C++ runtime that anarlog needs. The second installs anarlog from Microsoft Store.",
-        "headings": [
-          "Install",
-          "APT repository (Debian and Ubuntu)",
-          "Arch Linux",
-          "Other Linux distributions",
-          "Why anarlog",
-          "anarlog, Granola, and Otter",
-          "Anarlog 2.0: rebuilt in GPUI",
-          "What runs where"
-        ],
-        "commands": [
-          "cargo install --locked --path apps/cli"
-        ],
-        "keywords": [
-          "ai",
-          "install",
-          "apt repository (debian and ubuntu)",
-          "arch linux",
-          "other linux distributions"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop/packaging/icons/stable/128x128@2x.png",
-        "thumbUrl": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop/packaging/icons/stable/128x128@2x.png",
-        "alt": "anarlog icon",
-        "sourceUrl": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop/packaging/icons/stable/128x128@2x.png",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched ai"
-        ],
-        "signals": [
-          "ai"
-        ]
-      },
-      "rank": {
         "globalRank": 12,
         "categoryRank": 12,
         "score": 96
       }
     },
     {
-      "id": "anthropics-skills",
-      "owner": "anthropics",
-      "name": "skills",
-      "url": "https://github.com/anthropics/skills",
-      "avatarUrl": "https://github.com/anthropics.png",
+      "id": "0x0funky-agent-sprite-forge",
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "avatarUrl": "https://github.com/0x0funky.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 13,
-        "starsGained": 417
+        "starsGained": 127
       },
       "metadata": {
-        "description": "Public repository for Agent Skills",
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
         "topics": [],
-        "stars": 211791,
-        "forks": 24695,
+        "stars": 7342,
+        "forks": 728,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1091,37 +1083,43 @@
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/anthropics/skills/main/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/README.md"
       },
       "readmeSignals": {
-        "title": "Skills",
-        "summary": "Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see http://agentskills.io. Skills Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks in a repeatable way, whether that's creating documents with your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks. For more information, check out: https://support.claude.com/en/articles/12512176-what-are-skills https://support.claude.com/en/articles/12512180-using-skills-in-claude ",
+        "title": "Agent Sprite Forge",
+        "summary": "Languages: ./README.md | ./README.zh-TW.md | ./README.zh-CN.md | ./README.ja.md | ./README.ko.md Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. New in v1.0: from one hero to a playable game. Three kinds of games, made from paintings and played in the browser: an HD-2D boss battle, a side-scroller with real depth, a living map to walk through. See how · ▶ Watch the film Quickstart · Playable games · Real pixels · Pixel looks · Hibit style · Prompts · Routes and providers · Pipeline · Maps · Showcase · Tools · Changelog",
         "headings": [
-          "Skills",
-          "About This Repository",
-          "Disclaimer",
-          "Skill Sets",
-          "Try in Claude Code, Claude.ai, and the API",
-          "Claude Code",
-          "Claude.ai",
-          "Claude API"
+          "Agent Sprite Forge",
+          "One still → a whole game-ready sprite set",
+          "New in v1.0: from one hero to a playable game",
+          "Your world, not ours",
+          "From a plan to a map you can walk through",
+          "One painting, real depth",
+          "Attacks without broken frames",
+          "What it takes"
         ],
-        "commands": [],
+        "commands": [
+          "pip install \"numpy>=1.26\" \"Pillow>=10.1\" \"scipy>=1.11\"",
+          "pip install -r requirements.txt",
+          "pip install -r requirements.txt",
+          "pip install -r requirements-codeart.txt",
+          "pip install -r requirements-dev.txt"
+        ],
         "keywords": [
           "agent",
-          "skills",
-          "about this repository",
-          "disclaimer",
-          "skill sets"
+          "agent sprite forge",
+          "one still → a whole game-ready sprite set",
+          "new in v1.0: from one hero to a playable game",
+          "your world, not ours"
         ],
         "score": 100
       },
       "visual": {
         "kind": "readme_image",
-        "url": "https://skills.sh/b/anthropics/skills",
-        "thumbUrl": "https://skills.sh/b/anthropics/skills",
-        "alt": "skills.sh",
-        "sourceUrl": "https://skills.sh/b/anthropics/skills",
+        "url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/playable/giant.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/playable/giant.webp",
+        "alt": "A fox swordswoman sends three fox fires at a giant made of a stone lantern; its arm breaks off with the pillar it held, so it breathes blue fire instead, and she jumps over it and strikes back",
+        "sourceUrl": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/playable/giant.webp",
         "promptHash": null
       },
       "classification": {
@@ -1139,7 +1137,7 @@
       "rank": {
         "globalRank": 13,
         "categoryRank": 13,
-        "score": 94
+        "score": 86.7
       }
     },
     {
@@ -1152,14 +1150,14 @@
       "source": {
         "primary": "github_trending_html",
         "sourceRank": 14,
-        "starsGained": 1050
+        "starsGained": 1283
       },
       "metadata": {
         "description": "The best way to control Claude Code, Codex and more from any computer or phone",
         "language": "TypeScript",
         "topics": [],
-        "stars": 110801,
-        "forks": 18332,
+        "stars": 112047,
+        "forks": 18469,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -1218,327 +1216,6 @@
         "categoryRank": 14,
         "score": 92
       }
-    },
-    {
-      "id": "anthropics-sandbox-runtime",
-      "owner": "anthropics",
-      "name": "sandbox-runtime",
-      "url": "https://github.com/anthropics/sandbox-runtime",
-      "avatarUrl": "https://github.com/anthropics.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 15,
-        "starsGained": 429
-      },
-      "metadata": {
-        "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-        "language": "TypeScript",
-        "topics": [],
-        "stars": 8306,
-        "forks": 749,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "TypeScript"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/anthropics/sandbox-runtime/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Anthropic Sandbox Runtime (srt)",
-        "summary": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container. srt uses native OS sandboxing primitives sandbox-exec on macOS, bubblewrap on Linux and proxy-based network filtering. It can be used to sandbox the behaviour of agents, local MCP servers, bash commands and arbitrary processes. Beta Research Preview The Sandbox Runtime is a research preview developed for https://www.claude.com/product/claude-code to enable safer AI agents. It's being made available as an early open source preview to help the broader ecosystem build more secure agentic systems. As this is an early research preview, APIs and con",
-        "headings": [
-          "Anthropic Sandbox Runtime (srt)",
-          "Installation",
-          "Basic Usage",
-          "Network restrictions",
-          "Filesystem restrictions",
-          "Anthropic Sandb...  # Current directory access allowed",
-          "Overview",
-          "Example Use Case: Sandboxing MCP Servers"
-        ],
-        "commands": [
-          "npm install -g @anthropic-ai/sandbox-runtime",
-          "npm install finds it under",
-          "pip install --user",
-          "npm install\n\n# Build the project"
-        ],
-        "keywords": [
-          "ai",
-          "anthropic sandbox runtime (srt)",
-          "installation",
-          "basic usage",
-          "network restrictions"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://github.com/user-attachments/assets/76c838a9-19ef-4d0b-90bb-cbe1917b3551",
-        "thumbUrl": "https://github.com/user-attachments/assets/76c838a9-19ef-4d0b-90bb-cbe1917b3551",
-        "alt": "0d1c612947c798aef48e6ab4beb7e8544da9d41a-4096x2305",
-        "sourceUrl": "https://github.com/user-attachments/assets/76c838a9-19ef-4d0b-90bb-cbe1917b3551",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched ai"
-        ],
-        "signals": [
-          "ai"
-        ]
-      },
-      "rank": {
-        "globalRank": 15,
-        "categoryRank": 15,
-        "score": 90
-      }
-    },
-    {
-      "id": "pydantic-monty",
-      "owner": "pydantic",
-      "name": "monty",
-      "url": "https://github.com/pydantic/monty",
-      "avatarUrl": "https://github.com/pydantic.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 16,
-        "starsGained": 124
-      },
-      "metadata": {
-        "description": "A secure Python sandbox, written in Rust, for code written by AI.",
-        "language": "Rust",
-        "topics": [],
-        "stars": 9821,
-        "forks": 581,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Rust"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/pydantic/monty/main/README.md"
-      },
-      "readmeSignals": {
-        "title": null,
-        "summary": "Monty A secure Python sandbox, written in Rust, for code written by AI. Monty avoids the latency, complexity and cost of a container based sandbox for running LLM generated code. It comes in two forms: OSS Monty, the MIT licensed Python 3.15 sandbox you install as a package, and https://pydantic.dev/logfire/agent-sandboxes, the same sandbox hosted in Pydantic Logfire. A new OSS Monty sandbox takes under 1ms from a running pool Agent Sandboxes: about 20ms, over the network https://pydantic.dev/docs/monty/reference/alternatives/ around 1500ms for a sandbox service.",
-        "headings": [
-          "Install",
-          "Example",
-          "Documentation",
-          "Part of the Pydantic Stack"
-        ],
-        "commands": [
-          "npm install @pydantic/monty  # JavaScript / TypeScript"
-        ],
-        "keywords": [
-          "ai",
-          "install",
-          "example",
-          "documentation",
-          "part of the pydantic stack"
-        ],
-        "score": 85
-      },
-      "visual": {
-        "kind": "repository_open_graph",
-        "url": "https://opengraph.githubassets.com/daily-tech-radar/pydantic/monty",
-        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/pydantic/monty",
-        "alt": "pydantic/monty",
-        "sourceUrl": "https://github.com/pydantic/monty",
-        "promptHash": "sha256:dfae9e60b4f5"
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched ai"
-        ],
-        "signals": [
-          "ai"
-        ]
-      },
-      "rank": {
-        "globalRank": 16,
-        "categoryRank": 16,
-        "score": 80.4
-      }
-    },
-    {
-      "id": "thysrael-horizon",
-      "owner": "Thysrael",
-      "name": "Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "avatarUrl": "https://github.com/Thysrael.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 17,
-        "starsGained": 360
-      },
-      "metadata": {
-        "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-        "language": "Python",
-        "topics": [],
-        "stars": 16844,
-        "forks": 2451,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/Thysrael/Horizon/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Optional: build with comma-separated extras before the first run",
-        "summary": "Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion. Your taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for you.",
-        "headings": [
-          "Screenshots",
-          "What's New",
-          "Why Horizon?",
-          "One Briefing, Different Ways to Read",
-          "How It Works",
-          "Supported Sources",
-          "Delivery Channels",
-          "Quick Start"
-        ],
-        "commands": [
-          "pip install --only-binary=:all: openbb openbb-benzinga",
-          "pip install -e ."
-        ],
-        "keywords": [
-          "ai",
-          "screenshots",
-          "what's new",
-          "why horizon?",
-          "one briefing, different ways to read"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/architecture.svg",
-        "thumbUrl": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/architecture.svg",
-        "alt": "Horizon architecture: ten sources feed a profile-driven pipeline with history and web search tools, delivering to Markdown, Pages, email, WeChat, and webhooks.",
-        "sourceUrl": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/architecture.svg",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched ai"
-        ],
-        "signals": [
-          "ai"
-        ]
-      },
-      "rank": {
-        "globalRank": 17,
-        "categoryRank": 17,
-        "score": 86
-      }
-    },
-    {
-      "id": "x119-openihu",
-      "owner": "x119",
-      "name": "OpenIHU",
-      "url": "https://github.com/x119/OpenIHU",
-      "avatarUrl": "https://github.com/x119.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 18,
-        "starsGained": 37
-      },
-      "metadata": {
-        "description": "Take control of your Volvo.",
-        "language": "Python",
-        "topics": [],
-        "stars": 214,
-        "forks": 51,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/x119/OpenIHU/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "OpenIHU",
-        "summary": "Take control of your Volvo. An open, non-commercial development community building new apps for Sensus, the infotainment system in SPA and CMA platform cars. Volvo has decommissioned several connected apps on the older SPA1 Sensus platform: Local Search, Weather, Wikilocation, Yelp and Internet Maps. The HERE services they relied on are gone, and Volvo has said there will be no replacement apps. So we're building our own. OpenIHU's goal is new apps for Sensus that actually work: replacements for what was switched off, apps Sensus never had, and the tools and documentation that let anyone develop for the platform.",
-        "headings": [
-          "OpenIHU",
-          "Why OpenIHU exists",
-          "What the community has done so far",
-          "What's in this repository",
-          "Get involved",
-          "Important"
-        ],
-        "commands": [],
-        "keywords": [
-          "openihu",
-          "why openihu exists",
-          "what the community has done so far",
-          "what's in this repository"
-        ],
-        "score": 90
-      },
-      "visual": {
-        "kind": "repository_open_graph",
-        "url": "https://opengraph.githubassets.com/daily-tech-radar/x119/OpenIHU",
-        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/x119/OpenIHU",
-        "alt": "x119/OpenIHU",
-        "sourceUrl": "https://github.com/x119/OpenIHU",
-        "promptHash": "sha256:c314b88b2098"
-      },
-      "classification": {
-        "primaryCategoryId": "unclassified",
-        "secondaryCategoryIds": [],
-        "confidence": 0.4,
-        "method": "rules",
-        "reasons": [
-          "No taxonomy rule matched with enough confidence"
-        ],
-        "signals": []
-      },
-      "rank": {
-        "globalRank": 18,
-        "categoryRank": 18,
-        "score": 67.7
-      }
     }
   ],
   "views": [
@@ -1548,19 +1225,14 @@
       "label": "AI",
       "categoryId": "ai",
       "repoIds": [
-        "nextlevelbuilder-ui-ux-pro-max-skill",
+        "ccch1mneyyy-dsh-go",
         "google-gemini-demolab",
-        "google-skills",
-        "nvidia-noca",
-        "earendil-works-pi",
-        "stablyai-orca",
         "alibaba-open-code-review",
-        "fastrepl-anarlog",
-        "anthropics-skills",
-        "anthropics-sandbox-runtime",
+        "nextlevelbuilder-ui-ux-pro-max-skill",
+        "pydantic-monty",
+        "mlflow-mlflow",
         "berriai-litellm",
-        "thysrael-horizon",
-        "pydantic-monty"
+        "0x0funky-agent-sprite-forge"
       ],
       "sort": "score"
     },
@@ -1570,7 +1242,18 @@
       "label": "Tools",
       "categoryId": "tools",
       "repoIds": [
-        "hacksider-deep-live-cam"
+        "armanlife-arman-vpn-client"
+      ],
+      "sort": "score"
+    },
+    {
+      "id": "frontend",
+      "type": "category",
+      "label": "Frontend",
+      "categoryId": "frontend",
+      "repoIds": [
+        "thesysdev-openui",
+        "ccch1mneyyy-dsh-tui"
       ],
       "sort": "score"
     },
@@ -1590,20 +1273,19 @@
       "label": "Needs Review",
       "categoryId": "unclassified",
       "repoIds": [
-        "f-prompts-chat",
-        "pingdotgg-t3code",
-        "x119-openihu"
+        "gamer92000-echo-dot-assist",
+        "pingdotgg-t3code"
       ],
       "sort": "score"
     }
   ],
   "health": {
     "status": "ok",
-    "candidateCount": 18,
-    "enrichedRepoCount": 18,
-    "unclassifiedRepoCount": 3,
+    "candidateCount": 14,
+    "enrichedRepoCount": 14,
+    "unclassifiedRepoCount": 2,
     "warnings": [
-      "14 repos used README images, 0 used Agnes images, 4 fell back to repository Open Graph covers"
+      "12 repos used README images, 0 used Agnes images, 2 fell back to repository Open Graph covers"
     ]
   }
 }
