@@ -1,0 +1,1205 @@
+{
+  "schemaVersion": "trendreader.daily.v1",
+  "packageId": "github-daily-All-2026-12-27",
+  "locale": "en-US",
+  "generatedAt": "2026-12-27T20:16:32.379Z",
+  "expiresAt": "2026-12-28T20:16:32.379Z",
+  "sourceWindow": {
+    "since": "daily",
+    "language": "All",
+    "spokenLanguageCode": null
+  },
+  "sources": [
+    {
+      "id": "github_trending_html",
+      "role": "candidate",
+      "status": "ok",
+      "itemCount": 13
+    }
+  ],
+  "taxonomy": {
+    "version": "2026-12-27",
+    "generatedAt": "2026-12-27T20:16:32.379Z",
+    "categories": [
+      {
+        "id": "ai",
+        "label": "AI",
+        "labelEn": "AI",
+        "icon": "bot",
+        "order": 20
+      },
+      {
+        "id": "tools",
+        "label": "工具",
+        "labelEn": "Tools",
+        "icon": "wrench",
+        "order": 100
+      },
+      {
+        "id": "frontend",
+        "label": "前端",
+        "labelEn": "Frontend",
+        "icon": "layout",
+        "order": 140
+      },
+      {
+        "id": "backend",
+        "label": "后端",
+        "labelEn": "Backend",
+        "icon": "server",
+        "order": 110
+      },
+      {
+        "id": "unclassified",
+        "label": "Needs Review",
+        "labelEn": "Needs Review",
+        "icon": "circle-help",
+        "order": 999
+      }
+    ]
+  },
+  "repos": [
+    {
+      "id": "thysrael-horizon",
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "avatarUrl": "https://github.com/Thysrael.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 1,
+        "starsGained": 1578
+      },
+      "metadata": {
+        "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python",
+        "topics": [],
+        "stars": 20850,
+        "forks": 2820,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/Thysrael/Horizon/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Optional: build with comma-separated extras before the first run",
+        "summary": "Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 English · docs/i18n/README.zh.md · docs/i18n/README.ja.md · docs/i18n/README.fr.md Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion. Your taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and outp",
+        "headings": [
+          "Screenshots",
+          "What's New",
+          "Why Horizon?",
+          "One Briefing, Different Ways to Read",
+          "How It Works",
+          "Supported Sources",
+          "Delivery Channels",
+          "Quick Start"
+        ],
+        "commands": [
+          "pip install --only-binary=:all: openbb openbb-benzinga",
+          "pip install -e ."
+        ],
+        "keywords": [
+          "ai",
+          "screenshots",
+          "what's new",
+          "why horizon?",
+          "one briefing, different ways to read"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/architecture.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/architecture.svg",
+        "alt": "Horizon architecture: ten sources feed a profile-driven pipeline with history and web search tools, delivering to Markdown, Pages, email, WeChat, and webhooks.",
+        "sourceUrl": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/architecture.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 1,
+        "categoryRank": 1,
+        "score": 118
+      }
+    },
+    {
+      "id": "0x0funky-agent-sprite-forge",
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "avatarUrl": "https://github.com/0x0funky.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 2,
+        "starsGained": 770
+      },
+      "metadata": {
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "language": "Python",
+        "topics": [],
+        "stars": 8829,
+        "forks": 816,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Agent Sprite Forge",
+        "summary": "Languages: ./README.md | ./README.zh-TW.md | ./README.zh-CN.md | ./README.ja.md | ./README.ko.md Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. Which AI? · Quickstart · What it makes · Prompts · Games · All pages · Changelog ▶ Films: what is new in v1.1 75 s · what each AI can do 66 s · the three games above 1:43 Want it without the setup? We're thinking about a browser version: describe a character, get it back with all its moves. Would you use it? 3 questions → Using ASF in your product? We can adapt and maintain it",
+        "headings": [
+          "Agent Sprite Forge",
+          "One AI subscription is enough",
+          "Quickstart",
+          "What it makes",
+          "What to say",
+          "How it works",
+          "Games made with it",
+          "All pages"
+        ],
+        "commands": [
+          "pip install \"numpy>=1.26\" \"Pillow>=10.1\" \"scipy>=1.11\"",
+          "pip install -r requirements.txt"
+        ],
+        "keywords": [
+          "agent",
+          "agent sprite forge",
+          "one ai subscription is enough",
+          "quickstart",
+          "what it makes"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/playable/giant.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/playable/giant.webp",
+        "alt": "A fox swordswoman sends three fox fires at a giant made of a stone lantern; its arm breaks off with the pillar it held, so it breathes blue fire instead, and she jumps over it and strikes back",
+        "sourceUrl": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/playable/giant.webp",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 2,
+        "categoryRank": 2,
+        "score": 116
+      }
+    },
+    {
+      "id": "panniantong-agent-reach",
+      "owner": "Panniantong",
+      "name": "Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "avatarUrl": "https://github.com/Panniantong.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 3,
+        "starsGained": 1925
+      },
+      "metadata": {
+        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "language": "Python",
+        "topics": [],
+        "stars": 126450,
+        "forks": 11451,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent 用 ChatGPT、Claude App 等网页/手机端？也可以直接用 云端版 （免安装） 简体中文 &ensp; English &ensp; 日本語 &ensp; 한국어 &ensp; Español &ensp; Português&nbsp;Brasil &ensp; العربية 💬 有问题、想要新平台、或者想看看别人怎么用？来 Discord 社区 聊聊。 Bright Data 亮数据 | 全球领先的数据采集基础设施。Scraper Studio 智能爬取器让你用自然语言一键生成爬虫，无需写代码；Unlocker 网站解锁器自动绕过反爬虫机制，轻松采集 Amazon、Google、LinkedIn、TikTok 等复杂网站数据。内置 350+ 现成 API 集成，覆盖电商、社交、搜索、地图等全品类数据源，直接调用开箱即用。1.5 亿+ 全球真实住宅 IP 保障采集稳定性。每月免费 5,000 次请求， 立即免费注册 。 RapidProxy 是专为开发者打造的数据采集代理解决方案，提供稳定可靠的住宅代理服务。拥有 9000 万+ 全球住宅 IP，覆盖 200+ 国家和地区，支持智能轮换与精准地理定位，可用于网页抓取、AI 数据采集与训练、SEO 监控、电商数据分析等场景，帮助提升数据采集效率与稳定性。支持 Playwright、Selenium、P",
+        "headings": [
+          "❤️赞助商",
+          "为什么需要 Agent Reach？",
+          "两种用法，任选其一",
+          "1. 用免费开源版（推荐本机 Agent）",
+          "2. 用官方云端版（免安装 / 网页与手机端可用）",
+          "开源版支持的平台",
+          "免费本地安装",
+          "装好之后怎么管"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "agent",
+          "❤️赞助商",
+          "为什么需要 agent reach？",
+          "两种用法，任选其一",
+          "1. 用免费开源版（推荐本机 agent）"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/assets/sponsors/brightdata.png",
+        "thumbUrl": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/assets/sponsors/brightdata.png",
+        "alt": "Bright Data 亮数据",
+        "sourceUrl": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/assets/sponsors/brightdata.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 3,
+        "categoryRank": 3,
+        "score": 114
+      }
+    },
+    {
+      "id": "sergebulaev-linkedin-skills",
+      "owner": "sergebulaev",
+      "name": "linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "avatarUrl": "https://github.com/sergebulaev.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 4,
+        "starsGained": 679
+      },
+      "metadata": {
+        "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "language": "Python",
+        "topics": [],
+        "stars": 7902,
+        "forks": 1146,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/sergebulaev/linkedin-skills/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "LinkedIn Marketing Skills for Claude Code and Codex",
+        "summary": "LinkedIn Marketing Skills for Claude Code and Codex Claude skills for LinkedIn. 12 Claude Code and Codex skills that write LinkedIn posts, comments, and replies in your voice. They draft content, strip AI tells, and wait for your approval before anything gets published. No coding required. On another platform too? The same team ships matching marketing skill bundles for https://github.com/sergebulaev/x-skills · https://github.com/sergebulaev/instagram-skills · https://github.com/sergebulaev/youtube-skills · https://github.com/sergebulaev/tiktok-skills · https://github.com/sergebulaev/threads-skills · https://github.com/sergebulaev/facebook-skills. Same voice engine, same approve-before-publi",
+        "headings": [
+          "LinkedIn Marketing Skills for Claude Code and Codex",
+          "Install",
+          "Codex CLI",
+          "claude.ai (web)",
+          "Claude Desktop (Mac / Windows)",
+          "OpenClaw",
+          "Claude Code (CLI / VS Code / JetBrains)",
+          "Hermes Agent"
+        ],
+        "commands": [
+          "pip install requests python-dotenv",
+          "pip install requests python-dotenv"
+        ],
+        "keywords": [
+          "ui",
+          "linkedin marketing skills for claude code and codex",
+          "install",
+          "codex cli",
+          "claude.ai (web)"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/sergebulaev/linkedin-skills/main/assets/linkedin-skills-hero.png",
+        "thumbUrl": "https://raw.githubusercontent.com/sergebulaev/linkedin-skills/main/assets/linkedin-skills-hero.png",
+        "alt": "12 Claude Code and Codex skills for LinkedIn marketing — open source, MIT licensed",
+        "sourceUrl": "https://raw.githubusercontent.com/sergebulaev/linkedin-skills/main/assets/linkedin-skills-hero.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "frontend",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ui"
+        ],
+        "signals": [
+          "ui"
+        ]
+      },
+      "rank": {
+        "globalRank": 4,
+        "categoryRank": 4,
+        "score": 112
+      }
+    },
+    {
+      "id": "google-or-tools",
+      "owner": "google",
+      "name": "or-tools",
+      "url": "https://github.com/google/or-tools",
+      "avatarUrl": "https://github.com/google.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 5,
+        "starsGained": 645
+      },
+      "metadata": {
+        "description": "Google's Operations Research tools:",
+        "language": "C++",
+        "topics": [],
+        "stars": 15871,
+        "forks": 2740,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "C++"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/google/or-tools/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "OR-Tools - Google Optimization Tools",
+        "summary": "Google's software suite for combinatorial optimization. about codemap installation quick-start documentation contributing license Google Optimization Tools a.k.a., OR-Tools is an open-source, fast and portable software suite for solving combinatorial optimization problems. Two constraint programming solver CP and CP-SAT. Two linear programming solvers Glop and PDLP. Wrappers around commercial and other open source solvers, including mixed integer solvers MPSolver and MathOpt. Bin packing, set covering, and knapsack algorithms. Algorithms for the Traveling Salesman Problem and Vehicle Routing Problem; Graph algorithms shortest paths, min cost flow, max flow, linear sum assignment.",
+        "headings": [
+          "OR-Tools - Google Optimization Tools",
+          "Table of Contents",
+          "About OR-Tools",
+          "Codemap",
+          "Installation",
+          "Build from source using Make (legacy)",
+          "Build from source using CMake",
+          "Build from source using Bazel"
+        ],
+        "commands": [],
+        "keywords": [
+          "tool",
+          "or-tools - google optimization tools",
+          "table of contents",
+          "about or-tools",
+          "codemap"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/google/or-tools",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/google/or-tools",
+        "alt": "google/or-tools",
+        "sourceUrl": "https://github.com/google/or-tools",
+        "promptHash": "sha256:5035d7dbfef0"
+      },
+      "classification": {
+        "primaryCategoryId": "tools",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched tool"
+        ],
+        "signals": [
+          "tool"
+        ]
+      },
+      "rank": {
+        "globalRank": 5,
+        "categoryRank": 5,
+        "score": 110
+      }
+    },
+    {
+      "id": "opendatalab-mineru",
+      "owner": "opendatalab",
+      "name": "MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "avatarUrl": "https://github.com/opendatalab.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 6,
+        "starsGained": 962
+      },
+      "metadata": {
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "language": "Python",
+        "topics": [],
+        "stars": 87041,
+        "forks": 7100,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/opendatalab/MinerU/master/README.md"
+      },
+      "readmeSignals": {
+        "title": "Overview",
+        "summary": "name: mineru description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block. English · 简体中文 &nbsp;&nbsp;|&nbsp;&nbsp; Docs · Quick Start Papers &nbsp; MinerU · MinerU&nbsp;2.5 · MinerU&nbsp;2.5&nbsp;Pro &nbsp;&nbsp;|&nbsp;&nbsp; Community &nbsp; Discord · WeChat Turn complex PDFs, images, and office documents into AI-ready Markdown and structured data. https://opendatalab.github.io/MinerU/demo/ or https://opendatalab.github.io/MinerU/quickstart/.",
+        "headings": [
+          "Overview",
+          "MinerU 4.5",
+          "Quick Start",
+          "Try Online",
+          "Use MinerU with AI Agents",
+          "Install Manually",
+          "Linux/macOS",
+          "Windows (PowerShell)"
+        ],
+        "commands": [
+          "pip install uv",
+          "pip install -U \"mineru>=4.0,<5\"",
+          "pip install -U \"mineru[webui]>=4.0,<5\""
+        ],
+        "keywords": [
+          "agent",
+          "llm",
+          "overview",
+          "mineru 4.5",
+          "quick start",
+          "try online"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/mineru-paper-en.svg",
+        "thumbUrl": "https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/mineru-paper-en.svg",
+        "alt": "MinerU extracts figures and equations from a PDF and joins text and tables across pages",
+        "sourceUrl": "https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/mineru-paper-en.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched agent",
+          "Matched llm"
+        ],
+        "signals": [
+          "agent",
+          "llm"
+        ]
+      },
+      "rank": {
+        "globalRank": 6,
+        "categoryRank": 6,
+        "score": 108
+      }
+    },
+    {
+      "id": "google-gemini-demolab",
+      "owner": "google-gemini",
+      "name": "demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "avatarUrl": "https://github.com/google-gemini.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 7,
+        "starsGained": 505
+      },
+      "metadata": {
+        "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "language": "JavaScript",
+        "topics": [],
+        "stars": 11218,
+        "forks": 692,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "JavaScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/google-gemini/demolab/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Gemini DemoLab",
+        "summary": "A library of creative, frontend, and experimental agent skills from the Gemini team. This repository hosts skills built and tested by the Gemini team for designing and building standout apps, web interfaces, and interactive demos. | Skill | Description | | skills/deep-research | Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary sources, and synthesize cited reports. | | skills/gemini-frontend-design | Design and build polished websites and web apps tailored to the brief. Covers opening screen format, layout, color, typography, custom imagery, copy, and motion when creating or redesigning web interfaces. | | skills/na",
+        "headings": [
+          "Gemini DemoLab",
+          "About",
+          "Skills in this repo",
+          "Performance",
+          "Installation",
+          "Using [Vercel skills CLI](https://skills.sh)",
+          "Install a specific skill (recommended)",
+          "Interactively browse and install skills"
+        ],
+        "commands": [],
+        "keywords": [
+          "model",
+          "gemini demolab",
+          "about",
+          "skills in this repo",
+          "performance"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/google-gemini/demolab",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/google-gemini/demolab",
+        "alt": "google-gemini/demolab",
+        "sourceUrl": "https://github.com/google-gemini/demolab",
+        "promptHash": "sha256:b069ae85d8a0"
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched model"
+        ],
+        "signals": [
+          "model"
+        ]
+      },
+      "rank": {
+        "globalRank": 7,
+        "categoryRank": 7,
+        "score": 106
+      }
+    },
+    {
+      "id": "openai-whisper",
+      "owner": "openai",
+      "name": "whisper",
+      "url": "https://github.com/openai/whisper",
+      "avatarUrl": "https://github.com/openai.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 8,
+        "starsGained": 249
+      },
+      "metadata": {
+        "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+        "language": "Python",
+        "topics": [],
+        "stars": 116193,
+        "forks": 14108,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/openai/whisper/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Whisper",
+        "summary": "Bloghttps://openai.com/blog/whisper Paperhttps://arxiv.org/abs/2212.04356 Model cardhttps://github.com/openai/whisper/blob/main/model-card.md Colab examplehttps://colab.research.google.com/github/openai/whisper/blob/master/notebooks/LibriSpeech.ipynb Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multitasking model that can perform multilingual speech recognition, speech translation, and language identification. A Transformer sequence-to-sequence model is trained on various speech processing tasks, including multilingual speech recognition, speech translation, spoken language identification, and voice activity detection.",
+        "headings": [
+          "Whisper",
+          "Approach",
+          "Setup",
+          "on Ubuntu or Debian",
+          "on Arch Linux",
+          "on MacOS using Homebrew (https://brew.sh/)",
+          "on Windows using Chocolatey (https://chocolatey.org/)",
+          "on Windows using Scoop (https://scoop.sh/)"
+        ],
+        "commands": [
+          "pip install -U openai-whisper",
+          "pip install git+https://github.com/openai/whisper.git",
+          "pip install --upgrade --no-deps --force-reinstall git+https://github.com/openai/whisper.git",
+          "pip install setuptools-rust"
+        ],
+        "keywords": [
+          "whisper",
+          "approach",
+          "setup",
+          "on ubuntu or debian"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/openai/whisper/main/approach.png",
+        "thumbUrl": "https://raw.githubusercontent.com/openai/whisper/main/approach.png",
+        "alt": "Approach",
+        "sourceUrl": "https://raw.githubusercontent.com/openai/whisper/main/approach.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 8,
+        "categoryRank": 8,
+        "score": 104
+      }
+    },
+    {
+      "id": "yushui2022-moltskin-browser",
+      "owner": "yushui2022",
+      "name": "Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "avatarUrl": "https://github.com/yushui2022.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 9,
+        "starsGained": 227
+      },
+      "metadata": {
+        "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+        "language": "Python",
+        "topics": [],
+        "stars": 1059,
+        "forks": 222,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/yushui2022/Moltskin-Browser/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "OpenAI Codex (~/.codex/config.toml)",
+        "summary": "Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents Website · Tutorials · Features · Downloads · AI &amp; MCP · Docs · Community Moltskin is a local-first, MIT open-source anti-detect fingerprint browser built on patched Chromium 159. Each window runs in an isolated profile directory with its own coherent hardware/OS fingerprint, cookies, and proxy — designed both for visual multi-account operations and as a profile-isolated browser for Antigravity, Claude Code, Codex, Cursor, and Playwright. 🤖 Using with Antigravity agy, Claude Code, or Codex Zero-GUI? Paste this prompt to your AI agent: \"Clone https://github.com/yushui2022/Moltskin-Browser, read docs/AIQUICKSTART.md ",
+        "headings": [
+          "Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents",
+          "Features",
+          "Downloads (`v1.0.20`)",
+          "AI Agents, MCP & Playwright",
+          "OpenAI Codex (~/.codex/config.toml)",
+          "Documentation",
+          "Community",
+          "License & Compliance"
+        ],
+        "commands": [
+          "pip install --python .venv/bin/python -r requirements.txt",
+          "pip install --python .venv/bin/python -e . --no-deps",
+          "pip install moltskin"
+        ],
+        "keywords": [
+          "ai",
+          "agent",
+          "mcp",
+          "open-source anti-detect fingerprint browser for multi-account & ai agents",
+          "features",
+          "downloads (`v1.0.20`)",
+          "ai agents, mcp & playwright"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/yushui2022/Moltskin-Browser/main/docs/screenshots/product-showcase.png",
+        "thumbUrl": "https://raw.githubusercontent.com/yushui2022/Moltskin-Browser/main/docs/screenshots/product-showcase.png",
+        "alt": "Moltskin v1.0.20 desktop console and multi-window AI control",
+        "sourceUrl": "https://raw.githubusercontent.com/yushui2022/Moltskin-Browser/main/docs/screenshots/product-showcase.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.9,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent",
+          "Matched mcp"
+        ],
+        "signals": [
+          "ai",
+          "agent",
+          "mcp"
+        ]
+      },
+      "rank": {
+        "globalRank": 9,
+        "categoryRank": 9,
+        "score": 102
+      }
+    },
+    {
+      "id": "heyputer-everything",
+      "owner": "HeyPuter",
+      "name": "everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "avatarUrl": "https://github.com/HeyPuter.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 10,
+        "starsGained": 1465
+      },
+      "metadata": {
+        "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+        "language": "JavaScript",
+        "topics": [],
+        "stars": 14083,
+        "forks": 1456,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "JavaScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/HeyPuter/everything/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "The world’s software. Rebuilt, and open-sourced. The Everything Project is an effort to rebuild and open-source the world’s software from scratch. From Office to Slack and Photoshop to AutoCAD, we are recreating free, open-source alternatives to all proprietary software. This is a mono-repository containing all the applications and tools developed under the project. office · collaboration · creative-tools · engineering · productivity · finance · business · developer-tools · games Application Alternative to Links &nbsp; Spreadsheet Microsoft Excel, Google Sheets, Apple Numbers Try it &nbsp;|&nbsp; Source &nbsp; Documents Microsoft Word, Google Docs, Apple Pages Try it &nbsp;|&nbsp; Source &nb",
+        "headings": [
+          "Getting started",
+          "Office",
+          "Collaboration",
+          "Creative Tools",
+          "Engineering",
+          "Productivity",
+          "Finance",
+          "Business"
+        ],
+        "commands": [
+          "npm install\nnpm run dev"
+        ],
+        "keywords": [
+          "ui",
+          "getting started",
+          "office",
+          "collaboration",
+          "creative tools"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/HeyPuter/everything/main/assets/everything.png",
+        "thumbUrl": "https://raw.githubusercontent.com/HeyPuter/everything/main/assets/everything.png",
+        "alt": "Everything",
+        "sourceUrl": "https://raw.githubusercontent.com/HeyPuter/everything/main/assets/everything.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "frontend",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ui"
+        ],
+        "signals": [
+          "ui"
+        ]
+      },
+      "rank": {
+        "globalRank": 10,
+        "categoryRank": 10,
+        "score": 100
+      }
+    },
+    {
+      "id": "agegr-pi-web",
+      "owner": "agegr",
+      "name": "pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "avatarUrl": "https://github.com/agegr.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 11,
+        "starsGained": 196
+      },
+      "metadata": {
+        "description": "Web UI for the pi coding agent",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 9478,
+        "forks": 1444,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/agegr/pi-web/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Pi Web",
+        "summary": "./docs/README.zh-CN.md | ./docs/README.ja.md | ./docs/README.ru.md Local browser UI for the https://github.com/earendil-works/pi. Pi Web uses the same local configuration and session files as pi, so you can browse and resume conversations, run agent turns, configure models and resources, and inspect project files from a browser. Session workspace: browse, resume, rename, export, and delete conversations grouped by project, with running state, context usage, cost, and compaction details. Two ways to branch: New session creates an independent session file from an earlier message; Edit from here creates a branch inside the current session. Reference another session: type in the composer, choose",
+        "headings": [
+          "Pi Web",
+          "Features",
+          "Quick Start",
+          "Desktop App",
+          "From npm",
+          "Configuration",
+          "Remote Access",
+          "Docker"
+        ],
+        "commands": [
+          "npm install -g @agegr/pi-web@latest",
+          "npm install\nnpm run dev"
+        ],
+        "keywords": [
+          "agent",
+          "pi web",
+          "features",
+          "quick start",
+          "desktop app"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/agegr/pi-web/main/docs/screenshot2.png",
+        "thumbUrl": "https://raw.githubusercontent.com/agegr/pi-web/main/docs/screenshot2.png",
+        "alt": "Pi Web displaying a pi session with structured Markdown, tool calls, and project navigation",
+        "sourceUrl": "https://raw.githubusercontent.com/agegr/pi-web/main/docs/screenshot2.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 11,
+        "categoryRank": 11,
+        "score": 97.6
+      }
+    },
+    {
+      "id": "lusor-ai-lusor",
+      "owner": "lusor-ai",
+      "name": "lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "avatarUrl": "https://github.com/lusor-ai.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 12,
+        "starsGained": 46
+      },
+      "metadata": {
+        "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 1600,
+        "forks": 240,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/lusor-ai/lusor/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "1. List connected Android phones and iPhone WDA runners",
+        "summary": "Drive real iPhone and Android apps from Claude, ChatGPT, Cursor, Codex, Grok, Hermes, or Pi, or from code with @lusor/sdk and npx lusor-ai. Simulators test the apps you build. Lusor runs the real apps people actually live in. iOS Simulators run apps you compile yourself without App Store installs or signed-in consumer state; Lusor scrapes, crawls, and interacts with real iOS and Android apps on your own phone or on a Lusor Phone in the cloud. Run deterministic phone. scripts when a flow is known, fall back to an AI agent when screens change, or connect Playwright to Chrome on Android over CDP.",
+        "headings": [
+          "Set up with your AI agent (1 prompt)",
+          "Built on Pi",
+          "Quickstart on your own phone (no signup)",
+          "1. List connected Android phones and iPhone WDA runners",
+          "2. Read an app screen as Markdown (no model key required)",
+          "3. Inspect a screen with generational { ref, seq } snapshot refs, then tap a ref",
+          "Add Lusor to your coding agent",
+          "Lusor Kits and App Skills"
+        ],
+        "commands": [
+          "npm install @lusor/sdk",
+          "npm install -g lusor-ai",
+          "cargo install --path lusor-cli"
+        ],
+        "keywords": [
+          "agent",
+          "set up with your ai agent (1 prompt)",
+          "built on pi",
+          "quickstart on your own phone (no signup)",
+          "1. list connected android phones and iphone wda runners"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/lusor-ai/lusor/main/.github/assets/lusor-readme-header.png",
+        "thumbUrl": "https://raw.githubusercontent.com/lusor-ai/lusor/main/.github/assets/lusor-readme-header.png",
+        "alt": "Lusor: Bring agents to mobile. Real Cloud iPhones and Androids. Open Source.",
+        "sourceUrl": "https://raw.githubusercontent.com/lusor-ai/lusor/main/.github/assets/lusor-readme-header.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 12,
+        "categoryRank": 12,
+        "score": 80.6
+      }
+    },
+    {
+      "id": "nvidia-warp",
+      "owner": "NVIDIA",
+      "name": "warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "avatarUrl": "https://github.com/NVIDIA.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 13,
+        "starsGained": 208
+      },
+      "metadata": {
+        "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "language": "Python",
+        "topics": [],
+        "stars": 7994,
+        "forks": 831,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/NVIDIA/warp/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "NVIDIA Warp",
+        "summary": "Warp is a Python framework for GPU-accelerated simulation, robotics, and machine learning. Warp takes regular Python functions and JIT compiles them to efficient kernel code that can run on the CPU or GPU. Warp comes with a rich set of primitives for physics simulation, robotics, geometry processing, and more. Warp kernels are differentiable and can be used as part of machine-learning pipelines with frameworks such as PyTorch, JAX and Paddle. A selection of physical simulations computed with Warp Simulate one million particles under gravitational attraction, in 20 lines:",
+        "headings": [
+          "NVIDIA Warp",
+          "Quick Start",
+          "Installing",
+          "Tutorial Notebooks",
+          "Running Examples",
+          "warp/examples/core",
+          "warp/examples/geometry",
+          "warp/examples/fem"
+        ],
+        "commands": [
+          "pip install warp-lang",
+          "pip install warp-lang",
+          "pip install \"warp-lang[examples]\"",
+          "pip install \"warp-lang[examples]\""
+        ],
+        "keywords": [
+          "nvidia warp",
+          "quick start",
+          "installing",
+          "tutorial notebooks"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/NVIDIA/warp/main/docs/img/header.jpg",
+        "thumbUrl": "https://raw.githubusercontent.com/NVIDIA/warp/main/docs/img/header.jpg",
+        "alt": "NVIDIA/warp",
+        "sourceUrl": "https://raw.githubusercontent.com/NVIDIA/warp/main/docs/img/header.jpg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 13,
+        "categoryRank": 13,
+        "score": 94
+      }
+    }
+  ],
+  "views": [
+    {
+      "id": "ai",
+      "type": "category",
+      "label": "AI",
+      "categoryId": "ai",
+      "repoIds": [
+        "thysrael-horizon",
+        "0x0funky-agent-sprite-forge",
+        "panniantong-agent-reach",
+        "opendatalab-mineru",
+        "google-gemini-demolab",
+        "yushui2022-moltskin-browser",
+        "agegr-pi-web",
+        "lusor-ai-lusor"
+      ],
+      "sort": "score"
+    },
+    {
+      "id": "tools",
+      "type": "category",
+      "label": "Tools",
+      "categoryId": "tools",
+      "repoIds": [
+        "google-or-tools"
+      ],
+      "sort": "score"
+    },
+    {
+      "id": "frontend",
+      "type": "category",
+      "label": "Frontend",
+      "categoryId": "frontend",
+      "repoIds": [
+        "sergebulaev-linkedin-skills",
+        "heyputer-everything"
+      ],
+      "sort": "score"
+    },
+    {
+      "id": "unclassified",
+      "type": "review",
+      "label": "Needs Review",
+      "categoryId": "unclassified",
+      "repoIds": [
+        "openai-whisper",
+        "nvidia-warp"
+      ],
+      "sort": "score"
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "candidateCount": 13,
+    "enrichedRepoCount": 13,
+    "unclassifiedRepoCount": 2,
+    "warnings": [
+      "11 repos used README images, 0 used Agnes images, 2 fell back to repository Open Graph covers"
+    ]
+  }
+}
