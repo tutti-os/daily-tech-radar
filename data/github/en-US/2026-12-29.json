@@ -1,0 +1,1008 @@
+{
+  "schemaVersion": "trendreader.daily.v1",
+  "packageId": "github-daily-All-2026-12-29",
+  "locale": "en-US",
+  "generatedAt": "2026-12-29T20:17:57.475Z",
+  "expiresAt": "2026-12-30T20:17:57.475Z",
+  "sourceWindow": {
+    "since": "daily",
+    "language": "All",
+    "spokenLanguageCode": null
+  },
+  "sources": [
+    {
+      "id": "github_trending_html",
+      "role": "candidate",
+      "status": "ok",
+      "itemCount": 11
+    }
+  ],
+  "taxonomy": {
+    "version": "2026-12-29",
+    "generatedAt": "2026-12-29T20:17:57.475Z",
+    "categories": [
+      {
+        "id": "ai",
+        "label": "AI",
+        "labelEn": "AI",
+        "icon": "bot",
+        "order": 20
+      },
+      {
+        "id": "tools",
+        "label": "工具",
+        "labelEn": "Tools",
+        "icon": "wrench",
+        "order": 100
+      },
+      {
+        "id": "frontend",
+        "label": "前端",
+        "labelEn": "Frontend",
+        "icon": "layout",
+        "order": 140
+      },
+      {
+        "id": "backend",
+        "label": "后端",
+        "labelEn": "Backend",
+        "icon": "server",
+        "order": 110
+      },
+      {
+        "id": "unclassified",
+        "label": "Needs Review",
+        "labelEn": "Needs Review",
+        "icon": "circle-help",
+        "order": 999
+      }
+    ]
+  },
+  "repos": [
+    {
+      "id": "0x0funky-agent-sprite-forge",
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "avatarUrl": "https://github.com/0x0funky.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 1,
+        "starsGained": 2028
+      },
+      "metadata": {
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "language": "Python",
+        "topics": [],
+        "stars": 12782,
+        "forks": 1058,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Agent Sprite Forge",
+        "summary": "Languages: ./README.md | ./README.zh-TW.md | ./README.zh-CN.md | ./README.ja.md | ./README.ko.md Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. See it move · Which AI? · Quickstart · What it makes · Prompts · Games · All pages · Changelog The scenes, the heroine, the bosses, the gear and the effects in this film were made with ASF 1:52, with sound. Claude directs, Codex paints, some moves follow a Grok clip.",
+        "headings": [
+          "Agent Sprite Forge",
+          "The film, piece by piece",
+          "One AI subscription is enough",
+          "Quickstart",
+          "What it makes",
+          "What to say",
+          "How it works",
+          "Games made with it"
+        ],
+        "commands": [
+          "pip install \"numpy>=1.26\" \"Pillow>=10.1\" \"scipy>=1.11\"",
+          "pip install -r requirements.txt"
+        ],
+        "keywords": [
+          "agent",
+          "agent sprite forge",
+          "the film, piece by piece",
+          "one ai subscription is enough",
+          "quickstart"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/bones/giant.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/bones/giant.webp",
+        "alt": "The game: a frame chooses the arm of a stone giant, a sword of light as long as the stage breaks it off, a small smith forges it, and the player is asked whether to take the new blade",
+        "sourceUrl": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/bones/giant.webp",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 1,
+        "categoryRank": 1,
+        "score": 118
+      }
+    },
+    {
+      "id": "bittersecurity-decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "avatarUrl": "https://github.com/BitterSecurity.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 2,
+        "starsGained": 2514
+      },
+      "metadata": {
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "topics": [],
+        "stars": 30059,
+        "forks": 5297,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "What you can install: The https://github.com/BitterSecurity/Decepticon/releases/latest provides the terminal CLI and its Docker Compose stack. Published v2.2.2 Compose uses decepticon-langgraph and langgraph dev. Live source Compose starts decepticon-quantum-agent and execs decepticon-quantum-server. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer. Coming soon to macOS, Windows, and Linux. Join the waitlist to be among the first notified when early access opens. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\"",
+        "headings": [
+          "Decepticon Desktop — Early Access",
+          "Roadmap",
+          "Site preview",
+          "Install",
+          "Inside the interactive CLI",
+          "Use from Claude Code or Codex",
+          "Use as a library (pip)",
+          "Benchmark"
+        ],
+        "commands": [
+          "pip install decepticon              # core SDK",
+          "pip install \"decepticon[neo4j]\"     # + the knowledge-graph attack-chain tools"
+        ],
+        "keywords": [
+          "agent",
+          "decepticon desktop — early access",
+          "roadmap",
+          "site preview",
+          "install"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/web-preview/01-workspace.png",
+        "thumbUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/web-preview/01-workspace.png",
+        "alt": "Decepticon workspace replay",
+        "sourceUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/web-preview/01-workspace.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 2,
+        "categoryRank": 2,
+        "score": 116
+      }
+    },
+    {
+      "id": "thysrael-horizon",
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "avatarUrl": "https://github.com/Thysrael.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 3,
+        "starsGained": 1223
+      },
+      "metadata": {
+        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python",
+        "topics": [],
+        "stars": 23631,
+        "forks": 3058,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/Thysrael/Horizon/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Optional: build with comma-separated extras before the first run",
+        "summary": "Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 English · docs/i18n/README.zh.md · docs/i18n/README.ja.md · docs/i18n/README.fr.md Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion. Your taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and outp",
+        "headings": [
+          "Screenshots",
+          "What's New",
+          "Why Horizon?",
+          "One Briefing, Different Ways to Read",
+          "How It Works",
+          "Supported Sources",
+          "Delivery Channels",
+          "Quick Start"
+        ],
+        "commands": [
+          "pip install --only-binary=:all: openbb openbb-benzinga",
+          "pip install -e ."
+        ],
+        "keywords": [
+          "ai",
+          "screenshots",
+          "what's new",
+          "why horizon?",
+          "one briefing, different ways to read"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/architecture.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/architecture.svg",
+        "alt": "Horizon architecture: ten sources feed a profile-driven pipeline with history and web search tools, delivering to Markdown, Pages, email, WeChat, and webhooks.",
+        "sourceUrl": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/architecture.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 3,
+        "categoryRank": 3,
+        "score": 114
+      }
+    },
+    {
+      "id": "thisnick-agent-wechat",
+      "owner": "thisnick",
+      "name": "agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "avatarUrl": "https://github.com/thisnick.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 4,
+        "starsGained": 1875
+      },
+      "metadata": {
+        "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+        "language": "Rust",
+        "topics": [],
+        "stars": 5055,
+        "forks": 2101,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Rust"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/thisnick/agent-wechat/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Agent WeChat",
+        "summary": "Open source WeChat client alternative for desktop, AI agents, and automation. 开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。 Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent. get-started · why-agent-wechat · whats-supported · openclaw · https://thisnick.github.io/agent-wechat/ · https://github.com/thisnick/agent-wechat/releases",
+        "headings": [
+          "Agent WeChat",
+          "See it in action",
+          "Why Agent WeChat",
+          "Get started",
+          "Desktop app",
+          "CLI and HTTP API",
+          "OpenClaw",
+          "What's supported"
+        ],
+        "commands": [
+          "npm install -g --allow-scripts=@agent-wechat/cli @agent-wechat/cli"
+        ],
+        "keywords": [
+          "ai",
+          "agent",
+          "agent wechat",
+          "see it in action",
+          "why agent wechat",
+          "get started"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/thisnick/agent-wechat/main/docs/public/demo/desktop.jpg",
+        "thumbUrl": "https://raw.githubusercontent.com/thisnick/agent-wechat/main/docs/public/demo/desktop.jpg",
+        "alt": "Agent WeChat desktop client showing quoted replies and photo sharing; other chats are blurred",
+        "sourceUrl": "https://raw.githubusercontent.com/thisnick/agent-wechat/main/docs/public/demo/desktop.jpg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 4,
+        "categoryRank": 4,
+        "score": 112
+      }
+    },
+    {
+      "id": "shinyobjectz-raea",
+      "owner": "shinyobjectz",
+      "name": "raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "avatarUrl": "https://github.com/shinyobjectz.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 5,
+        "starsGained": 222
+      },
+      "metadata": {
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 7556,
+        "forks": 585,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/shinyobjectz/raea/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Tell your AI what to make. Videos, motion graphics, 3D and games, written as React and TypeScript the code your AI already writes and rendered on your own GPU. raea.io · Made in raea · Why raea · Docs · Releases raea releases experimentally and often, so the newest release is always on https://github.com/shinyobjectz/raea/releases. The app is unstable for now, especially on Linux and Windows: expect rough edges, and tell us what you hit in an https://github.com/shinyobjectz/raea/issues, or from your agent with raea bug. The raea app is where you make video, 3D and games with your AI. You ask in a chat; your own AI Claude, ChatGPT, Kimi or a local model writes the raea code and renders it; wh",
+        "headings": [
+          "The app",
+          "Install",
+          "Hello",
+          "What it does",
+          "Made in raea",
+          "Use it from your agent",
+          "Build from source",
+          "What's in here"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "the app",
+          "install",
+          "hello",
+          "what it does"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/shinyobjectz/raea/main/docs/readme/goose-learns-raea.jpg",
+        "thumbUrl": "https://raw.githubusercontent.com/shinyobjectz/raea/main/docs/readme/goose-learns-raea.jpg",
+        "alt": "The raea app tutorial",
+        "sourceUrl": "https://raw.githubusercontent.com/shinyobjectz/raea/main/docs/readme/goose-learns-raea.jpg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 5,
+        "categoryRank": 5,
+        "score": 110
+      }
+    },
+    {
+      "id": "infiniflow-ragflow",
+      "owner": "infiniflow",
+      "name": "ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "avatarUrl": "https://github.com/infiniflow.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 6,
+        "starsGained": 273
+      },
+      "metadata": {
+        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "language": "Go",
+        "topics": [],
+        "stars": 96586,
+        "forks": 11846,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Go"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/infiniflow/ragflow/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Cloud | Documentation | Roadmap | Discord 💡 -what-is-ragflow 🎮 -get-started 🔥 -latest-updates 🌟 -key-features 🔎 -system-architecture 🏠 -local-deployment 📚 -documentation 📜 -roadmap 🏄 -community 🙌 -contributing Try our cloud service at https://cloud.ragflow.io. For local deployment, see -local-deployment. 2026-11-06 RAGFlow 1.0.0 released. 2026-09-29 RAGFlow 1.0.0-rc1 released. 2026-09-10 Added website content ingestion through sitemaps. 2026-08-19 Introduced Knowledge Compilation to generate Wikis, Graphs, Trees, PageIndex, Mind Maps, Timelines, and Skills at the document and dataset levels. 2026-08-19 Introduced Agentic RAG with Low, Medium, High, and Ultra thinking modes. 2026-07",
+        "headings": [
+          "💡 What is RAGFlow?",
+          "🎮 Get Started",
+          "🔥 Latest Updates",
+          "🌟 Key Features",
+          "🍭 **\"Quality in, quality out\"**",
+          "🍱 **Template-based chunking**",
+          "🧩 **Knowledge Compilation**",
+          "🧠 **Agentic Retrieval**"
+        ],
+        "commands": [
+          "npm install"
+        ],
+        "keywords": [
+          "agent",
+          "💡 what is ragflow?",
+          "🎮 get started",
+          "🔥 latest updates",
+          "🌟 key features"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/infiniflow/ragflow-docs/refs/heads/image/image/ragflow-octoverse.png",
+        "thumbUrl": "https://raw.githubusercontent.com/infiniflow/ragflow-docs/refs/heads/image/image/ragflow-octoverse.png",
+        "alt": "RAGFlow in the GitHub Octoverse",
+        "sourceUrl": "https://raw.githubusercontent.com/infiniflow/ragflow-docs/refs/heads/image/image/ragflow-octoverse.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 6,
+        "categoryRank": 6,
+        "score": 108
+      }
+    },
+    {
+      "id": "panniantong-agent-reach",
+      "owner": "Panniantong",
+      "name": "Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "avatarUrl": "https://github.com/Panniantong.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 7,
+        "starsGained": 1682
+      },
+      "metadata": {
+        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "language": "Python",
+        "topics": [],
+        "stars": 130075,
+        "forks": 11681,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent 用 ChatGPT、Claude App 等网页/手机端？也可以直接用 云端版 （免安装） 简体中文 &ensp; English &ensp; 日本語 &ensp; 한국어 &ensp; Español &ensp; Português&nbsp;Brasil &ensp; العربية 💬 有问题、想要新平台、或者想看看别人怎么用？来 Discord 社区 聊聊。 Bright Data 亮数据 | 全球领先的数据采集基础设施。Scraper Studio 智能爬取器让你用自然语言一键生成爬虫，无需写代码；Unlocker 网站解锁器自动绕过反爬虫机制，轻松采集 Amazon、Google、LinkedIn、TikTok 等复杂网站数据。内置 350+ 现成 API 集成，覆盖电商、社交、搜索、地图等全品类数据源，直接调用开箱即用。1.5 亿+ 全球真实住宅 IP 保障采集稳定性。每月免费 5,000 次请求， 立即免费注册 。 RapidProxy 是专为开发者打造的数据采集代理解决方案，提供稳定可靠的住宅代理服务。拥有 9000 万+ 全球住宅 IP，覆盖 200+ 国家和地区，支持智能轮换与精准地理定位，可用于网页抓取、AI 数据采集与训练、SEO 监控、电商数据分析等场景，帮助提升数据采集效率与稳定性。支持 Playwright、Selenium、P",
+        "headings": [
+          "❤️赞助商",
+          "为什么需要 Agent Reach？",
+          "两种用法，任选其一",
+          "1. 用免费开源版（推荐本机 Agent）",
+          "2. 用官方云端版（免安装 / 网页与手机端可用）",
+          "开源版支持的平台",
+          "免费本地安装",
+          "装好之后怎么管"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "agent",
+          "❤️赞助商",
+          "为什么需要 agent reach？",
+          "两种用法，任选其一",
+          "1. 用免费开源版（推荐本机 agent）"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/assets/sponsors/brightdata.png",
+        "thumbUrl": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/assets/sponsors/brightdata.png",
+        "alt": "Bright Data 亮数据",
+        "sourceUrl": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/assets/sponsors/brightdata.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 7,
+        "categoryRank": 7,
+        "score": 106
+      }
+    },
+    {
+      "id": "mattpocock-skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "url": "https://github.com/mattpocock/skills",
+      "avatarUrl": "https://github.com/mattpocock.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 8,
+        "starsGained": 1073
+      },
+      "metadata": {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "stars": 360592,
+        "forks": 30518,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Shell"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/mattpocock/skills/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Skills For Real Engineers",
+        "summary": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter:",
+        "headings": [
+          "Skills For Real Engineers",
+          "Installation (30-second setup)",
+          "1. Get the skills",
+          "2. Run `/setup-matt-pocock-skills`",
+          "3. Bam - you're ready to go.",
+          "Why These Skills Exist",
+          "#1: The Agent Didn't Do What I Want",
+          "#2: The Agent Is Way Too Verbose"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "agent",
+          "skills for real engineers",
+          "installation (30-second setup)",
+          "1. get the skills",
+          "2. run `/setup-matt-pocock-skills`"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://skills.sh/b/mattpocock/skills",
+        "thumbUrl": "https://skills.sh/b/mattpocock/skills",
+        "alt": "skills.sh",
+        "sourceUrl": "https://skills.sh/b/mattpocock/skills",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 8,
+        "categoryRank": 8,
+        "score": 104
+      }
+    },
+    {
+      "id": "pbakaus-impeccable",
+      "owner": "pbakaus",
+      "name": "impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "avatarUrl": "https://github.com/pbakaus.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 9,
+        "starsGained": 528
+      },
+      "metadata": {
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "language": "Rust",
+        "topics": [],
+        "stars": 132856,
+        "forks": 8144,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Rust"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/pbakaus/impeccable/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Impeccable",
+        "summary": "The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with critique and audit. It installs the skills for your coding tools. No account needed. Reload your coding tool, then run /impeccable init in your agent $impeccable init on Codex. Works with Claude Code, Grok Build, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, OpenCode, Google Antigravity, Kiro, Trae, Rovo Dev, Qoder, Mistral Vibe, Pi, Hermes Agent, DeepSeek Harness, Veto, and Muse. Full docs live at https://impeccable.style/docs.",
+        "headings": [
+          "Impeccable",
+          "Why",
+          "How it works",
+          "24 commands",
+          "Live mode",
+          "Three ways to run the detector",
+          "Installation",
+          "Project files and git"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "agent",
+          "impeccable",
+          "why",
+          "how it works",
+          "24 commands"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/docs/images/readme-without.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/pbakaus/impeccable/main/docs/images/readme-without.webp",
+        "alt": "Villa Castagneto built without Impeccable: cream background, a thin serif headline with an italic accent, two pill buttons, and flat vector illustrations in rounded cards",
+        "sourceUrl": "https://raw.githubusercontent.com/pbakaus/impeccable/main/docs/images/readme-without.webp",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 9,
+        "categoryRank": 9,
+        "score": 102
+      }
+    },
+    {
+      "id": "heyputer-everything",
+      "owner": "HeyPuter",
+      "name": "everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "avatarUrl": "https://github.com/HeyPuter.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 10,
+        "starsGained": 865
+      },
+      "metadata": {
+        "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+        "language": "JavaScript",
+        "topics": [],
+        "stars": 17182,
+        "forks": 1664,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "JavaScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/HeyPuter/everything/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "The world’s software. Rebuilt, and open-sourced. The Everything Project is an effort to rebuild and open-source the world’s software from scratch. From Office to Slack and Photoshop to AutoCAD, we are recreating free, open-source alternatives to all proprietary software. This is a mono-repository containing all the applications and tools developed under the project. office · collaboration · creative-tools · engineering · productivity · finance · business · developer-tools · games Application Alternative to Links &nbsp; Spreadsheet Microsoft Excel, Google Sheets, Apple Numbers Try it &nbsp;|&nbsp; Source &nbsp; Documents Microsoft Word, Google Docs, Apple Pages Try it &nbsp;|&nbsp; Source &nb",
+        "headings": [
+          "Getting started",
+          "Office",
+          "Collaboration",
+          "Creative Tools",
+          "Engineering",
+          "Productivity",
+          "Finance",
+          "Business"
+        ],
+        "commands": [
+          "npm install\nnpm run dev"
+        ],
+        "keywords": [
+          "ui",
+          "getting started",
+          "office",
+          "collaboration",
+          "creative tools"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/HeyPuter/everything/main/assets/everything.png",
+        "thumbUrl": "https://raw.githubusercontent.com/HeyPuter/everything/main/assets/everything.png",
+        "alt": "Everything",
+        "sourceUrl": "https://raw.githubusercontent.com/HeyPuter/everything/main/assets/everything.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "frontend",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ui"
+        ],
+        "signals": [
+          "ui"
+        ]
+      },
+      "rank": {
+        "globalRank": 10,
+        "categoryRank": 10,
+        "score": 100
+      }
+    },
+    {
+      "id": "nousresearch-hermes-agent",
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "avatarUrl": "https://github.com/NousResearch.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 11,
+        "starsGained": 365
+      },
+      "metadata": {
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "topics": [],
+        "stars": 277400,
+        "forks": 63807,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Install GitHub CLI if needed",
+        "summary": "The self-improving AI agent from Nous Research Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. Run it on your laptop or a server and pick up the conversation from your phone. Use any model you want — https://portal.nousresearch.com, OpenRouter, OpenAI, your own endpoint, and https://hermesagent.com/docs/integrations/providers. Switch with hermes model — no code changes, no lock-in. A real terminal interface Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming tool output. Lives where you do Telegram, Discord, Slack, WhatsApp, Signal, and CLI — all from a single ga",
+        "headings": [
+          "Quick Install",
+          "Hermes CLI",
+          "Troubleshooting",
+          "Install GitHub CLI if needed",
+          "Login to GitHub",
+          "Run verification",
+          "Getting Started",
+          "Skip the API-key collection — Nous Portal"
+        ],
+        "commands": [],
+        "keywords": [
+          "agent",
+          "quick install",
+          "hermes cli",
+          "troubleshooting",
+          "install github cli if needed"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/assets/install-desktop.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/assets/install-desktop.svg",
+        "alt": "NousResearch/hermes-agent",
+        "sourceUrl": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/assets/install-desktop.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 11,
+        "categoryRank": 11,
+        "score": 98
+      }
+    }
+  ],
+  "views": [
+    {
+      "id": "ai",
+      "type": "category",
+      "label": "AI",
+      "categoryId": "ai",
+      "repoIds": [
+        "0x0funky-agent-sprite-forge",
+        "bittersecurity-decepticon",
+        "thysrael-horizon",
+        "thisnick-agent-wechat",
+        "shinyobjectz-raea",
+        "infiniflow-ragflow",
+        "panniantong-agent-reach",
+        "mattpocock-skills",
+        "pbakaus-impeccable",
+        "nousresearch-hermes-agent"
+      ],
+      "sort": "score"
+    },
+    {
+      "id": "frontend",
+      "type": "category",
+      "label": "Frontend",
+      "categoryId": "frontend",
+      "repoIds": [
+        "heyputer-everything"
+      ],
+      "sort": "score"
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "candidateCount": 11,
+    "enrichedRepoCount": 11,
+    "unclassifiedRepoCount": 0,
+    "warnings": []
+  }
+}
