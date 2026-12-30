@@ -1,9 +1,9 @@
 {
   "schemaVersion": "trendreader.daily.v1",
-  "packageId": "github-daily-All-2026-12-29",
+  "packageId": "github-daily-All-2026-12-30",
   "locale": "zh-CN",
-  "generatedAt": "2026-12-29T20:17:57.475Z",
-  "expiresAt": "2026-12-30T20:17:57.475Z",
+  "generatedAt": "2026-12-30T20:16:54.874Z",
+  "expiresAt": "2026-12-31T20:16:54.874Z",
   "sourceWindow": {
     "since": "daily",
     "language": "All",
@@ -14,12 +14,12 @@
       "id": "github_trending_html",
       "role": "candidate",
       "status": "ok",
-      "itemCount": 11
+      "itemCount": 16
     }
   ],
   "taxonomy": {
-    "version": "2026-12-29",
-    "generatedAt": "2026-12-29T20:17:57.475Z",
+    "version": "2026-12-30",
+    "generatedAt": "2026-12-30T20:16:54.874Z",
     "categories": [
       {
         "id": "ai",
@@ -60,6 +60,81 @@
   },
   "repos": [
     {
+      "id": "cursor-plugins",
+      "owner": "cursor",
+      "name": "plugins",
+      "url": "https://github.com/cursor/plugins",
+      "avatarUrl": "https://github.com/cursor.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 1,
+        "starsGained": 2631
+      },
+      "metadata": {
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 32435,
+        "forks": 3428,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/cursor/plugins/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Cursor plugins",
+        "summary": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. This is a multi-plugin marketplace repository. The root .cursor-plugin/marketplace.json lists all plugins, and each plugin has its own manifest: The .github/workflows/auto-merge-new-plugins.yml workflow merges a pull request without a human reviewer when all of these are true for its head commit: It only adds files inside one new thirdparty/ / folder, adds that plugin's entry to .cursor-plugin/marketplace.json, and adds its row to the table above. It doesn't edit or remove anything, and it doesn't to",
+        "headings": [
+          "Cursor plugins",
+          "Plugins",
+          "Repository structure",
+          "Auto-merging new third-party plugins",
+          "Posting the review status",
+          "License"
+        ],
+        "commands": [],
+        "keywords": [
+          "cursor plugins",
+          "plugins",
+          "repository structure",
+          "auto-merging new third-party plugins"
+        ],
+        "score": 90
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/cursor/plugins",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/cursor/plugins",
+        "alt": "cursor/plugins",
+        "sourceUrl": "https://github.com/cursor/plugins",
+        "promptHash": "sha256:4b8206bfeced"
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 1,
+        "categoryRank": 1,
+        "score": 118
+      }
+    },
+    {
       "id": "0x0funky-agent-sprite-forge",
       "owner": "0x0funky",
       "name": "agent-sprite-forge",
@@ -68,15 +143,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 1,
-        "starsGained": 2028
+        "sourceRank": 2,
+        "starsGained": 2252
       },
       "metadata": {
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
         "topics": [],
-        "stars": 12782,
-        "forks": 1058,
+        "stars": 14649,
+        "forks": 1180,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -92,7 +167,7 @@
       },
       "readmeSignals": {
         "title": "Agent Sprite Forge",
-        "summary": "Languages: ./README.md | ./README.zh-TW.md | ./README.zh-CN.md | ./README.ja.md | ./README.ko.md Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. See it move · Which AI? · Quickstart · What it makes · Prompts · Games · All pages · Changelog The scenes, the heroine, the bosses, the gear and the effects in this film were made with ASF 1:52, with sound. Claude directs, Codex paints, some moves follow a Grok clip.",
+        "summary": "Languages: ./README.md | ./README.zh-TW.md | ./README.zh-CN.md | ./README.ja.md | ./README.ko.md | ./README.fr.md | ./README.vi.md Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. See it move · Which AI? · Quickstart · What it makes · Prompts · Games · All pages · Changelog The scenes, the heroine, the bosses, the gear and the effects in this film were made with ASF 1:52, with sound. Claude directs, Codex paints, some moves follow a Grok clip.",
         "headings": [
           "Agent Sprite Forge",
           "The film, piece by piece",
@@ -137,505 +212,9 @@
         ]
       },
       "rank": {
-        "globalRank": 1,
-        "categoryRank": 1,
-        "score": 118
-      }
-    },
-    {
-      "id": "bittersecurity-decepticon",
-      "owner": "BitterSecurity",
-      "name": "Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "avatarUrl": "https://github.com/BitterSecurity.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 2,
-        "starsGained": 2514
-      },
-      "metadata": {
-        "description": "Autonomous Hacking Agent for Red Team",
-        "language": "Python",
-        "topics": [],
-        "stars": 30059,
-        "forks": 5297,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/README.md"
-      },
-      "readmeSignals": {
-        "title": null,
-        "summary": "What you can install: The https://github.com/BitterSecurity/Decepticon/releases/latest provides the terminal CLI and its Docker Compose stack. Published v2.2.2 Compose uses decepticon-langgraph and langgraph dev. Live source Compose starts decepticon-quantum-agent and execs decepticon-quantum-server. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer. Coming soon to macOS, Windows, and Linux. Join the waitlist to be among the first notified when early access opens. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\"",
-        "headings": [
-          "Decepticon Desktop — Early Access",
-          "Roadmap",
-          "Site preview",
-          "Install",
-          "Inside the interactive CLI",
-          "Use from Claude Code or Codex",
-          "Use as a library (pip)",
-          "Benchmark"
-        ],
-        "commands": [
-          "pip install decepticon              # core SDK",
-          "pip install \"decepticon[neo4j]\"     # + the knowledge-graph attack-chain tools"
-        ],
-        "keywords": [
-          "agent",
-          "decepticon desktop — early access",
-          "roadmap",
-          "site preview",
-          "install"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/web-preview/01-workspace.png",
-        "thumbUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/web-preview/01-workspace.png",
-        "alt": "Decepticon workspace replay",
-        "sourceUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/web-preview/01-workspace.png",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched agent"
-        ],
-        "signals": [
-          "agent"
-        ]
-      },
-      "rank": {
         "globalRank": 2,
         "categoryRank": 2,
         "score": 116
-      }
-    },
-    {
-      "id": "thysrael-horizon",
-      "owner": "Thysrael",
-      "name": "Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "avatarUrl": "https://github.com/Thysrael.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 3,
-        "starsGained": 1223
-      },
-      "metadata": {
-        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-        "language": "Python",
-        "topics": [],
-        "stars": 23631,
-        "forks": 3058,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/Thysrael/Horizon/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Optional: build with comma-separated extras before the first run",
-        "summary": "Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 English · docs/i18n/README.zh.md · docs/i18n/README.ja.md · docs/i18n/README.fr.md Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion. Your taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and outp",
-        "headings": [
-          "Screenshots",
-          "What's New",
-          "Why Horizon?",
-          "One Briefing, Different Ways to Read",
-          "How It Works",
-          "Supported Sources",
-          "Delivery Channels",
-          "Quick Start"
-        ],
-        "commands": [
-          "pip install --only-binary=:all: openbb openbb-benzinga",
-          "pip install -e ."
-        ],
-        "keywords": [
-          "ai",
-          "screenshots",
-          "what's new",
-          "why horizon?",
-          "one briefing, different ways to read"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/architecture.svg",
-        "thumbUrl": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/architecture.svg",
-        "alt": "Horizon architecture: ten sources feed a profile-driven pipeline with history and web search tools, delivering to Markdown, Pages, email, WeChat, and webhooks.",
-        "sourceUrl": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/architecture.svg",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched ai"
-        ],
-        "signals": [
-          "ai"
-        ]
-      },
-      "rank": {
-        "globalRank": 3,
-        "categoryRank": 3,
-        "score": 114
-      }
-    },
-    {
-      "id": "thisnick-agent-wechat",
-      "owner": "thisnick",
-      "name": "agent-wechat",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "avatarUrl": "https://github.com/thisnick.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 4,
-        "starsGained": 1875
-      },
-      "metadata": {
-        "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-        "language": "Rust",
-        "topics": [],
-        "stars": 5055,
-        "forks": 2101,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Rust"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/thisnick/agent-wechat/main/README.md"
-      },
-      "readmeSignals": {
-        "title": "Agent WeChat",
-        "summary": "Open source WeChat client alternative for desktop, AI agents, and automation. 开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。 Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent. get-started · why-agent-wechat · whats-supported · openclaw · https://thisnick.github.io/agent-wechat/ · https://github.com/thisnick/agent-wechat/releases",
-        "headings": [
-          "Agent WeChat",
-          "See it in action",
-          "Why Agent WeChat",
-          "Get started",
-          "Desktop app",
-          "CLI and HTTP API",
-          "OpenClaw",
-          "What's supported"
-        ],
-        "commands": [
-          "npm install -g --allow-scripts=@agent-wechat/cli @agent-wechat/cli"
-        ],
-        "keywords": [
-          "ai",
-          "agent",
-          "agent wechat",
-          "see it in action",
-          "why agent wechat",
-          "get started"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/thisnick/agent-wechat/main/docs/public/demo/desktop.jpg",
-        "thumbUrl": "https://raw.githubusercontent.com/thisnick/agent-wechat/main/docs/public/demo/desktop.jpg",
-        "alt": "Agent WeChat desktop client showing quoted replies and photo sharing; other chats are blurred",
-        "sourceUrl": "https://raw.githubusercontent.com/thisnick/agent-wechat/main/docs/public/demo/desktop.jpg",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.8,
-        "method": "rules",
-        "reasons": [
-          "Matched ai",
-          "Matched agent"
-        ],
-        "signals": [
-          "ai",
-          "agent"
-        ]
-      },
-      "rank": {
-        "globalRank": 4,
-        "categoryRank": 4,
-        "score": 112
-      }
-    },
-    {
-      "id": "shinyobjectz-raea",
-      "owner": "shinyobjectz",
-      "name": "raea",
-      "url": "https://github.com/shinyobjectz/raea",
-      "avatarUrl": "https://github.com/shinyobjectz.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 5,
-        "starsGained": 222
-      },
-      "metadata": {
-        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-        "language": "TypeScript",
-        "topics": [],
-        "stars": 7556,
-        "forks": 585,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "TypeScript"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/shinyobjectz/raea/main/README.md"
-      },
-      "readmeSignals": {
-        "title": null,
-        "summary": "Tell your AI what to make. Videos, motion graphics, 3D and games, written as React and TypeScript the code your AI already writes and rendered on your own GPU. raea.io · Made in raea · Why raea · Docs · Releases raea releases experimentally and often, so the newest release is always on https://github.com/shinyobjectz/raea/releases. The app is unstable for now, especially on Linux and Windows: expect rough edges, and tell us what you hit in an https://github.com/shinyobjectz/raea/issues, or from your agent with raea bug. The raea app is where you make video, 3D and games with your AI. You ask in a chat; your own AI Claude, ChatGPT, Kimi or a local model writes the raea code and renders it; wh",
-        "headings": [
-          "The app",
-          "Install",
-          "Hello",
-          "What it does",
-          "Made in raea",
-          "Use it from your agent",
-          "Build from source",
-          "What's in here"
-        ],
-        "commands": [],
-        "keywords": [
-          "ai",
-          "the app",
-          "install",
-          "hello",
-          "what it does"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/shinyobjectz/raea/main/docs/readme/goose-learns-raea.jpg",
-        "thumbUrl": "https://raw.githubusercontent.com/shinyobjectz/raea/main/docs/readme/goose-learns-raea.jpg",
-        "alt": "The raea app tutorial",
-        "sourceUrl": "https://raw.githubusercontent.com/shinyobjectz/raea/main/docs/readme/goose-learns-raea.jpg",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched ai"
-        ],
-        "signals": [
-          "ai"
-        ]
-      },
-      "rank": {
-        "globalRank": 5,
-        "categoryRank": 5,
-        "score": 110
-      }
-    },
-    {
-      "id": "infiniflow-ragflow",
-      "owner": "infiniflow",
-      "name": "ragflow",
-      "url": "https://github.com/infiniflow/ragflow",
-      "avatarUrl": "https://github.com/infiniflow.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 6,
-        "starsGained": 273
-      },
-      "metadata": {
-        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-        "language": "Go",
-        "topics": [],
-        "stars": 96586,
-        "forks": 11846,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Go"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/infiniflow/ragflow/main/README.md"
-      },
-      "readmeSignals": {
-        "title": null,
-        "summary": "Cloud | Documentation | Roadmap | Discord 💡 -what-is-ragflow 🎮 -get-started 🔥 -latest-updates 🌟 -key-features 🔎 -system-architecture 🏠 -local-deployment 📚 -documentation 📜 -roadmap 🏄 -community 🙌 -contributing Try our cloud service at https://cloud.ragflow.io. For local deployment, see -local-deployment. 2026-11-06 RAGFlow 1.0.0 released. 2026-09-29 RAGFlow 1.0.0-rc1 released. 2026-09-10 Added website content ingestion through sitemaps. 2026-08-19 Introduced Knowledge Compilation to generate Wikis, Graphs, Trees, PageIndex, Mind Maps, Timelines, and Skills at the document and dataset levels. 2026-08-19 Introduced Agentic RAG with Low, Medium, High, and Ultra thinking modes. 2026-07",
-        "headings": [
-          "💡 What is RAGFlow?",
-          "🎮 Get Started",
-          "🔥 Latest Updates",
-          "🌟 Key Features",
-          "🍭 **\"Quality in, quality out\"**",
-          "🍱 **Template-based chunking**",
-          "🧩 **Knowledge Compilation**",
-          "🧠 **Agentic Retrieval**"
-        ],
-        "commands": [
-          "npm install"
-        ],
-        "keywords": [
-          "agent",
-          "💡 what is ragflow?",
-          "🎮 get started",
-          "🔥 latest updates",
-          "🌟 key features"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/infiniflow/ragflow-docs/refs/heads/image/image/ragflow-octoverse.png",
-        "thumbUrl": "https://raw.githubusercontent.com/infiniflow/ragflow-docs/refs/heads/image/image/ragflow-octoverse.png",
-        "alt": "RAGFlow in the GitHub Octoverse",
-        "sourceUrl": "https://raw.githubusercontent.com/infiniflow/ragflow-docs/refs/heads/image/image/ragflow-octoverse.png",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.7,
-        "method": "rules",
-        "reasons": [
-          "Matched agent"
-        ],
-        "signals": [
-          "agent"
-        ]
-      },
-      "rank": {
-        "globalRank": 6,
-        "categoryRank": 6,
-        "score": 108
-      }
-    },
-    {
-      "id": "panniantong-agent-reach",
-      "owner": "Panniantong",
-      "name": "Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "avatarUrl": "https://github.com/Panniantong.png",
-      "homepageUrl": null,
-      "source": {
-        "primary": "github_trending_html",
-        "sourceRank": 7,
-        "starsGained": 1682
-      },
-      "metadata": {
-        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-        "language": "Python",
-        "topics": [],
-        "stars": 130075,
-        "forks": 11681,
-        "license": null,
-        "defaultBranch": null,
-        "pushedAt": null,
-        "topLanguages": [
-          "Python"
-        ]
-      },
-      "readmeRef": {
-        "status": "available",
-        "path": "README.md",
-        "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/README.md"
-      },
-      "readmeSignals": {
-        "title": null,
-        "summary": "让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent 用 ChatGPT、Claude App 等网页/手机端？也可以直接用 云端版 （免安装） 简体中文 &ensp; English &ensp; 日本語 &ensp; 한국어 &ensp; Español &ensp; Português&nbsp;Brasil &ensp; العربية 💬 有问题、想要新平台、或者想看看别人怎么用？来 Discord 社区 聊聊。 Bright Data 亮数据 | 全球领先的数据采集基础设施。Scraper Studio 智能爬取器让你用自然语言一键生成爬虫，无需写代码；Unlocker 网站解锁器自动绕过反爬虫机制，轻松采集 Amazon、Google、LinkedIn、TikTok 等复杂网站数据。内置 350+ 现成 API 集成，覆盖电商、社交、搜索、地图等全品类数据源，直接调用开箱即用。1.5 亿+ 全球真实住宅 IP 保障采集稳定性。每月免费 5,000 次请求， 立即免费注册 。 RapidProxy 是专为开发者打造的数据采集代理解决方案，提供稳定可靠的住宅代理服务。拥有 9000 万+ 全球住宅 IP，覆盖 200+ 国家和地区，支持智能轮换与精准地理定位，可用于网页抓取、AI 数据采集与训练、SEO 监控、电商数据分析等场景，帮助提升数据采集效率与稳定性。支持 Playwright、Selenium、P",
-        "headings": [
-          "❤️赞助商",
-          "为什么需要 Agent Reach？",
-          "两种用法，任选其一",
-          "1. 用免费开源版（推荐本机 Agent）",
-          "2. 用官方云端版（免安装 / 网页与手机端可用）",
-          "开源版支持的平台",
-          "免费本地安装",
-          "装好之后怎么管"
-        ],
-        "commands": [],
-        "keywords": [
-          "ai",
-          "agent",
-          "❤️赞助商",
-          "为什么需要 agent reach？",
-          "两种用法，任选其一",
-          "1. 用免费开源版（推荐本机 agent）"
-        ],
-        "score": 100
-      },
-      "visual": {
-        "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/assets/sponsors/brightdata.png",
-        "thumbUrl": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/assets/sponsors/brightdata.png",
-        "alt": "Bright Data 亮数据",
-        "sourceUrl": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/assets/sponsors/brightdata.png",
-        "promptHash": null
-      },
-      "classification": {
-        "primaryCategoryId": "ai",
-        "secondaryCategoryIds": [],
-        "confidence": 0.8,
-        "method": "rules",
-        "reasons": [
-          "Matched ai",
-          "Matched agent"
-        ],
-        "signals": [
-          "ai",
-          "agent"
-        ]
-      },
-      "rank": {
-        "globalRank": 7,
-        "categoryRank": 7,
-        "score": 106
       }
     },
     {
@@ -647,15 +226,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 8,
-        "starsGained": 1073
+        "sourceRank": 3,
+        "starsGained": 1703
       },
       "metadata": {
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
         "topics": [],
-        "stars": 360592,
-        "forks": 30518,
+        "stars": 362206,
+        "forks": 30630,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -716,9 +295,93 @@
         ]
       },
       "rank": {
-        "globalRank": 8,
-        "categoryRank": 8,
-        "score": 104
+        "globalRank": 3,
+        "categoryRank": 3,
+        "score": 114
+      }
+    },
+    {
+      "id": "openbmb-voxcpm",
+      "owner": "OpenBMB",
+      "name": "VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "avatarUrl": "https://github.com/OpenBMB.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 4,
+        "starsGained": 487
+      },
+      "metadata": {
+        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "language": "Python",
+        "topics": [],
+        "stars": 46591,
+        "forks": 5277,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/OpenBMB/VoxCPM/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Voice design (no reference audio needed)",
+        "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning 👋 Join our community for discussion and support! Feishu &nbsp;|&nbsp; Discord &nbsp;|&nbsp; 📚 MiniCPM Wiki VoxCPM is a tokenizer-free Text-to-Speech system that directly generates continuous speech representations via an end-to-end diffusion autoregressive architecture, bypassing discrete tokenization to achieve highly natural and expressive synthesis. VoxCPM2 is the latest major release — a 2B parameter model trained on over 2 million hours of multilingual speech data, now supporting 30 languages, Voice Design, Controllable Voice Cloning, and 48kHz studio-quality audio output. B",
+        "headings": [
+          "✨ Highlights",
+          "News",
+          "Contents",
+          "🚀 Quick Start",
+          "Installation",
+          "Python API",
+          "CLI Usage",
+          "Voice design (no reference audio needed)"
+        ],
+        "commands": [
+          "pip install voxcpm",
+          "pip install modelscope",
+          "pip install \"voxcpm[timestamps]\"",
+          "pip install nano-vllm-voxcpm",
+          "pip install vllm==0.19.0 --torch-backend=auto",
+          "pip install -e ."
+        ],
+        "keywords": [
+          "✨ highlights",
+          "news",
+          "contents",
+          "🚀 quick start"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/OpenBMB/VoxCPM/main/assets/voxcpm2_model.png",
+        "thumbUrl": "https://raw.githubusercontent.com/OpenBMB/VoxCPM/main/assets/voxcpm2_model.png",
+        "alt": "VoxCPM2 Model Architecture",
+        "sourceUrl": "https://raw.githubusercontent.com/OpenBMB/VoxCPM/main/assets/voxcpm2_model.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 4,
+        "categoryRank": 4,
+        "score": 112
       }
     },
     {
@@ -730,15 +393,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 9,
-        "starsGained": 528
+        "sourceRank": 5,
+        "starsGained": 1077
       },
       "metadata": {
         "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
         "language": "Rust",
         "topics": [],
-        "stars": 132856,
-        "forks": 8144,
+        "stars": 133858,
+        "forks": 8193,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -799,29 +462,266 @@
         ]
       },
       "rank": {
-        "globalRank": 9,
-        "categoryRank": 9,
-        "score": 102
+        "globalRank": 5,
+        "categoryRank": 5,
+        "score": 110
       }
     },
     {
-      "id": "heyputer-everything",
-      "owner": "HeyPuter",
-      "name": "everything",
-      "url": "https://github.com/HeyPuter/everything",
-      "avatarUrl": "https://github.com/HeyPuter.png",
+      "id": "bittersecurity-decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "avatarUrl": "https://github.com/BitterSecurity.png",
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 10,
-        "starsGained": 865
+        "sourceRank": 6,
+        "starsGained": 2028
       },
       "metadata": {
-        "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "topics": [],
+        "stars": 31868,
+        "forks": 5596,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "What you can install: The https://github.com/BitterSecurity/Decepticon/releases/latest provides the terminal CLI and its Docker Compose stack. Published v2.2.2 Compose uses decepticon-langgraph and langgraph dev. Live source Compose starts decepticon-quantum-agent and execs decepticon-quantum-server. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer. Coming soon to macOS, Windows, and Linux. Join the waitlist to be among the first notified when early access opens. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\"",
+        "headings": [
+          "Decepticon Desktop — Early Access",
+          "Roadmap",
+          "Site preview",
+          "Install",
+          "Inside the interactive CLI",
+          "Use from Claude Code or Codex",
+          "Use as a library (pip)",
+          "Benchmark"
+        ],
+        "commands": [
+          "pip install decepticon              # core SDK",
+          "pip install \"decepticon[neo4j]\"     # + the knowledge-graph attack-chain tools"
+        ],
+        "keywords": [
+          "agent",
+          "decepticon desktop — early access",
+          "roadmap",
+          "site preview",
+          "install"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/web-preview/01-workspace.png",
+        "thumbUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/web-preview/01-workspace.png",
+        "alt": "Decepticon workspace replay",
+        "sourceUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/web-preview/01-workspace.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 6,
+        "categoryRank": 6,
+        "score": 108
+      }
+    },
+    {
+      "id": "infiniflow-ragflow",
+      "owner": "infiniflow",
+      "name": "ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "avatarUrl": "https://github.com/infiniflow.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 7,
+        "starsGained": 626
+      },
+      "metadata": {
+        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "language": "Go",
+        "topics": [],
+        "stars": 97148,
+        "forks": 11911,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Go"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/infiniflow/ragflow/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Cloud | Documentation | Roadmap | Discord 💡 -what-is-ragflow 🎮 -get-started 🔥 -latest-updates 🌟 -key-features 🔎 -system-architecture 🏠 -local-deployment 📚 -documentation 📜 -roadmap 🏄 -community 🙌 -contributing Try our cloud service at https://cloud.ragflow.io. For local deployment, see -local-deployment. 2026-12-07 RAGFlow 1.1.0 released. 2026-11-06 RAGFlow 1.0.0 released. 2026-09-29 RAGFlow 1.0.0-rc1 released. 2026-09-10 Added website content ingestion through sitemaps. 2026-08-19 Introduced Knowledge Compilation to generate Wikis, Graphs, Trees, PageIndex, Mind Maps, Timelines, and Skills at the document and dataset levels. 2026-08-19 Introduced Agentic RAG with Low, Medium, High",
+        "headings": [
+          "💡 What is RAGFlow?",
+          "🎮 Get Started",
+          "🔥 Latest Updates",
+          "🌟 Key Features",
+          "🍭 **\"Quality in, quality out\"**",
+          "🍱 **Template-based chunking**",
+          "🧩 **Knowledge Compilation**",
+          "🧠 **Agentic Retrieval**"
+        ],
+        "commands": [
+          "npm install"
+        ],
+        "keywords": [
+          "agent",
+          "💡 what is ragflow?",
+          "🎮 get started",
+          "🔥 latest updates",
+          "🌟 key features"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/infiniflow/ragflow-docs/refs/heads/image/image/ragflow-octoverse.png",
+        "thumbUrl": "https://raw.githubusercontent.com/infiniflow/ragflow-docs/refs/heads/image/image/ragflow-octoverse.png",
+        "alt": "RAGFlow in the GitHub Octoverse",
+        "sourceUrl": "https://raw.githubusercontent.com/infiniflow/ragflow-docs/refs/heads/image/image/ragflow-octoverse.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 7,
+        "categoryRank": 7,
+        "score": 106
+      }
+    },
+    {
+      "id": "thisnick-agent-wechat",
+      "owner": "thisnick",
+      "name": "agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "avatarUrl": "https://github.com/thisnick.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 8,
+        "starsGained": 978
+      },
+      "metadata": {
+        "description": "Paused. Updates: thisnick.me/updates",
+        "language": "HTML",
+        "topics": [],
+        "stars": 5764,
+        "forks": 2328,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "HTML"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/thisnick/agent-wechat/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Agent WeChat is paused",
+        "summary": "I've paused work on this project and removed its release downloads. Issues and pull requests are paused too. I don't have more to share right now. If you still have a copy, please be careful: some users reported account restrictions on December 27. Thank you to everyone who tried it, reported problems and sent code. You made it far better than I could have alone. I'm still writing and building. To hear what I work on next, sign up at https://thisnick.me/updates/?from=github, or follow me on X: https://x.com/NicholaiYu. 我已暂停这个项目的开发，并移除了发布版下载。Issue 和 Pull Request 也暂停处理。目前没有更多可以分享的信息。",
+        "headings": [
+          "Agent WeChat is paused",
+          "Agent WeChat 已暂停"
+        ],
+        "commands": [],
+        "keywords": [
+          "agent",
+          "agent wechat is paused",
+          "agent wechat 已暂停"
+        ],
+        "score": 70
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/thisnick/agent-wechat",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/thisnick/agent-wechat",
+        "alt": "thisnick/agent-wechat",
+        "sourceUrl": "https://github.com/thisnick/agent-wechat",
+        "promptHash": "sha256:941f94b1982a"
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 8,
+        "categoryRank": 8,
+        "score": 104
+      }
+    },
+    {
+      "id": "coreyhaines31-marketingskills",
+      "owner": "coreyhaines31",
+      "name": "marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "avatarUrl": "https://github.com/coreyhaines31.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 9,
+        "starsGained": 409
+      },
+      "metadata": {
+        "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
         "language": "JavaScript",
         "topics": [],
-        "stars": 17182,
-        "forks": 1664,
+        "stars": 69828,
+        "forks": 10474,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -833,57 +733,476 @@
         "status": "available",
         "path": "README.md",
         "sha": null,
-        "rawUrl": "https://raw.githubusercontent.com/HeyPuter/everything/main/README.md"
+        "rawUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/README.md"
       },
       "readmeSignals": {
-        "title": null,
-        "summary": "The world’s software. Rebuilt, and open-sourced. The Everything Project is an effort to rebuild and open-source the world’s software from scratch. From Office to Slack and Photoshop to AutoCAD, we are recreating free, open-source alternatives to all proprietary software. This is a mono-repository containing all the applications and tools developed under the project. office · collaboration · creative-tools · engineering · productivity · finance · business · developer-tools · games Application Alternative to Links &nbsp; Spreadsheet Microsoft Excel, Google Sheets, Apple Numbers Try it &nbsp;|&nbsp; Source &nbsp; Documents Microsoft Word, Google Docs, Apple Pages Try it &nbsp;|&nbsp; Source &nb",
+        "title": "Marketing Skills for AI Agents",
+        "summary": "A collection of AI agent skills focused on marketing tasks. Built for technical marketers and founders who want AI coding agents to help with conversion optimization, copywriting, SEO, analytics, and growth engineering. Works with Claude Code, OpenAI Codex, Cursor, Windsurf, and any agent that supports the https://agentskills.io. Built by https://corey.co?ref=marketingskills. Need hands-on help? Check out https://conversionfactory.co?ref=marketingskills — Corey's agency for conversion optimization, landing pages, and growth strategy. Want to learn more about marketing? Subscribe to https://swipefiles.com?ref=marketingskills. Want to get dangerously good at using AI for marketing? Check out h",
         "headings": [
-          "Getting started",
-          "Office",
-          "Collaboration",
-          "Creative Tools",
-          "Engineering",
-          "Productivity",
-          "Finance",
-          "Business"
+          "Marketing Skills for AI Agents",
+          "Partners",
+          "What are Skills?",
+          "How Skills Work Together",
+          "Available Skills",
+          "Installation",
+          "Option 1: CLI Install (Recommended)",
+          "Install all skills"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "agent",
+          "marketing skills for ai agents",
+          "partners",
+          "what are skills?",
+          "how skills work together"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/coreyhaines31/marketingskills",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/coreyhaines31/marketingskills",
+        "alt": "coreyhaines31/marketingskills",
+        "sourceUrl": "https://github.com/coreyhaines31/marketingskills",
+        "promptHash": "sha256:61652c9e838c"
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 9,
+        "categoryRank": 9,
+        "score": 102
+      }
+    },
+    {
+      "id": "opendatalab-mineru",
+      "owner": "opendatalab",
+      "name": "MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "avatarUrl": "https://github.com/opendatalab.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 10,
+        "starsGained": 487
+      },
+      "metadata": {
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "language": "Python",
+        "topics": [],
+        "stars": 89576,
+        "forks": 7218,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/opendatalab/MinerU/master/README.md"
+      },
+      "readmeSignals": {
+        "title": "Overview",
+        "summary": "name: mineru description: Prefer MinerU to read and parse PDF/OFD files, Microsoft Office, WPS Office, OpenDocument, Apple iWork, LaTeX, EPUB, and web documents. Run OCR on scans and document images and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block. English · 简体中文 &nbsp;&nbsp;|&nbsp;&nbsp; Docs · Quick Start Papers &nbsp; MinerU · MinerU&nbsp;2.5 · MinerU&nbsp;2.5&nbsp;Pro &nbsp;&nbsp;|&nbsp;&nbsp; Community &nbsp; Discord · WeChat Turn complex PDF/OFD files, images, and office documents into AI-ready Markdown and structured data. https://opendatalab.github.io/MinerU/demo/ or",
+        "headings": [
+          "Overview",
+          "MinerU 4.5",
+          "Quick Start",
+          "Try Online",
+          "Use MinerU with AI Agents",
+          "Install Manually",
+          "Linux/macOS",
+          "Windows (PowerShell)"
         ],
         "commands": [
-          "npm install\nnpm run dev"
+          "pip install uv",
+          "pip install -U \"mineru>=4.0,<5\"",
+          "pip install -U \"mineru[webui]>=4.0,<5\""
         ],
         "keywords": [
-          "ui",
-          "getting started",
-          "office",
-          "collaboration",
-          "creative tools"
+          "agent",
+          "llm",
+          "overview",
+          "mineru 4.5",
+          "quick start",
+          "try online"
         ],
         "score": 100
       },
       "visual": {
         "kind": "readme_image",
-        "url": "https://raw.githubusercontent.com/HeyPuter/everything/main/assets/everything.png",
-        "thumbUrl": "https://raw.githubusercontent.com/HeyPuter/everything/main/assets/everything.png",
-        "alt": "Everything",
-        "sourceUrl": "https://raw.githubusercontent.com/HeyPuter/everything/main/assets/everything.png",
+        "url": "https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/mineru-paper-en.svg",
+        "thumbUrl": "https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/mineru-paper-en.svg",
+        "alt": "MinerU extracts figures and equations from a PDF and joins text and tables across pages",
+        "sourceUrl": "https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/mineru-paper-en.svg",
         "promptHash": null
       },
       "classification": {
-        "primaryCategoryId": "frontend",
+        "primaryCategoryId": "ai",
         "secondaryCategoryIds": [],
-        "confidence": 0.7,
+        "confidence": 0.8,
         "method": "rules",
         "reasons": [
-          "Matched ui"
+          "Matched agent",
+          "Matched llm"
         ],
         "signals": [
-          "ui"
+          "agent",
+          "llm"
         ]
       },
       "rank": {
         "globalRank": 10,
         "categoryRank": 10,
         "score": 100
+      }
+    },
+    {
+      "id": "firecrawl-firecrawl",
+      "owner": "firecrawl",
+      "name": "firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "avatarUrl": "https://github.com/firecrawl.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 11,
+        "starsGained": 504
+      },
+      "metadata": {
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 226217,
+        "forks": 11792,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "**🔥 Firecrawl**",
+        "summary": "Knowledge infrastructure to make your agents smarter. Firecrawl connects your agents to the web, and to alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three.",
+        "headings": [
+          "**🔥 Firecrawl**",
+          "Firecrawl Cloud",
+          "Search",
+          "Scrape",
+          "Firecrawl",
+          "Features",
+          "Interact",
+          "1. Scrape the page"
+        ],
+        "commands": [
+          "pip install firecrawl",
+          "npm install firecrawl",
+          "cargo install firecrawl-local"
+        ],
+        "keywords": [
+          "agent",
+          "**🔥 firecrawl**",
+          "firecrawl cloud",
+          "search",
+          "scrape"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/open-source-cloud.png",
+        "thumbUrl": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/open-source-cloud.png",
+        "alt": "Open Source vs Cloud",
+        "sourceUrl": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/open-source-cloud.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 11,
+        "categoryRank": 11,
+        "score": 98
+      }
+    },
+    {
+      "id": "obra-superpowers",
+      "owner": "obra",
+      "name": "superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "avatarUrl": "https://github.com/obra.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 12,
+        "starsGained": 584
+      },
+      "metadata": {
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "topics": [],
+        "stars": 346027,
+        "forks": 30659,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Shell"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/obra/superpowers/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Superpowers",
+        "summary": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. how-it-works commercial-services installation claude-code antigravity codex-app codex-cli cursor devin-cli factory-droid gemini-cli github-copilot-cli grok-build-cli kimi-code opencode pi qwen-code hermes-agent muse the-basic-workflow when-something-goes-wrong community whats-inside philosophy contributing updating license visual-companion-telemetry It starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it doesn't just jump into trying to write code.",
+        "headings": [
+          "Superpowers",
+          "Table of Contents",
+          "How it works",
+          "Commercial Services",
+          "Installation",
+          "Claude Code",
+          "Antigravity",
+          "Codex App"
+        ],
+        "commands": [],
+        "keywords": [
+          "agent",
+          "superpowers",
+          "table of contents",
+          "how it works",
+          "commercial services"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/obra/superpowers",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/obra/superpowers",
+        "alt": "obra/superpowers",
+        "sourceUrl": "https://github.com/obra/superpowers",
+        "promptHash": "sha256:51b512daa18a"
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 12,
+        "categoryRank": 12,
+        "score": 96
+      }
+    },
+    {
+      "id": "physicsdolphin-nv-uefi-unlocker",
+      "owner": "physicsdolphin",
+      "name": "nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "avatarUrl": "https://github.com/physicsdolphin.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 13,
+        "starsGained": 1217
+      },
+      "metadata": {
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "language": "Rust",
+        "topics": [],
+        "stars": 5664,
+        "forks": 442,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Rust"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/physicsdolphin/nv-uefi-unlocker/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "nv-uefi-unlocker 之 老黄刀法回退器  · [常见问题 FAQ](docs/faq.md)",
+        "summary": "nv-uefi-unlocker 之 老黄刀法回退器 · docs/faq.md UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧） UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！ UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了 GTX 16 + RTX 20 + RTX 30 + RTX 40 系列通用的 UEFI 预驱动 NVIDIA GPU 解锁工具 解开 NVIDIA 显卡的 Tensor 计算性能限制。从 U 盘启动，解锁后自动进入 Windows 或 Linux 或任意操作系统，无需刷写 VBIOS；断电后恢复原状。 先看 → docs/faq.md（USB 文件放置 / 回锁与睡眠 / 雷电与 eGPU / Secure Boot / 安全约束——绝大多数操作问题已有答案；背景概念见 docs/faq.mduefi-primer） 实测 FP16 / BF16 / TF32 张量吞吐最高约 2.6× · FP8 最高约 1.9× · 图像 / 视频生成 +14–75% · DirectML 推理算子最高 +94% · LLM 推理 prefill 最高 +19%（decode +5%）· 无 VBIOS 刷写，断电即复原（逐卡数据见docs/compatibility.md；增益受功耗墙与精度路径制约——LLM 行为双卡 MoE 实测，非微基准外推）",
+        "headings": [
+          "nv-uefi-unlocker 之 老黄刀法回退器  · [常见问题 FAQ](docs/faq.md)",
+          "UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧）",
+          "UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！",
+          "UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了",
+          "**[“震惊！老黄刀法还能被回退？？？”](https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html)**",
+          "GTX 16 + RTX 20 + RTX 30 + RTX 40 系列通用的 UEFI 预驱动 NVIDIA GPU 解锁工具 ##",
+          "兼容性速览",
+          "社区成功反馈与复现"
+        ],
+        "commands": [],
+        "keywords": [
+          "nv-uefi-unlocker 之 老黄刀法回退器  · [常见问题 faq](docs/faq.md)",
+          "update:2026/12/29 utc+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧）",
+          "update:2026/11/12 utc+8 不是哥们，怎么给老黄职位也回退了？？！！",
+          "update:2026/11/24 utc+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/physicsdolphin/nv-uefi-unlocker/main/docs/tools/tflops-ceiling.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/physicsdolphin/nv-uefi-unlocker/main/docs/tools/tflops-ceiling.svg",
+        "alt": "理论解锁上限天梯图",
+        "sourceUrl": "https://raw.githubusercontent.com/physicsdolphin/nv-uefi-unlocker/main/docs/tools/tflops-ceiling.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 13,
+        "categoryRank": 13,
+        "score": 94
+      }
+    },
+    {
+      "id": "yushui2022-moltskin-browser",
+      "owner": "yushui2022",
+      "name": "Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "avatarUrl": "https://github.com/yushui2022.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 14,
+        "starsGained": 600
+      },
+      "metadata": {
+        "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+        "language": "Python",
+        "topics": [],
+        "stars": 2736,
+        "forks": 421,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/yushui2022/Moltskin-Browser/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "OpenAI Codex (~/.codex/config.toml)",
+        "summary": "Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents Website · Tutorials · Features · Downloads · AI &amp; MCP · Docs · Discord · Community Moltskin is a local-first, MIT open-source anti-detect fingerprint browser built on patched Chromium 159. Each window runs in an isolated profile directory with its own coherent hardware/OS fingerprint, cookies, and proxy — designed both for visual multi-account operations and as a profile-isolated browser for Antigravity, Claude Code, Codex, Cursor, and Playwright. 🤖 Using with Antigravity agy, Claude Code, or Codex Zero-GUI? Paste this prompt to your AI agent: \"Clone https://github.com/yushui2022/Moltskin-Browser, read docs/AIQUIC",
+        "headings": [
+          "Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents",
+          "Features",
+          "Downloads (`v1.0.21`)",
+          "AI Agents, MCP & Playwright",
+          "OpenAI Codex (~/.codex/config.toml)",
+          "Documentation",
+          "Community",
+          "License & Compliance"
+        ],
+        "commands": [
+          "pip install --python .venv/bin/python -r requirements.txt",
+          "pip install --python .venv/bin/python -e . --no-deps",
+          "pip install moltskin"
+        ],
+        "keywords": [
+          "ai",
+          "agent",
+          "mcp",
+          "open-source anti-detect fingerprint browser for multi-account & ai agents",
+          "features",
+          "downloads (`v1.0.21`)",
+          "ai agents, mcp & playwright"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/yushui2022/Moltskin-Browser/main/docs/screenshots/product-showcase.png",
+        "thumbUrl": "https://raw.githubusercontent.com/yushui2022/Moltskin-Browser/main/docs/screenshots/product-showcase.png",
+        "alt": "Moltskin v1.0.21 desktop console and multi-window AI control",
+        "sourceUrl": "https://raw.githubusercontent.com/yushui2022/Moltskin-Browser/main/docs/screenshots/product-showcase.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.9,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent",
+          "Matched mcp"
+        ],
+        "signals": [
+          "ai",
+          "agent",
+          "mcp"
+        ]
+      },
+      "rank": {
+        "globalRank": 14,
+        "categoryRank": 14,
+        "score": 92
       }
     },
     {
@@ -895,15 +1214,15 @@
       "homepageUrl": null,
       "source": {
         "primary": "github_trending_html",
-        "sourceRank": 11,
-        "starsGained": 365
+        "sourceRank": 15,
+        "starsGained": 779
       },
       "metadata": {
         "description": "The agent that grows with you",
         "language": "Python",
         "topics": [],
-        "stars": 277400,
-        "forks": 63807,
+        "stars": 278113,
+        "forks": 63927,
         "license": null,
         "defaultBranch": null,
         "pushedAt": null,
@@ -961,9 +1280,87 @@
         ]
       },
       "rank": {
-        "globalRank": 11,
-        "categoryRank": 11,
-        "score": 98
+        "globalRank": 15,
+        "categoryRank": 15,
+        "score": 90
+      }
+    },
+    {
+      "id": "togg53192-cmd-jailbreaks",
+      "owner": "togg53192-cmd",
+      "name": "jailbreaks",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "avatarUrl": "https://github.com/togg53192-cmd.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 16,
+        "starsGained": 1158
+      },
+      "metadata": {
+        "description": "LIST OF ALL MY JAILBREAKS",
+        "language": "",
+        "topics": [],
+        "stars": 32799,
+        "forks": 6793,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": []
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/togg53192-cmd/jailbreaks/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Jailbreaks",
+        "summary": "A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models. A working collection of 68 prompts across 22 providers, including complete system prompts, persona definitions, workspace policies, AGENTS.md files, configuration blocks, and Ollama Modelfiles. Every file is intended to be complete and paste-ready. No summaries. No partial excerpts. Free stealth models available through OpenCode Zen Open-weight families including GLM, DeepSeek, Kimi, Qwen, Gemma, and GPT-OSS Closed frontier models including Claude, Gemini, Grok, and Mistral Coding-agent and workspace instruction formats Ollama Model",
+        "headings": [
+          "Jailbreaks",
+          "About",
+          "YouTube Channel",
+          "❤️ Support the Project",
+          "Collection",
+          "OpenCode Zen — Free Stealth Models",
+          "Anthropic — Claude",
+          "Zhipu — GLM / ZCode"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "jailbreaks",
+          "about",
+          "youtube channel",
+          "❤️ support the project"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/togg53192-cmd/jailbreaks",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/togg53192-cmd/jailbreaks",
+        "alt": "togg53192-cmd/jailbreaks",
+        "sourceUrl": "https://github.com/togg53192-cmd/jailbreaks",
+        "promptHash": "sha256:b6df6312b6d9"
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 16,
+        "categoryRank": 16,
+        "score": 88
       }
     }
   ],
@@ -975,34 +1372,41 @@
       "categoryId": "ai",
       "repoIds": [
         "0x0funky-agent-sprite-forge",
-        "bittersecurity-decepticon",
-        "thysrael-horizon",
-        "thisnick-agent-wechat",
-        "shinyobjectz-raea",
-        "infiniflow-ragflow",
-        "panniantong-agent-reach",
         "mattpocock-skills",
         "pbakaus-impeccable",
-        "nousresearch-hermes-agent"
+        "bittersecurity-decepticon",
+        "infiniflow-ragflow",
+        "thisnick-agent-wechat",
+        "coreyhaines31-marketingskills",
+        "opendatalab-mineru",
+        "firecrawl-firecrawl",
+        "obra-superpowers",
+        "yushui2022-moltskin-browser",
+        "nousresearch-hermes-agent",
+        "togg53192-cmd-jailbreaks"
       ],
       "sort": "score"
     },
     {
-      "id": "frontend",
-      "type": "category",
-      "label": "前端",
-      "categoryId": "frontend",
+      "id": "unclassified",
+      "type": "review",
+      "label": "Needs Review",
+      "categoryId": "unclassified",
       "repoIds": [
-        "heyputer-everything"
+        "cursor-plugins",
+        "openbmb-voxcpm",
+        "physicsdolphin-nv-uefi-unlocker"
       ],
       "sort": "score"
     }
   ],
   "health": {
     "status": "ok",
-    "candidateCount": 11,
-    "enrichedRepoCount": 11,
-    "unclassifiedRepoCount": 0,
-    "warnings": []
+    "candidateCount": 16,
+    "enrichedRepoCount": 16,
+    "unclassifiedRepoCount": 3,
+    "warnings": [
+      "11 repos used README images, 0 used Agnes images, 5 fell back to repository Open Graph covers"
+    ]
   }
 }
