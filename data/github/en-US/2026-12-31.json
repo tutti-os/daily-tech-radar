@@ -1,0 +1,1001 @@
+{
+  "schemaVersion": "trendreader.daily.v1",
+  "packageId": "github-daily-All-2026-12-31",
+  "locale": "en-US",
+  "generatedAt": "2026-12-31T20:16:35.458Z",
+  "expiresAt": "2027-01-01T20:16:35.458Z",
+  "sourceWindow": {
+    "since": "daily",
+    "language": "All",
+    "spokenLanguageCode": null
+  },
+  "sources": [
+    {
+      "id": "github_trending_html",
+      "role": "candidate",
+      "status": "ok",
+      "itemCount": 11
+    }
+  ],
+  "taxonomy": {
+    "version": "2026-12-31",
+    "generatedAt": "2026-12-31T20:16:35.458Z",
+    "categories": [
+      {
+        "id": "ai",
+        "label": "AI",
+        "labelEn": "AI",
+        "icon": "bot",
+        "order": 20
+      },
+      {
+        "id": "tools",
+        "label": "工具",
+        "labelEn": "Tools",
+        "icon": "wrench",
+        "order": 100
+      },
+      {
+        "id": "frontend",
+        "label": "前端",
+        "labelEn": "Frontend",
+        "icon": "layout",
+        "order": 140
+      },
+      {
+        "id": "backend",
+        "label": "后端",
+        "labelEn": "Backend",
+        "icon": "server",
+        "order": 110
+      },
+      {
+        "id": "unclassified",
+        "label": "Needs Review",
+        "labelEn": "Needs Review",
+        "icon": "circle-help",
+        "order": 999
+      }
+    ]
+  },
+  "repos": [
+    {
+      "id": "0x0funky-agent-sprite-forge",
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "avatarUrl": "https://github.com/0x0funky.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 1,
+        "starsGained": 1251
+      },
+      "metadata": {
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "language": "Python",
+        "topics": [],
+        "stars": 15835,
+        "forks": 1285,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Agent Sprite Forge",
+        "summary": "Languages: ./README.md | ./README.zh-TW.md | ./README.zh-CN.md | ./README.ja.md | ./README.ko.md | ./README.fr.md | ./README.vi.md | ./README.tr.md Agent skills that turn a request into 2D game art in the style you want: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. Eight styles · See it move · Which AI? · Quickstart · What it makes · Prompts · Games · All pages · Changelog The scenes, the heroine, the bosses, the gear and the effects in this film were made with ASF 1:52, with sound. Claude directs, Codex paints, some moves follow a Grok clip.",
+        "headings": [
+          "Agent Sprite Forge",
+          "One fight, eight styles",
+          "The film, piece by piece",
+          "One AI subscription is enough",
+          "Quickstart",
+          "What it makes",
+          "What to say",
+          "How it works"
+        ],
+        "commands": [
+          "pip install \"numpy>=1.26\" \"Pillow>=10.1\" \"scipy>=1.11\"",
+          "pip install \"numpy>=1.26\" \"Pillow>=10.1\" \"scipy>=1.11\"",
+          "pip install -r requirements.txt"
+        ],
+        "keywords": [
+          "agent",
+          "agent sprite forge",
+          "one fight, eight styles",
+          "the film, piece by piece",
+          "one ai subscription is enough"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/bones/giant.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/bones/giant.webp",
+        "alt": "The game: a frame chooses the arm of a stone giant, a sword of light as long as the stage breaks it off, a small smith forges it, and the player is asked whether to take the new blade",
+        "sourceUrl": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/bones/giant.webp",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 1,
+        "categoryRank": 1,
+        "score": 118
+      }
+    },
+    {
+      "id": "mattpocock-skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "url": "https://github.com/mattpocock/skills",
+      "avatarUrl": "https://github.com/mattpocock.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 2,
+        "starsGained": 1482
+      },
+      "metadata": {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "stars": 363475,
+        "forks": 30735,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Shell"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/mattpocock/skills/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Skills For Real Engineers",
+        "summary": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter:",
+        "headings": [
+          "Skills For Real Engineers",
+          "Installation (30-second setup)",
+          "1. Get the skills",
+          "2. Run `/setup-matt-pocock-skills`",
+          "3. Bam - you're ready to go.",
+          "Why These Skills Exist",
+          "#1: The Agent Didn't Do What I Want",
+          "#2: The Agent Is Way Too Verbose"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "agent",
+          "skills for real engineers",
+          "installation (30-second setup)",
+          "1. get the skills",
+          "2. run `/setup-matt-pocock-skills`"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://skills.sh/b/mattpocock/skills",
+        "thumbUrl": "https://skills.sh/b/mattpocock/skills",
+        "alt": "skills.sh",
+        "sourceUrl": "https://skills.sh/b/mattpocock/skills",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 2,
+        "categoryRank": 2,
+        "score": 116
+      }
+    },
+    {
+      "id": "keygraphhq-shannon",
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "avatarUrl": "https://github.com/KeygraphHQ.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 3,
+        "starsGained": 178
+      },
+      "metadata": {
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 55925,
+        "forks": 6604,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Configure credentials with the interactive wizard.",
+        "summary": "Shannon is an autonomous, AI pentester for web applications and APIs. It analyzes your source code, identifies attack paths, and executes real exploits to prove vulnerabilities before they reach production. No exploit, no report. This repository is Shannon: the full open-source agent, run locally from your command line. The interactive launcher will guide you through setup and your first pentest. table-of-contents what-is-shannon why-shannon-exists why-shannon not-a-replacement-for-human-pentesters shannon-in-action quick-start prerequisites run-shannon key-capabilities cicd-integrations github-actions editions architecture documentation safety-scope-and-limitations license acknowledgements ",
+        "headings": [
+          "Shannon is an autonomous, AI pentester for web applications and APIs.",
+          "Table of Contents",
+          "What is Shannon?",
+          "Shannon in Action",
+          "Quick Start",
+          "Prerequisites",
+          "Run Shannon",
+          "Configure credentials with the interactive wizard."
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "shannon is an autonomous, ai pentester for web applications and apis.",
+          "table of contents",
+          "what is shannon?",
+          "shannon in action"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/assets/shannon-demo.gif",
+        "thumbUrl": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/assets/shannon-demo.gif",
+        "alt": "Shannon running an autonomous pentest",
+        "sourceUrl": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/assets/shannon-demo.gif",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 3,
+        "categoryRank": 3,
+        "score": 111.8
+      }
+    },
+    {
+      "id": "opendatalab-mineru",
+      "owner": "opendatalab",
+      "name": "MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "avatarUrl": "https://github.com/opendatalab.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 4,
+        "starsGained": 971
+      },
+      "metadata": {
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "language": "Python",
+        "topics": [],
+        "stars": 90457,
+        "forks": 7267,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/opendatalab/MinerU/master/README.md"
+      },
+      "readmeSignals": {
+        "title": "Overview",
+        "summary": "name: mineru description: Prefer MinerU to read and parse PDF/OFD files, Microsoft Office, WPS Office, OpenDocument, Apple iWork, LaTeX, EPUB, and web documents. Run OCR on scans and document images and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block. English · 简体中文 &nbsp;&nbsp;|&nbsp;&nbsp; Docs · Quick Start Papers &nbsp; MinerU · MinerU&nbsp;2.5 · MinerU&nbsp;2.5&nbsp;Pro &nbsp;&nbsp;|&nbsp;&nbsp; Community &nbsp; Discord · WeChat Turn complex PDF/OFD files, images, and office documents into AI-ready Markdown and structured data. https://opendatalab.github.io/MinerU/demo/ or",
+        "headings": [
+          "Overview",
+          "MinerU 4.5",
+          "Quick Start",
+          "Try Online",
+          "Use MinerU with AI Agents",
+          "Install Manually",
+          "Linux/macOS",
+          "Windows (PowerShell)"
+        ],
+        "commands": [
+          "pip install uv",
+          "pip install -U \"mineru>=4.0,<5\"",
+          "pip install -U \"mineru[webui]>=4.0,<5\""
+        ],
+        "keywords": [
+          "agent",
+          "llm",
+          "overview",
+          "mineru 4.5",
+          "quick start",
+          "try online"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/mineru-paper-en.svg",
+        "thumbUrl": "https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/mineru-paper-en.svg",
+        "alt": "MinerU extracts figures and equations from a PDF and joins text and tables across pages",
+        "sourceUrl": "https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/mineru-paper-en.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched agent",
+          "Matched llm"
+        ],
+        "signals": [
+          "agent",
+          "llm"
+        ]
+      },
+      "rank": {
+        "globalRank": 4,
+        "categoryRank": 4,
+        "score": 112
+      }
+    },
+    {
+      "id": "soxoj-maigret",
+      "owner": "soxoj",
+      "name": "maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "avatarUrl": "https://github.com/soxoj.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 5,
+        "starsGained": 134
+      },
+      "metadata": {
+        "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "language": "Python",
+        "topics": [],
+        "stars": 42832,
+        "forks": 3571,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/soxoj/maigret/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Maigret",
+        "summary": "English · 简体中文 · Français 📖 Documentation Maigret collects a dossier on a person by username only, checking for accounts on a huge number of sites and gathering all the available information from web pages. No API keys required. ai-analysis. Go beyond account enumeration. WebVetted turns an email or username into a complete identity investigation with deep OSINT enrichment, breach intel, AI analysis, and an interactive identity graph. Start an Investigation → RapidProxy provides high-performance residential proxies for Twitter scraping, Selenium automation, and web data extraction. 90M+ IPs • Smart rotation • Anti-block • Non-expiring traffic. Special Offer : Try it free — Plans from $0.65/",
+        "headings": [
+          "Maigret",
+          "Sponsors",
+          "Contents",
+          "In one minute",
+          "Main features",
+          "Trusted by",
+          "Demo",
+          "Video"
+        ],
+        "commands": [
+          "pip install maigret",
+          "pip install 'maigret[pdf]'"
+        ],
+        "keywords": [
+          "ai",
+          "maigret",
+          "sponsors",
+          "contents",
+          "in one minute"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/soxoj/maigret/main/static/report_alexaimephotography_html_screenshot.png",
+        "thumbUrl": "https://raw.githubusercontent.com/soxoj/maigret/main/static/report_alexaimephotography_html_screenshot.png",
+        "alt": "HTML report screenshot",
+        "sourceUrl": "https://raw.githubusercontent.com/soxoj/maigret/main/static/report_alexaimephotography_html_screenshot.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 5,
+        "categoryRank": 5,
+        "score": 103.4
+      }
+    },
+    {
+      "id": "firecrawl-firecrawl",
+      "owner": "firecrawl",
+      "name": "firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "avatarUrl": "https://github.com/firecrawl.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 6,
+        "starsGained": 1192
+      },
+      "metadata": {
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 227238,
+        "forks": 11846,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "**🔥 Firecrawl**",
+        "summary": "Knowledge infrastructure to make your agents smarter. Firecrawl connects your agents to the web, and to alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three.",
+        "headings": [
+          "**🔥 Firecrawl**",
+          "Firecrawl Cloud",
+          "Search",
+          "Scrape",
+          "Firecrawl",
+          "Features",
+          "Interact",
+          "1. Scrape the page"
+        ],
+        "commands": [
+          "pip install firecrawl",
+          "npm install firecrawl",
+          "cargo install firecrawl-local"
+        ],
+        "keywords": [
+          "agent",
+          "**🔥 firecrawl**",
+          "firecrawl cloud",
+          "search",
+          "scrape"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/open-source-cloud.png",
+        "thumbUrl": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/open-source-cloud.png",
+        "alt": "Open Source vs Cloud",
+        "sourceUrl": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/open-source-cloud.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 6,
+        "categoryRank": 6,
+        "score": 108
+      }
+    },
+    {
+      "id": "shinyobjectz-raea",
+      "owner": "shinyobjectz",
+      "name": "raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "avatarUrl": "https://github.com/shinyobjectz.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 7,
+        "starsGained": 430
+      },
+      "metadata": {
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 9383,
+        "forks": 681,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/shinyobjectz/raea/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Install · Website · Guide · Benchmark · Releases Render Anything makes videos, ads, motion graphics and games on your own computer. Your AI agent does the editing, and you say what to change. The engine and its command are called raea. The picture above is a film it drew: 180 frames in 0.8 seconds, from .github/readme/banner.tsx. It's free and needs no account. Claude Code, Codex and other agents that can run a command learn how to use it from the skill that comes with it. Then ask for something: Cut these clips into a 15-second ad with captions. Try three openings, in 9:16 and 1:1.",
+        "headings": [
+          "Get it",
+          "Every version, in one place",
+          "Fast where campaigns are slow",
+          "A film is code",
+          "Real light, when you want it",
+          "Use it with an agent, or in your product",
+          "Coming from 0.2",
+          "Work on it"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "get it",
+          "every version, in one place",
+          "fast where campaigns are slow",
+          "a film is code"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/shinyobjectz/raea/main/.github/readme/app.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/shinyobjectz/raea/main/.github/readme/app.webp",
+        "alt": "24 versions of an ad for a made-up drink in one grid: four openings, two lengths and three shapes, with one playing and a comment beside it",
+        "sourceUrl": "https://raw.githubusercontent.com/shinyobjectz/raea/main/.github/readme/app.webp",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 7,
+        "categoryRank": 7,
+        "score": 106
+      }
+    },
+    {
+      "id": "hatchet-dev-hatchet",
+      "owner": "hatchet-dev",
+      "name": "hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "avatarUrl": "https://github.com/hatchet-dev.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 8,
+        "starsGained": 22
+      },
+      "metadata": {
+        "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "language": "Go",
+        "topics": [],
+        "stars": 8706,
+        "forks": 594,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Go"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/hatchet-dev/hatchet/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "An orchestration engine for background tasks, AI agents, and durable workflows Hatchet Cloud · Documentation · Website · Issues Hatchet is a platform for orchestrating background tasks, AI agents, and durable workflows at scale. It supports applications written in Python, TypeScript, Go and Ruby, and can be used as a service through https://cloud.hatchet.run?utmsource=github&utmmedium=readme or https://docs.hatchet.run/self-hosting. Hatchet provides a full platform for queuing, automatic retries, durability, real-time monitoring, alerting, and logging. The fastest way to get started with Hatchet is signing up for https://cloud.hatchet.run?utmsource=github&utmmedium=readme to try it out! We r",
+        "headings": [
+          "An orchestration engine for background tasks, AI agents, and durable workflows",
+          "What is Hatchet?",
+          "Get started quickly",
+          "When should I use Hatchet?",
+          "Hatchet Features",
+          "Documentation",
+          "Community & Support",
+          "Hatchet vs..."
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "agent",
+          "an orchestration engine for background tasks, ai agents, and durable workflows",
+          "what is hatchet?",
+          "get started quickly",
+          "when should i use hatchet?"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/hatchet-dev/hatchet",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/hatchet-dev/hatchet",
+        "alt": "hatchet-dev/hatchet",
+        "sourceUrl": "https://github.com/hatchet-dev/hatchet",
+        "promptHash": "sha256:3daaa1ae4276"
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 8,
+        "categoryRank": 8,
+        "score": 86.2
+      }
+    },
+    {
+      "id": "bytedance-deer-flow",
+      "owner": "bytedance",
+      "name": "deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "avatarUrl": "https://github.com/bytedance.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 9,
+        "starsGained": 403
+      },
+      "metadata": {
+        "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+        "language": "Python",
+        "topics": [],
+        "stars": 88195,
+        "forks": 12639,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/bytedance/deer-flow/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Docker",
+        "summary": "English | READMEzh.md | READMEja.md | READMEfr.md | READMEru.md | READMEpt.md | READMEko.md On February 28th, 2026, DeerFlow claimed the 🏆 1 spot on GitHub Trending following the launch of version 2. Thanks a million to our incredible community — you made this happen! 💪🔥 DeerFlow Deep Exploration and Efficient Research Flow is an open-source super agent harness that orchestrates sub-agents, memory, and sandboxes to do almost anything — powered by extensible skills. Learn more and see real demos on our https://deerflow.tech. The landing-page case studies open as allowlisted, read-only showcases without requiring a sign-in.",
+        "headings": [
+          "Official Website",
+          "Sister Projects",
+          "BytePlus Agent Plan",
+          "InfoQuest",
+          "One-Line Agent Setup",
+          "Quick Start",
+          "Docker",
+          "Local development"
+        ],
+        "commands": [],
+        "keywords": [
+          "agent",
+          "official website",
+          "sister projects",
+          "byteplus agent plan",
+          "infoquest"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://github.com/user-attachments/assets/077edef4-d560-41af-bb0d-d0a5f14fcc20",
+        "thumbUrl": "https://github.com/user-attachments/assets/077edef4-d560-41af-bb0d-d0a5f14fcc20",
+        "alt": "image",
+        "sourceUrl": "https://github.com/user-attachments/assets/077edef4-d560-41af-bb0d-d0a5f14fcc20",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 9,
+        "categoryRank": 9,
+        "score": 102
+      }
+    },
+    {
+      "id": "physicsdolphin-nv-uefi-unlocker",
+      "owner": "physicsdolphin",
+      "name": "nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "avatarUrl": "https://github.com/physicsdolphin.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 10,
+        "starsGained": 1777
+      },
+      "metadata": {
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "language": "Rust",
+        "topics": [],
+        "stars": 7587,
+        "forks": 542,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Rust"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/physicsdolphin/nv-uefi-unlocker/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "nv-uefi-unlocker 之 老黄刀法回退器  · [常见问题 FAQ](docs/faq.md)",
+        "summary": "nv-uefi-unlocker 之 老黄刀法回退器 · docs/faq.md UPDATE:2026/12/31 UTC+8 GTX 1650（TU106 版 1f0a）解锁成满血 TU106：14→36 SM（CUDA 核心 +157%）、7→18 TPC、3/3 GPC；Tensor / RT 阵列随 SM 全部恢复，Tensor 路径从死到活（HMMA 0.79→45.41/61.43 TFLOPS；Cyberpunk DLSS/RT ×1.39–3.54）——GTX 变 RTX！（https://github.com/physicsdolphin/nv-uefi-unlocker/issues/449） UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧） UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！ UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了 GTX 16 + RTX 20 + RTX 30 + RTX 40 系列通用的 UEFI 预驱动 NVIDIA GPU 解锁工具 解开 NVIDIA 显卡的 Tensor 计算性能限制。从 U 盘启动，解锁后自动进入 Windows 或 Linux 或任意操作系统，无需刷写 VBIOS；断电后恢复原状。",
+        "headings": [
+          "nv-uefi-unlocker 之 老黄刀法回退器  · [常见问题 FAQ](docs/faq.md)",
+          "UPDATE:2026/12/31 UTC+8 GTX 1650（TU106 版 `1f0a`）解锁成满血 TU106：14→36 SM（CUDA 核心 +157%）、7→18 TPC、3/3 GPC；Tensor / RT 阵列随 SM 全部恢复，Tensor 路径从死到活（HMMA 0.79→45.41/61.43 TFLOPS；Cyberpunk DLSS/RT ×1.39–3.54）——GTX 变 RTX！（[#449](https://github.com/physicsdolphin/nv-uefi-unlocker/issues/449)）",
+          "UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧）",
+          "UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！",
+          "UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了",
+          "**[“震惊！老黄刀法还能被回退？？？”](https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html)**",
+          "GTX 16 + RTX 20 + RTX 30 + RTX 40 系列通用的 UEFI 预驱动 NVIDIA GPU 解锁工具 ##",
+          "兼容性速览"
+        ],
+        "commands": [],
+        "keywords": [
+          "nv-uefi-unlocker 之 老黄刀法回退器  · [常见问题 faq](docs/faq.md)",
+          "update:2026/12/31 utc+8 gtx 1650（tu106 版 `1f0a`）解锁成满血 tu106：14→36 sm（cuda 核心 +157%）、7→18 tpc、3/3 gpc；tensor / rt 阵列随 sm 全部恢复，tensor 路径从死到活（hmma 0.79→45.41/61.43 tflops；cyberpunk dlss/rt ×1.39–3.54）——gtx 变 rtx！（[#449](https://github.com/physicsdolphin/nv-uefi-unlocker/issues/449)）",
+          "update:2026/12/29 utc+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧）",
+          "update:2026/11/12 utc+8 不是哥们，怎么给老黄职位也回退了？？！！"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/physicsdolphin/nv-uefi-unlocker/main/docs/tools/unlock-capability.png",
+        "thumbUrl": "https://raw.githubusercontent.com/physicsdolphin/nv-uefi-unlocker/main/docs/tools/unlock-capability.png",
+        "alt": "开核能力表",
+        "sourceUrl": "https://raw.githubusercontent.com/physicsdolphin/nv-uefi-unlocker/main/docs/tools/unlock-capability.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 10,
+        "categoryRank": 10,
+        "score": 100
+      }
+    },
+    {
+      "id": "openbmb-minicpm-o",
+      "owner": "OpenBMB",
+      "name": "MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "avatarUrl": "https://github.com/OpenBMB.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 11,
+        "starsGained": 208
+      },
+      "metadata": {
+        "description": "See, listen, and speak while thinking and acting.",
+        "language": "Python",
+        "topics": [],
+        "stars": 27986,
+        "forks": 2201,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "MiniCPM-o 5.5 &ensp; &ensp; &emsp; MiniCPM-V 4.7 &ensp; &ensp; Blog &ensp;·&ensp; Try It Live &ensp;·&ensp; API &ensp;·&ensp; SKILL &ensp;·&ensp; Desktop APP &ensp;|&ensp; 中文 News 2026-12-29 🔥🔥🔥 We open source MiniCPM-o 5.5. The blog, model weights, and deployment guides are now available! quick-start. 2026-12-23 📢📢📢 We release MiniCPM-o 5.5 API, the world's first native full-duplex omni-modal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the https://platform.modelbest.ai/playground/duplex or follow the https://platform.modelbest.ai/console/docs/api/o55 to integrate it into your application.",
+        "headings": [
+          "News",
+          "MiniCPM-o 5.5",
+          "Highlights",
+          "Quick start",
+          "Examples",
+          "Evaluation",
+          "MiniCPM-V 4.7",
+          "Significantly Advancing the Performance–Efficiency Pareto Frontier"
+        ],
+        "commands": [],
+        "keywords": [
+          "news",
+          "minicpm-o 5.5",
+          "highlights",
+          "quick start"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/assets/minicpmo5dot5/duplex_table.png",
+        "thumbUrl": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/assets/minicpmo5dot5/duplex_table.png",
+        "alt": "MiniCPM-o 5.5 · Full-duplex audiovisual, speech and agent benchmark results",
+        "sourceUrl": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/assets/minicpmo5dot5/duplex_table.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 11,
+        "categoryRank": 11,
+        "score": 98
+      }
+    }
+  ],
+  "views": [
+    {
+      "id": "ai",
+      "type": "category",
+      "label": "AI",
+      "categoryId": "ai",
+      "repoIds": [
+        "0x0funky-agent-sprite-forge",
+        "mattpocock-skills",
+        "opendatalab-mineru",
+        "keygraphhq-shannon",
+        "firecrawl-firecrawl",
+        "shinyobjectz-raea",
+        "soxoj-maigret",
+        "bytedance-deer-flow",
+        "hatchet-dev-hatchet"
+      ],
+      "sort": "score"
+    },
+    {
+      "id": "unclassified",
+      "type": "review",
+      "label": "Needs Review",
+      "categoryId": "unclassified",
+      "repoIds": [
+        "physicsdolphin-nv-uefi-unlocker",
+        "openbmb-minicpm-o"
+      ],
+      "sort": "score"
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "candidateCount": 11,
+    "enrichedRepoCount": 11,
+    "unclassifiedRepoCount": 2,
+    "warnings": [
+      "10 repos used README images, 0 used Agnes images, 1 fell back to repository Open Graph covers"
+    ]
+  }
+}
