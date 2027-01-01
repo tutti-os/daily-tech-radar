@@ -1,0 +1,1344 @@
+{
+  "schemaVersion": "trendreader.daily.v1",
+  "packageId": "github-daily-All-2027-01-01",
+  "locale": "zh-CN",
+  "generatedAt": "2027-01-01T20:16:39.025Z",
+  "expiresAt": "2027-01-02T20:16:39.025Z",
+  "sourceWindow": {
+    "since": "daily",
+    "language": "All",
+    "spokenLanguageCode": null
+  },
+  "sources": [
+    {
+      "id": "github_trending_html",
+      "role": "candidate",
+      "status": "ok",
+      "itemCount": 15
+    }
+  ],
+  "taxonomy": {
+    "version": "2027-01-01",
+    "generatedAt": "2027-01-01T20:16:39.025Z",
+    "categories": [
+      {
+        "id": "ai",
+        "label": "AI",
+        "labelEn": "AI",
+        "icon": "bot",
+        "order": 20
+      },
+      {
+        "id": "tools",
+        "label": "工具",
+        "labelEn": "Tools",
+        "icon": "wrench",
+        "order": 100
+      },
+      {
+        "id": "frontend",
+        "label": "前端",
+        "labelEn": "Frontend",
+        "icon": "layout",
+        "order": 140
+      },
+      {
+        "id": "backend",
+        "label": "后端",
+        "labelEn": "Backend",
+        "icon": "server",
+        "order": 110
+      },
+      {
+        "id": "unclassified",
+        "label": "Needs Review",
+        "labelEn": "Needs Review",
+        "icon": "circle-help",
+        "order": 999
+      }
+    ]
+  },
+  "repos": [
+    {
+      "id": "physicsdolphin-nv-uefi-unlocker",
+      "owner": "physicsdolphin",
+      "name": "nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "avatarUrl": "https://github.com/physicsdolphin.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 1,
+        "starsGained": 1568
+      },
+      "metadata": {
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "language": "Rust",
+        "topics": [],
+        "stars": 9260,
+        "forks": 629,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Rust"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/physicsdolphin/nv-uefi-unlocker/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "nv-uefi-unlocker 之 老黄刀法回退器  · [常见问题 FAQ](docs/faq.md) · [文档导航](docs/README.md) · [Wiki](https://github.com/physicsdolphin/nv-uefi-unlocker/wiki)",
+        "summary": "nv-uefi-unlocker 之 老黄刀法回退器 · docs/faq.md · docs/README.md · https://github.com/physicsdolphin/nv-uefi-unlocker/wiki UPDATE:2026/12/31 UTC+8 GTX 1650（TU106 版 1f0a）解锁成满血 TU106：14→36 SM（CUDA 核心 +157%）、7→18 TPC、3/3 GPC；Tensor / RT 阵列随 SM 全部恢复，Tensor 路径从死到活（HMMA 0.79→45.41/61.43 TFLOPS；Cyberpunk DLSS/RT ×1.39–3.54）——GTX 变 RTX！（https://github.com/physicsdolphin/nv-uefi-unlocker/issues/449） UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧） UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！ UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了 README.md | README.en.md | README.tr.md | README.ru.md",
+        "headings": [
+          "nv-uefi-unlocker 之 老黄刀法回退器  · [常见问题 FAQ](docs/faq.md) · [文档导航](docs/README.md) · [Wiki](https://github.com/physicsdolphin/nv-uefi-unlocker/wiki)",
+          "UPDATE:2026/12/31 UTC+8 GTX 1650（TU106 版 `1f0a`）解锁成满血 TU106：14→36 SM（CUDA 核心 +157%）、7→18 TPC、3/3 GPC；Tensor / RT 阵列随 SM 全部恢复，Tensor 路径从死到活（HMMA 0.79→45.41/61.43 TFLOPS；Cyberpunk DLSS/RT ×1.39–3.54）——GTX 变 RTX！（[#449](https://github.com/physicsdolphin/nv-uefi-unlocker/issues/449)）",
+          "UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧）",
+          "UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！",
+          "UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了",
+          "**[“震惊！老黄刀法还能被回退？？？”](https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html)**",
+          "让 Agent 帮忙部署",
+          "GTX 16 + RTX 20 + RTX 30 + RTX 40 系列通用的 UEFI 预驱动 NVIDIA GPU 解锁工具 ##"
+        ],
+        "commands": [],
+        "keywords": [
+          "nv-uefi-unlocker 之 老黄刀法回退器  · [常见问题 faq](docs/faq.md) · [文档导航](docs/readme.md) · [wiki](https://github.com/physicsdolphin/nv-uefi-unlocker/wiki)",
+          "update:2026/12/31 utc+8 gtx 1650（tu106 版 `1f0a`）解锁成满血 tu106：14→36 sm（cuda 核心 +157%）、7→18 tpc、3/3 gpc；tensor / rt 阵列随 sm 全部恢复，tensor 路径从死到活（hmma 0.79→45.41/61.43 tflops；cyberpunk dlss/rt ×1.39–3.54）——gtx 变 rtx！（[#449](https://github.com/physicsdolphin/nv-uefi-unlocker/issues/449)）",
+          "update:2026/12/29 utc+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧）",
+          "update:2026/11/12 utc+8 不是哥们，怎么给老黄职位也回退了？？！！"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/physicsdolphin/nv-uefi-unlocker/main/docs/tools/unlock-capability.png",
+        "thumbUrl": "https://raw.githubusercontent.com/physicsdolphin/nv-uefi-unlocker/main/docs/tools/unlock-capability.png",
+        "alt": "开核能力表",
+        "sourceUrl": "https://raw.githubusercontent.com/physicsdolphin/nv-uefi-unlocker/main/docs/tools/unlock-capability.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 1,
+        "categoryRank": 1,
+        "score": 118
+      }
+    },
+    {
+      "id": "mattpocock-skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "url": "https://github.com/mattpocock/skills",
+      "avatarUrl": "https://github.com/mattpocock.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 2,
+        "starsGained": 1052
+      },
+      "metadata": {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "stars": 364564,
+        "forks": 30830,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Shell"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/mattpocock/skills/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Skills For Real Engineers",
+        "summary": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter:",
+        "headings": [
+          "Skills For Real Engineers",
+          "Installation (30-second setup)",
+          "1. Get the skills",
+          "2. Run `/setup-matt-pocock-skills`",
+          "3. Bam - you're ready to go.",
+          "Why These Skills Exist",
+          "#1: The Agent Didn't Do What I Want",
+          "#2: The Agent Is Way Too Verbose"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "agent",
+          "skills for real engineers",
+          "installation (30-second setup)",
+          "1. get the skills",
+          "2. run `/setup-matt-pocock-skills`"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://skills.sh/b/mattpocock/skills",
+        "thumbUrl": "https://skills.sh/b/mattpocock/skills",
+        "alt": "skills.sh",
+        "sourceUrl": "https://skills.sh/b/mattpocock/skills",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 2,
+        "categoryRank": 2,
+        "score": 116
+      }
+    },
+    {
+      "id": "firecrawl-firecrawl",
+      "owner": "firecrawl",
+      "name": "firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "avatarUrl": "https://github.com/firecrawl.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 3,
+        "starsGained": 912
+      },
+      "metadata": {
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 228179,
+        "forks": 11914,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "**🔥 Firecrawl**",
+        "summary": "Knowledge infrastructure to make your agents smarter. Firecrawl connects your agents to the web, and to alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three.",
+        "headings": [
+          "**🔥 Firecrawl**",
+          "Firecrawl Cloud",
+          "Search",
+          "Scrape",
+          "Firecrawl",
+          "Features",
+          "Interact",
+          "1. Scrape the page"
+        ],
+        "commands": [
+          "pip install firecrawl",
+          "npm install firecrawl",
+          "cargo install firecrawl-local"
+        ],
+        "keywords": [
+          "agent",
+          "**🔥 firecrawl**",
+          "firecrawl cloud",
+          "search",
+          "scrape"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/open-source-cloud.png",
+        "thumbUrl": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/open-source-cloud.png",
+        "alt": "Open Source vs Cloud",
+        "sourceUrl": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/open-source-cloud.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched agent"
+        ],
+        "signals": [
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 3,
+        "categoryRank": 3,
+        "score": 114
+      }
+    },
+    {
+      "id": "t8y2-motty",
+      "owner": "t8y2",
+      "name": "motty",
+      "url": "https://github.com/t8y2/motty",
+      "avatarUrl": "https://github.com/t8y2.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 4,
+        "starsGained": 160
+      },
+      "metadata": {
+        "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "language": "Go",
+        "topics": [],
+        "stars": 6836,
+        "forks": 622,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Go"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/t8y2/motty/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "A real session: the file panel, a shell following a deploy log, and the assistant reading the same terminal. Motty is a desktop SSH client. The terminal, the SFTP panel, port forwards, remote desktops and an AI assistant share one window, so a session does not need a second app for files or a browser tab for a screen. A browser build also runs from a Docker image, for a NAS, a headless server or any machine where you would rather not install a desktop app. The full documentation lives at ; this file covers the project, the packages and how to build it. Infistar puts Claude, GPT, Gemini, Grok, DeepSeek and 200+ other models behind one key: official channels and 100% official models, down to 0",
+        "headings": [
+          "Sponsors",
+          "Screenshots",
+          "Why Motty?",
+          "Install",
+          "Docker",
+          "Package managers",
+          "Quick start",
+          "Features"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "mcp",
+          "sponsors",
+          "screenshots",
+          "why motty?",
+          "install"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://api.hellogithub.com/v1/widgets/recommend.svg?rid=fbc1633f6fa949a5bd4e360f16e2bb68&amp;claim_uid=p0UjnC1TLtyvWSx&amp;theme=neutral",
+        "thumbUrl": "https://api.hellogithub.com/v1/widgets/recommend.svg?rid=fbc1633f6fa949a5bd4e360f16e2bb68&amp;claim_uid=p0UjnC1TLtyvWSx&amp;theme=neutral",
+        "alt": "Featured｜HelloGitHub",
+        "sourceUrl": "https://api.hellogithub.com/v1/widgets/recommend.svg?rid=fbc1633f6fa949a5bd4e360f16e2bb68&amp;claim_uid=p0UjnC1TLtyvWSx&amp;theme=neutral",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched mcp"
+        ],
+        "signals": [
+          "ai",
+          "mcp"
+        ]
+      },
+      "rank": {
+        "globalRank": 4,
+        "categoryRank": 4,
+        "score": 108
+      }
+    },
+    {
+      "id": "alexsjones-llmfit",
+      "owner": "AlexsJones",
+      "name": "llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "avatarUrl": "https://github.com/AlexsJones.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 5,
+        "starsGained": 37
+      },
+      "metadata": {
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "language": "Rust",
+        "topics": [],
+        "stars": 42403,
+        "forks": 2809,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Rust"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "llmfit",
+        "summary": "Find out which open-source Large Language Models LLMs your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPUs, VRAM, and accelerator configuration to recommend models across popular quantizations. 🖧 New: cluster mode — plan what your GPU cluster serves, before you launch it. Point llmfit at a Kubernetes cluster llmfit cluster init --kubernetes, a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, lays one model out as replicas, or packs several different models onto the same nodes, and shows which GPUs each one takes with an estimate of concurrent sessions. Press K in the TUI, or run",
+        "headings": [
+          "llmfit",
+          "Features",
+          "Sister projects",
+          "Documentation",
+          "Install",
+          "Windows",
+          "macOS / Linux",
+          "uv / pip"
+        ],
+        "commands": [],
+        "keywords": [
+          "llm",
+          "model",
+          "llmfit",
+          "features",
+          "sister projects",
+          "documentation"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/assets/demo.gif",
+        "thumbUrl": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/assets/demo.gif",
+        "alt": "llmfit demo: searching for a model, simulating different hardware, and planning a deployment",
+        "sourceUrl": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/assets/demo.gif",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched llm",
+          "Matched model"
+        ],
+        "signals": [
+          "llm",
+          "model"
+        ]
+      },
+      "rank": {
+        "globalRank": 5,
+        "categoryRank": 5,
+        "score": 93.7
+      }
+    },
+    {
+      "id": "openbmb-minicpm-o",
+      "owner": "OpenBMB",
+      "name": "MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "avatarUrl": "https://github.com/OpenBMB.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 6,
+        "starsGained": 365
+      },
+      "metadata": {
+        "description": "See, listen, and speak while thinking and acting.",
+        "language": "Python",
+        "topics": [],
+        "stars": 28309,
+        "forks": 2226,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "MiniCPM-o 5.5 &ensp; &ensp; &emsp; MiniCPM-V 4.7 &ensp; &ensp; Blog &ensp;·&ensp; Try It Live &ensp;·&ensp; API &ensp;·&ensp; SKILL &ensp;·&ensp; Desktop APP &ensp;|&ensp; 中文 News 2026-12-29 🔥🔥🔥 We open source MiniCPM-o 5.5. The blog, model weights, and deployment guides are now available! quick-start. 2026-12-23 📢📢📢 We release MiniCPM-o 5.5 API, the world's first native full-duplex omni-modal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the https://platform.modelbest.ai/playground/duplex or follow the https://platform.modelbest.ai/console/docs/api/o55 to integrate it into your application.",
+        "headings": [
+          "News",
+          "MiniCPM-o 5.5",
+          "Highlights",
+          "Quick start",
+          "Examples",
+          "Evaluation",
+          "MiniCPM-V 4.7",
+          "Significantly Advancing the Performance–Efficiency Pareto Frontier"
+        ],
+        "commands": [],
+        "keywords": [
+          "news",
+          "minicpm-o 5.5",
+          "highlights",
+          "quick start"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/assets/minicpmo5dot5/duplex_table.png",
+        "thumbUrl": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/assets/minicpmo5dot5/duplex_table.png",
+        "alt": "MiniCPM-o 5.5 · Full-duplex audiovisual, speech and agent benchmark results",
+        "sourceUrl": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/assets/minicpmo5dot5/duplex_table.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 6,
+        "categoryRank": 6,
+        "score": 108
+      }
+    },
+    {
+      "id": "keygraphhq-shannon",
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "avatarUrl": "https://github.com/KeygraphHQ.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 7,
+        "starsGained": 450
+      },
+      "metadata": {
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 56370,
+        "forks": 6647,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "TypeScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Configure credentials with the interactive wizard.",
+        "summary": "Shannon is an autonomous, AI pentester for web applications and APIs. It analyzes your source code, identifies attack paths, and executes real exploits to prove vulnerabilities before they reach production. No exploit, no report. This repository is Shannon: the full open-source agent, run locally from your command line. The interactive launcher will guide you through setup and your first pentest. table-of-contents what-is-shannon why-shannon-exists why-shannon not-a-replacement-for-human-pentesters shannon-in-action quick-start prerequisites run-shannon key-capabilities cicd-integrations github-actions editions architecture documentation safety-scope-and-limitations license acknowledgements ",
+        "headings": [
+          "Shannon is an autonomous, AI pentester for web applications and APIs.",
+          "Table of Contents",
+          "What is Shannon?",
+          "Shannon in Action",
+          "Quick Start",
+          "Prerequisites",
+          "Run Shannon",
+          "Configure credentials with the interactive wizard."
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "shannon is an autonomous, ai pentester for web applications and apis.",
+          "table of contents",
+          "what is shannon?",
+          "shannon in action"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/assets/shannon-demo.gif",
+        "thumbUrl": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/assets/shannon-demo.gif",
+        "alt": "Shannon running an autonomous pentest",
+        "sourceUrl": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/assets/shannon-demo.gif",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 7,
+        "categoryRank": 7,
+        "score": 106
+      }
+    },
+    {
+      "id": "soxoj-maigret",
+      "owner": "soxoj",
+      "name": "maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "avatarUrl": "https://github.com/soxoj.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 8,
+        "starsGained": 683
+      },
+      "metadata": {
+        "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "language": "Python",
+        "topics": [],
+        "stars": 43603,
+        "forks": 3623,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/soxoj/maigret/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Maigret",
+        "summary": "English · 简体中文 · Français 📖 Documentation Maigret collects a dossier on a person by username only, checking for accounts on a huge number of sites and gathering all the available information from web pages. No API keys required. ai-analysis. Go beyond account enumeration. WebVetted turns an email or username into a complete identity investigation with deep OSINT enrichment, breach intel, AI analysis, and an interactive identity graph. Start an Investigation → RapidProxy provides high-performance residential proxies for Twitter scraping, Selenium automation, and web data extraction. 90M+ IPs • Smart rotation • Anti-block • Non-expiring traffic. Special Offer : Try it free — Plans from $0.65/",
+        "headings": [
+          "Maigret",
+          "Sponsors",
+          "Contents",
+          "In one minute",
+          "Main features",
+          "Trusted by",
+          "Demo",
+          "Video"
+        ],
+        "commands": [
+          "pip install maigret",
+          "pip install 'maigret[pdf]'"
+        ],
+        "keywords": [
+          "ai",
+          "maigret",
+          "sponsors",
+          "contents",
+          "in one minute"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/soxoj/maigret/main/static/report_alexaimephotography_html_screenshot.png",
+        "thumbUrl": "https://raw.githubusercontent.com/soxoj/maigret/main/static/report_alexaimephotography_html_screenshot.png",
+        "alt": "HTML report screenshot",
+        "sourceUrl": "https://raw.githubusercontent.com/soxoj/maigret/main/static/report_alexaimephotography_html_screenshot.png",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.7,
+        "method": "rules",
+        "reasons": [
+          "Matched ai"
+        ],
+        "signals": [
+          "ai"
+        ]
+      },
+      "rank": {
+        "globalRank": 8,
+        "categoryRank": 8,
+        "score": 104
+      }
+    },
+    {
+      "id": "google-osv-scanner",
+      "owner": "google",
+      "name": "osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "avatarUrl": "https://github.com/google.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 9,
+        "starsGained": 160
+      },
+      "metadata": {
+        "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+        "language": "Go",
+        "topics": [],
+        "stars": 12557,
+        "forks": 973,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Go"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/google/osv-scanner/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Use OSV-Scanner to find existing vulnerabilities affecting your project's dependencies. OSV-Scanner provides an officially supported frontend to the https://osv.dev/ and CLI interface to https://github.com/google/osv-scalibr that connects a project’s list of dependencies with the vulnerabilities that affect them. OSV-Scanner supports a wide range of project types, package managers and features, including but not limited to: Languages: C/C++, Dart, Elixir, Go, Java, Javascript, PHP, Python, R, Ruby, Rust. Package Managers: npm, pip, yarn, maven, go modules, cargo, gem, composer, nuget and others. Operating Systems: Detects vulnerabilities in OS packages on Linux systems. Containers: Scans con",
+        "headings": [
+          "Basic installation",
+          "Key Features",
+          "[Scanning a source directory](https://google.github.io/osv-scanner/usage)",
+          "[Container Scanning](https://google.github.io/osv-scanner/usage/scan-image)",
+          "[License Scanning](https://google.github.io/osv-scanner/usage/license-scanning/)",
+          "[Offline Scanning](https://google.github.io/osv-scanner/usage/offline-mode/)",
+          "[Guided Remediation](https://google.github.io/osv-scanner/experimental/guided-remediation/) (Experimental)",
+          "Data Sources and Privacy"
+        ],
+        "commands": [],
+        "keywords": [
+          "basic installation",
+          "key features",
+          "[scanning a source directory](https://google.github.io/osv-scanner/usage)",
+          "[container scanning](https://google.github.io/osv-scanner/usage/scan-image)"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://github.com/user-attachments/assets/8bb95366-27ec-45d1-86ed-e42890f2fb46",
+        "thumbUrl": "https://github.com/user-attachments/assets/8bb95366-27ec-45d1-86ed-e42890f2fb46",
+        "alt": "screencast of html output of container scanning",
+        "sourceUrl": "https://github.com/user-attachments/assets/8bb95366-27ec-45d1-86ed-e42890f2fb46",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 9,
+        "categoryRank": 9,
+        "score": 98
+      }
+    },
+    {
+      "id": "ladybirdbrowser-ladybird",
+      "owner": "LadybirdBrowser",
+      "name": "ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "avatarUrl": "https://github.com/LadybirdBrowser.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 10,
+        "starsGained": 168
+      },
+      "metadata": {
+        "description": "Truly independent web browser",
+        "language": "Rust",
+        "topics": [],
+        "stars": 73550,
+        "forks": 3562,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Rust"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/LadybirdBrowser/ladybird/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Ladybird",
+        "summary": "We aim to build a complete, usable browser for the modern web. Ladybird uses a Documentation/ProcessArchitecture.md with a main UI process, WebContent renderer processes, and helper processes for tasks such as networking, image decoding, compositing and media. Documents from different sites run in separate renderer processes, each sandboxed from the rest of the system. Image decoding and network connections are done out of process, separately for each site, to be more robust against malicious content. At the moment, many core library support components are inherited from SerenityOS:",
+        "headings": [
+          "Ladybird",
+          "Features",
+          "How do I run this?",
+          "How do I read the documentation?",
+          "Get in touch and participate!",
+          "License"
+        ],
+        "commands": [],
+        "keywords": [
+          "ladybird",
+          "features",
+          "how do i run this?",
+          "how do i read the documentation?"
+        ],
+        "score": 90
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/LadybirdBrowser/ladybird",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/LadybirdBrowser/ladybird",
+        "alt": "LadybirdBrowser/ladybird",
+        "sourceUrl": "https://github.com/LadybirdBrowser/ladybird",
+        "promptHash": "sha256:4b809039c81e"
+      },
+      "classification": {
+        "primaryCategoryId": "unclassified",
+        "secondaryCategoryIds": [],
+        "confidence": 0.4,
+        "method": "rules",
+        "reasons": [
+          "No taxonomy rule matched with enough confidence"
+        ],
+        "signals": []
+      },
+      "rank": {
+        "globalRank": 10,
+        "categoryRank": 10,
+        "score": 96.8
+      }
+    },
+    {
+      "id": "unslothai-unsloth",
+      "owner": "unslothai",
+      "name": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "avatarUrl": "https://github.com/unslothai.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 11,
+        "starsGained": 244
+      },
+      "metadata": {
+        "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "topics": [],
+        "stars": 86519,
+        "forks": 8121,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/unslothai/unsloth/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "for a public Cloudflare HTTPS link: use  -e UNSLOTH_STUDIO_SECURE=1  instead of -p 8000:8000, and  -p 127.0.0.1:8888:8888  instead of -p 8888:8888",
+        "summary": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows x64 and ARM64 Download macOS Download Linux / Ubuntu deb Download Linux / Ubuntu ARM64 deb Download Linux AppImage Download Download from https://unsloth.ai/download or https://github.com/unslothai/unsloth/releases. The https://hub.docker.com/r/unsloth/unsloth unsloth/unsloth is available on Docker. https://unsloth.ai/docs/get-started/install/docker",
+        "headings": [
+          "⚡ Get started",
+          "⭐ Features",
+          "Run & Build with AI",
+          "Train & Deploy",
+          "🚀 Unsloth Start",
+          "📥 Install",
+          "Unsloth Desktop (recommended)",
+          "Unsloth Studio (web UI)"
+        ],
+        "commands": [
+          "pip install unsloth --torch-backend=auto",
+          "pip install -U unsloth",
+          "pip install torchao",
+          "pip install torchao",
+          "pip install unsloth --torch-backend=auto",
+          "pip install -U unsloth"
+        ],
+        "keywords": [
+          "ai",
+          "llm",
+          "model",
+          "⚡ get started",
+          "⭐ features",
+          "run & build with ai",
+          "train & deploy"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://unsloth.ai/cgi/asset/unsloth_promo_rounded_DLzDCbBtPDWoZ1K2U7WZx.webp",
+        "thumbUrl": "https://unsloth.ai/cgi/asset/unsloth_promo_rounded_DLzDCbBtPDWoZ1K2U7WZx.webp",
+        "alt": "unsloth desktop",
+        "sourceUrl": "https://unsloth.ai/cgi/asset/unsloth_promo_rounded_DLzDCbBtPDWoZ1K2U7WZx.webp",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.9,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched llm",
+          "Matched model"
+        ],
+        "signals": [
+          "ai",
+          "llm",
+          "model"
+        ]
+      },
+      "rank": {
+        "globalRank": 11,
+        "categoryRank": 11,
+        "score": 98
+      }
+    },
+    {
+      "id": "huggingface-speech-to-speech",
+      "owner": "huggingface",
+      "name": "speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "avatarUrl": "https://github.com/huggingface.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 12,
+        "starsGained": 225
+      },
+      "metadata": {
+        "description": "Build voice agents with open-source models",
+        "language": "Python",
+        "topics": [],
+        "stars": 14658,
+        "forks": 1803,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/huggingface/speech-to-speech/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "Speech To Speech: Build voice agents with open-source models",
+        "summary": "Speech To Speech: Build voice agents with open-source models A low-latency voice agent built from open models that runs entirely on your computer. One command starts a conversation: no API key, no cloud service. The default pipeline is Silero VAD → Parakeet TDT → Qwen3.5-4B → Qwen3-TTS, and every stage is swappable. The server speaks the OpenAI Realtime protocol over WebSocket and WebRTC, so apps built for OpenAI's Realtime API can point at your own machine instead. This pipeline runs in production as the conversation backend for thousands of https://huggingface.co/blog/reachy-mini robots.",
+        "headings": [
+          "Speech To Speech: Build voice agents with open-source models",
+          "Quickstart",
+          "Connect your own app",
+          "Index",
+          "How it works",
+          "Installation",
+          "CUDA Note for Qwen3-TTS",
+          "CUDA 13.x"
+        ],
+        "commands": [
+          "pip install speech-to-speech",
+          "pip install speech-to-speech",
+          "pip install \"qwentts-cpp-python==0.3.1+cu130\" \\",
+          "pip install \"qwentts-cpp-python==0.3.1+cu124\" \\",
+          "pip install \"qwentts-cpp-python==0.3.1+cpu\" \\",
+          "pip install speech-to-speech"
+        ],
+        "keywords": [
+          "agent",
+          "model",
+          "speech to speech: build voice agents with open-source models",
+          "quickstart",
+          "connect your own app",
+          "index"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/huggingface/speech-to-speech/main/docs/assets/endpoint-swap-light.gif",
+        "thumbUrl": "https://raw.githubusercontent.com/huggingface/speech-to-speech/main/docs/assets/endpoint-swap-light.gif",
+        "alt": "Switching an OpenAI Realtime client endpoint from hosted OpenAI to a self-hosted speech-to-speech server",
+        "sourceUrl": "https://raw.githubusercontent.com/huggingface/speech-to-speech/main/docs/assets/endpoint-swap-light.gif",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched agent",
+          "Matched model"
+        ],
+        "signals": [
+          "agent",
+          "model"
+        ]
+      },
+      "rank": {
+        "globalRank": 12,
+        "categoryRank": 12,
+        "score": 96
+      }
+    },
+    {
+      "id": "hatchet-dev-hatchet",
+      "owner": "hatchet-dev",
+      "name": "hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "avatarUrl": "https://github.com/hatchet-dev.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 13,
+        "starsGained": 313
+      },
+      "metadata": {
+        "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "language": "Go",
+        "topics": [],
+        "stars": 9075,
+        "forks": 616,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Go"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/hatchet-dev/hatchet/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "An orchestration engine for background tasks, AI agents, and durable workflows Hatchet Cloud · Documentation · Website · Issues Hatchet is a platform for orchestrating background tasks, AI agents, and durable workflows at scale. It supports applications written in Python, TypeScript, Go and Ruby, and can be used as a service through https://cloud.hatchet.run?utmsource=github&utmmedium=readme or https://docs.hatchet.run/self-hosting. Hatchet provides a full platform for queuing, automatic retries, durability, real-time monitoring, alerting, and logging. The fastest way to get started with Hatchet is signing up for https://cloud.hatchet.run?utmsource=github&utmmedium=readme to try it out! We r",
+        "headings": [
+          "An orchestration engine for background tasks, AI agents, and durable workflows",
+          "What is Hatchet?",
+          "Get started quickly",
+          "When should I use Hatchet?",
+          "Hatchet Features",
+          "Documentation",
+          "Community & Support",
+          "Hatchet vs..."
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "agent",
+          "an orchestration engine for background tasks, ai agents, and durable workflows",
+          "what is hatchet?",
+          "get started quickly",
+          "when should i use hatchet?"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "repository_open_graph",
+        "url": "https://opengraph.githubassets.com/daily-tech-radar/hatchet-dev/hatchet",
+        "thumbUrl": "https://opengraph.githubassets.com/daily-tech-radar/hatchet-dev/hatchet",
+        "alt": "hatchet-dev/hatchet",
+        "sourceUrl": "https://github.com/hatchet-dev/hatchet",
+        "promptHash": "sha256:3daaa1ae4276"
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 13,
+        "categoryRank": 13,
+        "score": 94
+      }
+    },
+    {
+      "id": "nvidia-skillevaluator",
+      "owner": "NVIDIA",
+      "name": "SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "avatarUrl": "https://github.com/NVIDIA.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 14,
+        "starsGained": 153
+      },
+      "metadata": {
+        "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+        "language": "Python",
+        "topics": [],
+        "stars": 5721,
+        "forks": 506,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "Python"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/NVIDIA/SkillEvaluator/main/README.md"
+      },
+      "readmeSignals": {
+        "title": "![SkillEvaluator](https://raw.githubusercontent.com/NVIDIA/SkillEvaluator/ad2815fe78c045db91d230681d32863698da08cf/docs/assets/skillevaluator-wordmark.svg)",
+        "summary": "Evaluate and improve AI agent skills and plugins: quality, security, overlap, compatibility, and real impact across agents 📺 Livestream: https://www.youtube.com/watch?v=4rI0zATFxYI SkillEvaluator checks AI agent skills and plugins, and measures a skill's effect on task results: start with quality checks, then compare runs with and without a skill. The https://docs.nvidia.com/skills/skillevaluator/repository-integration automates skill quality and security checks before merge without maintaining evaluation code. Agent skills are folders of instructions and supporting files defined by the https://agentskills.io/. SkillEvaluator is part of the https://github.com/NVIDIA/skills.",
+        "headings": [
+          "![SkillEvaluator](https://raw.githubusercontent.com/NVIDIA/SkillEvaluator/ad2815fe78c045db91d230681d32863698da08cf/docs/assets/skillevaluator-wordmark.svg)",
+          "Skill Validator Demo",
+          "Get started",
+          "⚡ [Harness check](https://docs.nvidia.com/skills/skillevaluator/harness-check): will your agent load your skill?",
+          "Quickstart",
+          "Check your skill without a key",
+          "Run all three tiers with a free NVIDIA Build key",
+          "Bring skill evaluation to your repository"
+        ],
+        "commands": [
+          "pip install skillevaluator",
+          "pip install \"skillevaluator[all]>=1.4.0\""
+        ],
+        "keywords": [
+          "ai",
+          "agent",
+          "![skillevaluator](https://raw.githubusercontent.com/nvidia/skillevaluator/ad2815fe78c045db91d230681d32863698da08cf/docs/assets/skillevaluator-wordmark.svg)",
+          "skill validator demo",
+          "get started",
+          "⚡ [harness check](https://docs.nvidia.com/skills/skillevaluator/harness-check): will your agent load your skill?"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/NVIDIA/SkillEvaluator/ad2815fe78c045db91d230681d32863698da08cf/docs/assets/three-tier-overview.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/NVIDIA/SkillEvaluator/ad2815fe78c045db91d230681d32863698da08cf/docs/assets/three-tier-overview.svg",
+        "alt": "Three-tier pipeline: skill, validation, deduplication, live evaluation, reports",
+        "sourceUrl": "https://raw.githubusercontent.com/NVIDIA/SkillEvaluator/ad2815fe78c045db91d230681d32863698da08cf/docs/assets/three-tier-overview.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 14,
+        "categoryRank": 14,
+        "score": 87.3
+      }
+    },
+    {
+      "id": "davidhdev-react-bits",
+      "owner": "DavidHDev",
+      "name": "react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "avatarUrl": "https://github.com/DavidHDev.png",
+      "homepageUrl": null,
+      "source": {
+        "primary": "github_trending_html",
+        "sourceRank": 15,
+        "starsGained": 374
+      },
+      "metadata": {
+        "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+        "language": "JavaScript",
+        "topics": [],
+        "stars": 56507,
+        "forks": 2950,
+        "license": null,
+        "defaultBranch": null,
+        "pushedAt": null,
+        "topLanguages": [
+          "JavaScript"
+        ]
+      },
+      "readmeRef": {
+        "status": "available",
+        "path": "README.md",
+        "sha": null,
+        "rawUrl": "https://raw.githubusercontent.com/DavidHDev/react-bits/main/README.md"
+      },
+      "readmeSignals": {
+        "title": null,
+        "summary": "Animated React components for websites people remember. 220+ free animated components and backgrounds for React. Tune them yourself, or hand them to your agent. Documentation · Installation · MCP · Tools · Pro Every component has a live demo with controls, and comes in four flavors: JavaScript or TypeScript, styled with CSS or Tailwind. | Category | Count | What you'll find | | https://reactbits.dev/c/text-animations | 33 | Split text, typewriters, rotating words and scroll reveals | | https://reactbits.dev/c/animations | 39 | Cursor effects, hover interactions, borders and image effects | | https://reactbits.dev/c/components | 48 | Cards, navigation, carousels and galleries | | https://reac",
+        "headings": [
+          "What's inside",
+          "React Bits Pro",
+          "Installation",
+          "Use it with your agent",
+          "Creative tools",
+          "Sponsors",
+          "Community",
+          "Credit"
+        ],
+        "commands": [],
+        "keywords": [
+          "ai",
+          "agent",
+          "what's inside",
+          "react bits pro",
+          "installation",
+          "use it with your agent"
+        ],
+        "score": 100
+      },
+      "visual": {
+        "kind": "readme_image",
+        "url": "https://raw.githubusercontent.com/DavidHDev/react-bits/main/src/assets/logos/reactbits-gh-black.svg",
+        "thumbUrl": "https://raw.githubusercontent.com/DavidHDev/react-bits/main/src/assets/logos/reactbits-gh-black.svg",
+        "alt": "React Bits",
+        "sourceUrl": "https://raw.githubusercontent.com/DavidHDev/react-bits/main/src/assets/logos/reactbits-gh-black.svg",
+        "promptHash": null
+      },
+      "classification": {
+        "primaryCategoryId": "ai",
+        "secondaryCategoryIds": [],
+        "confidence": 0.8,
+        "method": "rules",
+        "reasons": [
+          "Matched ai",
+          "Matched agent"
+        ],
+        "signals": [
+          "ai",
+          "agent"
+        ]
+      },
+      "rank": {
+        "globalRank": 15,
+        "categoryRank": 15,
+        "score": 90
+      }
+    }
+  ],
+  "views": [
+    {
+      "id": "ai",
+      "type": "category",
+      "label": "AI",
+      "categoryId": "ai",
+      "repoIds": [
+        "mattpocock-skills",
+        "firecrawl-firecrawl",
+        "t8y2-motty",
+        "keygraphhq-shannon",
+        "soxoj-maigret",
+        "unslothai-unsloth",
+        "huggingface-speech-to-speech",
+        "hatchet-dev-hatchet",
+        "alexsjones-llmfit",
+        "davidhdev-react-bits",
+        "nvidia-skillevaluator"
+      ],
+      "sort": "score"
+    },
+    {
+      "id": "unclassified",
+      "type": "review",
+      "label": "Needs Review",
+      "categoryId": "unclassified",
+      "repoIds": [
+        "physicsdolphin-nv-uefi-unlocker",
+        "openbmb-minicpm-o",
+        "google-osv-scanner",
+        "ladybirdbrowser-ladybird"
+      ],
+      "sort": "score"
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "candidateCount": 15,
+    "enrichedRepoCount": 15,
+    "unclassifiedRepoCount": 4,
+    "warnings": [
+      "13 repos used README images, 0 used Agnes images, 2 fell back to repository Open Graph covers"
+    ]
+  }
+}
